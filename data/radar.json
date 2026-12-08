@@ -1,5 +1,22 @@
 [
   {
+    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "78257cacf45b3184",
+    "date": "2026-12-08",
+    "source": "CrowdStrike",
+    "title": "CrowdStrike Advances Open Standards for AI Agent Security",
+    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
+    "tags": [
+      "AI-agent authorization",
+      "OAuth",
+      "OpenID",
+      "NHI"
+    ],
+    "note": "Reports interoperability testing across 32 vendors for MCP agent identification, authorization, and enterprise-managed authorization, highlighting where current standards still fall short.",
+    "score": 88
+  },
+  {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
     "publishedDate": "2026-12-08",
     "id": "e274595e8722e88d",
@@ -15,6 +32,24 @@
     ],
     "note": "SailPoint reported $1.30 billion in ARR, 37% SaaS ARR growth, and AI-driven ARR above $120 million, offering a current market signal on identity governance investment and AI-oriented platform expansion. (investor.sailpoint.com",
     "score": 72
+  },
+  {
+    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "a7f7d3ce218ca63d",
+    "date": "2026-12-07",
+    "source": "CrowdStrike",
+    "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+    "tags": [
+      "SSO",
+      "MFA",
+      "OAuth",
+      "SAML",
+      "AI-enabled attacks"
+    ],
+    "note": "Primary incident research describes three compromises of Apereo CAS in which attackers stole about 9,000 TOTP seeds plus Kerberos keytabs and SAML/OAuth/JWT signing material.",
+    "score": 99
   },
   {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
@@ -37,6 +72,24 @@
   {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
     "publishedDate": "2026-12-07",
+    "id": "4f7e68e6c7ce423f",
+    "date": "2026-12-07",
+    "source": "BleepingComputer",
+    "title": "HashiCorp GitHub breach exposes keys used to publish software",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "CI/CD",
+      "Cloud identity",
+      "Supply chain"
+    ],
+    "note": "Reports compromised HashiCorp bot accounts running credential-stealing workflows that exfiltrated release keys, signing credentials, registry tokens, and cloud authentication tokens.",
+    "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
+    "publishedDate": "2026-12-07",
     "id": "984b97d61b2cc56b",
     "date": "2026-12-07",
     "source": "HashiCorp",
@@ -52,21 +105,21 @@
     "score": 95
   },
   {
-    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
+    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
     "publishedDate": "2026-12-07",
-    "id": "4f7e68e6c7ce423f",
+    "id": "7eafcaee2b59a168",
     "date": "2026-12-07",
-    "source": "BleepingComputer",
-    "title": "HashiCorp GitHub breach exposes keys used to publish software",
-    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+    "source": "CrowdStrike",
+    "title": "CrowdStrike Integrates SGNL into the Falcon Platform",
+    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/",
     "tags": [
-      "NHI",
-      "Secrets",
-      "Machine Identity",
-      "Supply Chain"
+      "PAM",
+      "ITDR",
+      "Continuous authorization",
+      "AI-agent authorization"
     ],
-    "note": "Independent technical reporting links compromised HashiCorp bot accounts to credential-stealing workflows across 12 repositories, making this a significant case study in excessive CI identity privilege and cloud-token exposure. (bleepingcomputer.com",
-    "score": 94
+    "note": "Details SGNL-powered continuous authorization for just-in-time privilege, dynamic revocation, GitHub workflows, and a planned agentic identity provider.",
+    "score": 84
   },
   {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
@@ -102,6 +155,93 @@
     ],
     "note": "AWS has published documentation for Security Agent, a frontier security agent that performs architecture review, code review, and on-demand penetration testing across connected environments\u2014an important development for governing agent identities and delegated access. (docs.aws.amazon.com",
     "score": 78
+  },
+  {
+    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "d8f6480a701427f8",
+    "date": "2026-12-07",
+    "source": "AWS Security Blog",
+    "title": "Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",
+    "url": "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/",
+    "tags": [
+      "ITDR",
+      "AWS",
+      "AI-agent authorization",
+      "PAM"
+    ],
+    "note": "Describes an agentic SecOps beta that uses time-limited IAM delegation and requires analyst approval for disruptive actions such as disabling access keys or isolating instances.",
+    "score": 74
+  },
+  {
+    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
+    "publishedDate": "2026-12-03",
+    "id": "aee3105fdb0ad521",
+    "date": "2026-12-03",
+    "source": "BleepingComputer",
+    "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+    "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+    "tags": [
+      "Microsoft Entra",
+      "ITDR",
+      "OAuth",
+      "Token theft",
+      "MFA bypass"
+    ],
+    "note": "Huntress identified 468 rogue Entra device registrations across 305 organizations, with stolen device-flow tokens and Primary Refresh Tokens preserving access after password resets.",
+    "score": 99
+  },
+  {
+    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
+    "publishedDate": "2026-12-03",
+    "id": "c8ca8c0f987abc61",
+    "date": "2026-12-03",
+    "source": "Microsoft Security Response Center",
+    "title": "Azure API Management Elevation of Privilege Vulnerability",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1",
+    "tags": [
+      "IAM",
+      "Secrets",
+      "OAuth",
+      "OIDC",
+      "Cloud identity"
+    ],
+    "note": "Microsoft confirms active exploitation of an Azure API Management authorization flaw that exposed identity-provider secrets, OIDC client secrets, subscription keys, and management tokens.",
+    "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
+    "publishedDate": "2026-12-03",
+    "id": "20de2a25569ed98f",
+    "date": "2026-12-03",
+    "source": "OpenID Foundation",
+    "title": "OpenID for Identity Assurance published as an ISO/IEC standard",
+    "url": "https://openid.net/openid-for-identity-assurance-published-as-an-iso-iec-standard/",
+    "tags": [
+      "OpenID",
+      "Identity assurance",
+      "Standards",
+      "Federation"
+    ],
+    "note": "Covers ISO/IEC publication of OpenID for Identity Assurance 1.0, an important standards milestone for portable, auditable identity-verification claims.",
+    "score": 78
+  },
+  {
+    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
+    "publishedDate": "2026-12-01",
+    "id": "b8eacd3b2048e100",
+    "date": "2026-12-01",
+    "source": "Salt Labs",
+    "title": "Registered Is Not Trusted: One-Click Account Takeovers Through MCP OAuth",
+    "url": "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
+    "tags": [
+      "OAuth",
+      "AI-agent authorization",
+      "MCP",
+      "Session/token abuse"
+    ],
+    "note": "Shows how open dynamic client registration combined with redirect validation, CSRF, or consent-binding failures enabled one-click account takeover paths in three major MCP integrations.",
+    "score": 96
   },
   {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
@@ -3327,141 +3467,5 @@
     ],
     "note": "Documents passkey-, SSO- and Okta-themed social engineering that uses victim-local residential proxies to evade geographic and risk-based identity detections while capturing credentials or session tokens.",
     "score": 96
-  },
-  {
-    "firstSeenAt": "2026-11-01T11:03:34.904173-07:00",
-    "publishedDate": "2026-10-28",
-    "id": "133957ec4e76f57b",
-    "date": "2026-10-28",
-    "source": "Red Hat Product Security",
-    "title": "CVE-2026-118669",
-    "url": "https://access.redhat.com/security/cve/cve-2026-118669",
-    "tags": [
-      "OAuth",
-      "authorization",
-      "token security",
-      "privilege escalation"
-    ],
-    "note": "A high-severity oauthlib flaw can let an authenticated low-privilege client obtain access tokens with another client's permissions and scopes through client-identity confusion.",
-    "score": 95
-  },
-  {
-    "firstSeenAt": "2026-10-23T14:30:55.047384-06:00",
-    "publishedDate": "2026-10-28",
-    "id": "fb2af5c6d5dcbb1f",
-    "date": "2026-10-28",
-    "source": "ConnectWise",
-    "title": "Cloud Backup (formerly known as SkyKick Service Interruption",
-    "url": "https://www.connectwise.com/company/trust/advisories",
-    "tags": [
-      "IAM",
-      "NHI",
-      "OAuth",
-      "Incident Response",
-      "Excessive Privilege"
-    ],
-    "note": "The latest incident update reports phased restoration after unauthorized access to Cloud Backup application credentials that enabled downstream Microsoft 365 tenant access and required partner-side identity review.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-10-29T07:38:31.160577-06:00",
-    "publishedDate": "2026-10-28",
-    "id": "b30586343489ff29",
-    "date": "2026-10-28",
-    "source": "Microsoft Authenticator research coverage",
-    "title": "Critical Microsoft Authenticator flaw let malicious Android apps steal access to your precious accounts",
-    "url": "https://www.techradar.com/pro/security/critical-microsoft-authenticator-flaw-let-malicious-android-apps-steal-access-to-your-precious-accounts",
-    "tags": [
-      "MFA",
-      "Session Tokens",
-      "Mobile Identity"
-    ],
-    "note": "Researchers identified an Android Authenticator flaw that allowed an unprivileged application to impersonate another app and obtain Microsoft Graph access tokens for a signed-in work account.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-10-28T16:48:22.214333-06:00",
-    "publishedDate": "2026-10-28",
-    "id": "c0b792ea9c4ed3e9",
-    "date": "2026-10-28",
-    "source": "Forbes",
-    "title": "Data Theft Hackers Are Weaponizing New Passkey-Themed Threats By Proxy",
-    "url": "https://tollbit.forbes.com/sites/daveywinder/2026/10/28/data-theft-hackers-are-weaponizing-new-passkey-themed-threats-by-proxy/",
-    "tags": [
-      "Passkeys",
-      "Session Tokens",
-      "MFA",
-      "OAuth"
-    ],
-    "note": "The report describes passkey-themed social engineering combined with residential proxies, device or MFA registration and rapid cloud-data exfiltration after token or credential capture.",
-    "score": 93
-  },
-  {
-    "firstSeenAt": "2026-10-28T16:48:22.214333-06:00",
-    "publishedDate": "2026-10-28",
-    "id": "81e0f3df4e301155",
-    "date": "2026-10-28",
-    "source": "Huntress",
-    "title": "Managed for Malice: How Attackers Turn MDM into Remote Access",
-    "url": "https://www.huntress.com/blog/attackers-turn-mdm-into-remote-access",
-    "tags": [
-      "IAM",
-      "PAM",
-      "ITDR",
-      "Incident Response"
-    ],
-    "note": "Documents incidents where social engineering led to unauthorized MDM enrollment, SYSTEM-level deployment, rogue RMM persistence and remote access, making MDM identity events a security-sensitive control point.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-10-31T06:59:17.934577-06:00",
-    "publishedDate": "2026-10-28",
-    "id": "badfaa130ce552f8",
-    "date": "2026-10-28",
-    "source": "Silverstripe CMS",
-    "title": "Announcing Silverstripe CMS 6.3.0 with basic image editing",
-    "url": "https://www.silverstripe.org/blog/silverstripe-cms-630",
-    "tags": [
-      "MFA",
-      "Authentication",
-      "Vulnerability"
-    ],
-    "note": "The release discloses a password-reset flaw that could create a logged-in session before MFA completion, highlighting an alternate-path authentication failure in recovery workflows.",
-    "score": 90
-  },
-  {
-    "firstSeenAt": "2026-10-29T00:22:48.878628-06:00",
-    "publishedDate": "2026-10-28",
-    "id": "e4e01999204f920b",
-    "date": "2026-10-28",
-    "source": "IETF",
-    "title": "Linking an Agent's DNS Name to its OAuth Client",
-    "url": "https://datatracker.ietf.org/doc/draft-shankarlingam-oauth-agent-dns-link/",
-    "tags": [
-      "OAuth",
-      "AI Agents",
-      "NHI",
-      "Authorization"
-    ],
-    "note": "New Internet-Draft proposes linking an agent DNS name to its OAuth client so receivers can verify both agent identity and the operator's continuing authorization across organizational boundaries.",
-    "score": 86
-  },
-  {
-    "firstSeenAt": "2026-10-30T16:36:33.014697-06:00",
-    "publishedDate": "2026-10-28",
-    "id": "62cd851ccc9d8dbc",
-    "date": "2026-10-28",
-    "source": "Delinea",
-    "title": "StrongDM acquisition and integration FAQs",
-    "url": "https://community.delinea.com/updates-3/strongdm-acquisition-and-integration-faqs-904",
-    "tags": [
-      "PAM",
-      "Runtime authorization",
-      "NHI",
-      "AI-agent authorization",
-      "Market"
-    ],
-    "note": "Delinea clarifies the post-acquisition operating model: StrongDM capabilities continue as Delinea Runtime Authorization, with integration into the Delinea Platform planned during 2027.",
-    "score": 84
   }
 ]
