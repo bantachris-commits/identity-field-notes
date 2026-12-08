@@ -1,5 +1,127 @@
 [
   {
+    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "e274595e8722e88d",
+    "date": "2026-12-08",
+    "source": "SailPoint",
+    "title": "SailPoint Announces Fiscal Third Quarter 2027 Results",
+    "url": "https://investor.sailpoint.com/static-files/3788f914-efa7-4824-baf8-e326d9d83de7",
+    "tags": [
+      "SailPoint",
+      "IGA",
+      "AI",
+      "NHI"
+    ],
+    "note": "SailPoint reported $1.30 billion in ARR, 37% SaaS ARR growth, and AI-driven ARR above $120 million, offering a current market signal on identity governance investment and AI-oriented platform expansion. (investor.sailpoint.com",
+    "score": 72
+  },
+  {
+    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "8a3a27dc87777389",
+    "date": "2026-12-07",
+    "source": "Microsoft Entra",
+    "title": "Microsoft 365 device-code phishing campaign hits hundreds of organizations",
+    "url": "https://www.itpro.com/cyber-resilience/phishing/microsoft-365-device-code-phishing-campaign-hits-hundreds-of-organizations",
+    "tags": [
+      "Entra",
+      "MFA Bypass",
+      "OAuth",
+      "Session Theft",
+      "ITDR"
+    ],
+    "note": "The campaign used device-code phishing to obtain tokens, register rogue Entra devices, acquire Primary Refresh Tokens, and persist into Microsoft 365 resources even after password resets. (itpro.com",
+    "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "984b97d61b2cc56b",
+    "date": "2026-12-07",
+    "source": "HashiCorp",
+    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "Supply Chain",
+      "Cloud Identity"
+    ],
+    "note": "HashiCorp reports potentially malicious activity in CI systems, including possible exposure of build, signing, and distribution credentials; users should pause automated upgrades and review dependency provenance while the investigation continues. (discuss.hashicorp.com",
+    "score": 95
+  },
+  {
+    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "4f7e68e6c7ce423f",
+    "date": "2026-12-07",
+    "source": "BleepingComputer",
+    "title": "HashiCorp GitHub breach exposes keys used to publish software",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "Machine Identity",
+      "Supply Chain"
+    ],
+    "note": "Independent technical reporting links compromised HashiCorp bot accounts to credential-stealing workflows across 12 repositories, making this a significant case study in excessive CI identity privilege and cloud-token exposure. (bleepingcomputer.com",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "9144fd25c2b2c330",
+    "date": "2026-12-07",
+    "source": "Okta",
+    "title": "Okta Identity Engine Production release notes \u2014 Version 2026.48.0",
+    "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/versions/release-prod-2026-48-0.htm",
+    "tags": [
+      "Okta",
+      "Passkeys",
+      "FIDO2",
+      "IGA",
+      "MCP"
+    ],
+    "note": "Okta\u2019s December 7 production release adds custom AAGUID allowlisting for passkey authenticators, expands MCP server catalog coverage, and adds an on-premises SCIM connector for SAP user and entitlement lifecycle management. (help.okta.com",
+    "score": 82
+  },
+  {
+    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "28c47ae112a42ee0",
+    "date": "2026-12-07",
+    "source": "AWS",
+    "title": "AWS Security Agent \u2014 API Reference",
+    "url": "https://docs.aws.amazon.com/securityagent/latest/APIReference/Welcome.html",
+    "tags": [
+      "AWS",
+      "AI Agents",
+      "Authorization",
+      "NHI"
+    ],
+    "note": "AWS has published documentation for Security Agent, a frontier security agent that performs architecture review, code review, and on-demand penetration testing across connected environments\u2014an important development for governing agent identities and delegated access. (docs.aws.amazon.com",
+    "score": 78
+  },
+  {
+    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
+    "publishedDate": "2026-11-24",
+    "id": "db7022cd61020f17",
+    "date": "2026-11-24",
+    "source": "Acquia",
+    "title": "Customer and Partner actions: November 2026 security incident",
+    "url": "https://docs.acquia.com/resources/help/102016-customer-actions-november-2026-security-incident",
+    "tags": [
+      "Secrets",
+      "Federation",
+      "SAML",
+      "NHI",
+      "Incident Response"
+    ],
+    "note": "Acquia\u2019s updated response guidance says customer environments may have exposed credentials, API tokens, SSH keys, certificates, database secrets, and SAML private keys, requiring deletion and reissuance rather than simple disabling. (docs.acquia.com",
+    "score": 92
+  },
+  {
     "firstSeenAt": "2026-11-14T11:26:51.675721-07:00",
     "publishedDate": "2026-11-13",
     "id": "d0e66135c4d8bd8b",
@@ -3341,126 +3463,5 @@
     ],
     "note": "Delinea clarifies the post-acquisition operating model: StrongDM capabilities continue as Delinea Runtime Authorization, with integration into the Delinea Platform planned during 2027.",
     "score": 84
-  },
-  {
-    "firstSeenAt": "2026-10-29T00:22:48.878628-06:00",
-    "publishedDate": "2026-10-28",
-    "id": "70a17c1d3a5b4867",
-    "date": "2026-10-28",
-    "source": "Dark Reading",
-    "title": "Attacker Impersonates AI Bots to Scan Orgs for Keys, Credentials",
-    "url": "https://www.darkreading.com/cyber-risk/attacker-impersonates-ai-bots-scans-credentials",
-    "tags": [
-      "NHI",
-      "Machine Identity",
-      "AI Agents",
-      "Secrets"
-    ],
-    "note": "Research on a scanner impersonating more than 30 AI-bot identities to hunt exposed credentials, underscoring the need to verify agent identity rather than trust user-agent claims.",
-    "score": 83
-  },
-  {
-    "firstSeenAt": "2026-10-28T16:48:22.214333-06:00",
-    "publishedDate": "2026-10-28",
-    "id": "4a763ab4e3655352",
-    "date": "2026-10-28",
-    "source": "Commvault",
-    "title": "Commvault Advances Identity Resilience, Enabling Customers to Identify and Manage Hidden Risks in Identity Systems Before Attackers Exploit Them",
-    "url": "https://www.prnewswire.com/news-releases/commvault-advances-identity-resilience-enabling-customers-to-identify-and-manage-hidden-risks-in-identity-systems-before-attackers-exploit-them-302921448.html",
-    "tags": [
-      "ITDR",
-      "IGA",
-      "Entra",
-      "Okta",
-      "AD"
-    ],
-    "note": "A meaningful identity-resilience move adds cross-provider auditing, Tier 0 exposure analysis, guided remediation and recovery across Active Directory, Entra ID and Okta.",
-    "score": 82
-  },
-  {
-    "firstSeenAt": "2026-10-29T07:38:31.160577-06:00",
-    "publishedDate": "2026-10-28",
-    "id": "3e45454a042fd830",
-    "date": "2026-10-28",
-    "source": "Commvault",
-    "title": "Commvault Advances Identity Resilience, Enabling Customers to Identify and Manage Hidden Risks in Identity Systems Before Attackers Exploit Them",
-    "url": "https://www.commvault.com/news/commvault-advances-identity-resilience-identify-and-manage-hidden-risks",
-    "tags": [
-      "ITDR",
-      "Identity Security",
-      "Entra",
-      "Okta",
-      "Active Directory"
-    ],
-    "note": "Commvault announced cross-provider identity auditing, Tier 0 exposure analysis and guided remediation spanning Active Directory, Entra ID and Okta.",
-    "score": 78
-  },
-  {
-    "firstSeenAt": "2026-10-29T16:56:16.176786-06:00",
-    "publishedDate": "2026-10-28",
-    "id": "b0bd5a9bcb1e13b3",
-    "date": "2026-10-28",
-    "source": "Proof",
-    "title": "From Fraud Defense to Agentic Workflows: October Product Updates",
-    "url": "https://www.proof.com/blog/from-fraud-defense-to-agentic-workflows-october-product-updates",
-    "tags": [
-      "AI Agents",
-      "OAuth",
-      "Authorization",
-      "Agent Identity"
-    ],
-    "note": "Introduces an MCP-based agent workflow in which OAuth grants persistent authority to act with a user\u2019s verified digital identity, making delegation scope, consent and auditability practical design concerns.",
-    "score": 78
-  },
-  {
-    "firstSeenAt": "2026-11-01T15:18:49.808853-07:00",
-    "publishedDate": "2026-10-28",
-    "id": "8e54c821eddb61be",
-    "date": "2026-10-28",
-    "source": "Commvault",
-    "title": "Commvault Advances Identity Resilience, Enabling Customers to Identify and Manage Hidden Risks in Identity Systems Before Attackers Exploit Them",
-    "url": "https://ir.commvault.com/node/24711/pdf",
-    "tags": [
-      "ITDR",
-      "Entra",
-      "Okta",
-      "Active Directory",
-      "Identity Resilience"
-    ],
-    "note": "Commvault announced identity-resilience capabilities spanning Active Directory, Entra ID, and Okta, with emphasis on Tier 0 exposure, identity-change detection, and recovery-oriented remediation.",
-    "score": 78
-  },
-  {
-    "firstSeenAt": "2026-10-29T07:38:31.160577-06:00",
-    "publishedDate": "2026-10-28",
-    "id": "3502f22986ea6ff3",
-    "date": "2026-10-28",
-    "source": "Better Identity Coalition",
-    "title": "Better Identity Coalition Releases Best Practices for Digital Credential Data Use",
-    "url": "https://www.centerforcybersecuritypolicy.org/insights-and-research/better-identity-coalition-releases-best-practices-for-digital-credential-data-use",
-    "tags": [
-      "Digital Identity",
-      "Privacy",
-      "Standards"
-    ],
-    "note": "The coalition\u2019s final guidance addresses appropriate data minimization, security and privacy practices for verifiable digital credentials and mobile IDs.",
-    "score": 72
-  },
-  {
-    "firstSeenAt": "2026-10-30T00:21:17.597179-06:00",
-    "publishedDate": "2026-10-28",
-    "id": "3e21a5552b80469f",
-    "date": "2026-10-28",
-    "source": "JumpCloud",
-    "title": "JumpCloud Makes Continuous Compliance Easier in the Agentic Era",
-    "url": "https://jumpcloud.com/press/jumpcloud-makes-continuous-compliance-easier-in-the-agentic-era",
-    "tags": [
-      "NHI",
-      "AI-agent authorization",
-      "IGA",
-      "Compliance"
-    ],
-    "note": "The release is relevant for teams deciding whether user, device and AI-agent governance should share one policy and compliance control plane.",
-    "score": 70
   }
 ]
