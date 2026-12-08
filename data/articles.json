@@ -1,5 +1,58 @@
 [
   {
+    "id": "2026-12-08-morning-brief",
+    "date": "2026-12-08",
+    "coverageDate": "2026-12-07",
+    "edition": "MORNING EDITION // 2026.12.08",
+    "title": "Identity Field Notes: December 7 Recap",
+    "dek": "Highlights from 2026-12-07. Yesterday\u2019s strongest identity stories centered on persistent Entra token abuse, a CI credential exposure at HashiCorp, and Okta\u2019s latest passkey, SAP governance, and agent-identity controls.",
+    "tags": [
+      "IAM",
+      "Authentication",
+      "Machine IAM",
+      "Identity Threat"
+    ],
+    "readTime": "6 min",
+    "featured": true,
+    "generatedBy": "OpenAI gpt-5.6-luna + web search",
+    "disclosure": "AI-generated morning recap of articles published on 2026-12-07, verified against linked sources. Edition dated 2026-12-08; coverage uses America/Denver. Verify material details at the source.",
+    "stories": [
+      {
+        "kicker": "Threat",
+        "title": "Device-code phishing turns Entra device registration into persistent Microsoft 365 access",
+        "summary": "Huntress identified an active campaign that compromised more than 300 organizations during November by tricking users into approving Microsoft device-code sign-ins. Attackers registered rogue Entra devices, obtained Primary Refresh Tokens, and accessed Microsoft 365 resources; password resets alone did not remove the resulting access because the device registrations also had to be deleted. ([itpro.com](https://www.itpro.com/cyber-resilience/phishing/microsoft-365-device-code-phishing-campaign-hits-hundreds-of-organizations))",
+        "why": "Treat device-code authentication, device registration, and PRT issuance as an identity-threat detection chain\u2014not separate events. Incident response should include auditing registered devices, MFA methods, non-interactive sign-ins, and Conditional Access assumptions after credential remediation.",
+        "source": "IT Pro",
+        "url": "https://www.itpro.com/cyber-resilience/phishing/microsoft-365-device-code-phishing-campaign-hits-hundreds-of-organizations",
+        "confidence": "Independent reporting",
+        "published_date": "2026-12-07",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Incident",
+        "title": "HashiCorp investigates possible CI credential exposure affecting software distribution trust",
+        "summary": "HashiCorp disclosed potentially malicious activity in its CI systems discovered on December 5, including possible unauthorized access to credentials used for building, signing, and distributing software. The company said it had not identified evidence that published releases were compromised, but restricted new releases, began credential rotation, and advised users to pause automated upgrades and rely on dependency locks and official distribution channels. ([discuss.hashicorp.com](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844))",
+        "why": "This is a machine-identity and supply-chain control problem even without confirmed release tampering. Organizations should inventory CI signing, registry, cloud, and deployment identities; constrain their privileges; and make automated upgrades contingent on provenance and credential-rotation status.",
+        "source": "HashiCorp",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+        "confidence": "Primary source",
+        "published_date": "2026-12-07",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Vendor Watch",
+        "title": "Okta adds passkey attestation controls, SAP entitlement lifecycle support, and dedicated AI-agent events",
+        "summary": "Okta Identity Engine version 2026.48.0, deployed December 7, adds custom AAGUID allowlisting for passkey authenticators and an on-premises SCIM connector for SAP NetWeaver ABAP, including user and entitlement lifecycle capabilities. The release also adds dedicated System Log event types for AI-agent lifecycle activity and expands the catalog of supported MCP servers. ([help.okta.com](https://help.okta.com/oie/en-us/content/topics/releasenotes/versions/release-prod-2026-48-0.htm))",
+        "why": "AAGUID policy gives identity teams more precise control over which authenticators are accepted, while SAP entitlement support extends governance into a traditionally difficult application tier. Dedicated agent events are useful only if teams incorporate them into workload-identity monitoring and access reviews rather than treating AI agents as generic service principals.",
+        "source": "Okta",
+        "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/versions/release-prod-2026-48-0.htm",
+        "confidence": "Primary source",
+        "published_date": "2026-12-07",
+        "aiGenerated": true
+      }
+    ]
+  },
+  {
     "id": "2026-11-13-morning-brief",
     "date": "2026-11-13",
     "coverageDate": "2026-11-12",
@@ -13,7 +66,7 @@
       "AI-agent authorization"
     ],
     "readTime": "6 min",
-    "featured": true,
+    "featured": false,
     "generatedBy": "OpenAI gpt-5.6-luna + web search",
     "disclosure": "AI-generated morning recap of articles published on 2026-11-12, verified against linked sources. Edition dated 2026-11-13; coverage uses America/Denver. Verify material details at the source.",
     "stories": [
