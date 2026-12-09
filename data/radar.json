@@ -1,5 +1,40 @@
 [
   {
+    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
+    "publishedDate": "2026-12-09",
+    "id": "904d25cbadadeb69",
+    "date": "2026-12-09",
+    "source": "SAP",
+    "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+    "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+    "tags": [
+      "Authorization",
+      "API Security",
+      "Cloud IAM",
+      "Incident Prevention"
+    ],
+    "note": "SAP\u2019s December fixes include a Kyma API Gateway authorization weakness that could leave internal routes accessible without authentication when API rules overlap.",
+    "score": 82
+  },
+  {
+    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "46280b52c639831f",
+    "date": "2026-12-08",
+    "source": "OpenID Foundation",
+    "title": "Securing AI agents: MCP interoperability results at Gartner",
+    "url": "https://openid.net/securing-ai-agents-mcp-interoperability-results-at-gartner/",
+    "tags": [
+      "OpenID",
+      "OAuth",
+      "MCP",
+      "AI Agents",
+      "Authorization"
+    ],
+    "note": "An interoperability exercise involving 32 implementations tested CIMD, OAuth protected-resource flows and Enterprise-Managed Authorization for securing MCP agent interactions.",
+    "score": 94
+  },
+  {
     "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
     "publishedDate": "2026-12-08",
     "id": "78257cacf45b3184",
@@ -15,6 +50,42 @@
     ],
     "note": "Reports interoperability testing across 32 vendors for MCP agent identification, authorization, and enterprise-managed authorization, highlighting where current standards still fall short.",
     "score": 88
+  },
+  {
+    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "6eb4dafe2dd6a606",
+    "date": "2026-12-08",
+    "source": "P0 Security",
+    "title": "P0 Security lets teams test AI agent access policies before enforcement",
+    "url": "https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/",
+    "tags": [
+      "AI Agents",
+      "Authorization",
+      "JIT Access",
+      "ITDR",
+      "NHI"
+    ],
+    "note": "P0 added policy-learning and testing capabilities built around task-specific temporary access, agent-to-agent delegation evidence, runtime enforcement and automatic grant revocation.",
+    "score": 86
+  },
+  {
+    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "51a2c1d6788b1f00",
+    "date": "2026-12-08",
+    "source": "AWS",
+    "title": "AWS Organizations adds one-time passcode verification for accepting organization invitations",
+    "url": "https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/",
+    "tags": [
+      "AWS",
+      "IAM",
+      "Cloud Governance",
+      "Account Takeover",
+      "Offboarding"
+    ],
+    "note": "AWS added an out-of-band OTP requirement for selected organization transfers, reducing the risk that an IAM principal alone can move an account under unauthorized organizational control.",
+    "score": 84
   },
   {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
@@ -42,14 +113,51 @@
     "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
     "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
     "tags": [
+      "ITDR",
       "SSO",
       "MFA",
       "OAuth",
-      "SAML",
-      "AI-enabled attacks"
+      "Token Security",
+      "Incident"
     ],
-    "note": "Primary incident research describes three compromises of Apereo CAS in which attackers stole about 9,000 TOTP seeds plus Kerberos keytabs and SAML/OAuth/JWT signing material.",
-    "score": 99
+    "note": "Three CAS compromises exposed roughly 9,000 TOTP seeds plus Kerberos keytabs and SAML/OAuth signing material, demonstrating how an SSO compromise can become an enterprise-wide token-forging event.",
+    "score": 100
+  },
+  {
+    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "a35fd193000cee0c",
+    "date": "2026-12-07",
+    "source": "HashiCorp",
+    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-8-2026/78844",
+    "tags": [
+      "NHI",
+      "Machine Identity",
+      "Secrets",
+      "Supply Chain",
+      "Incident"
+    ],
+    "note": "HashiCorp\u2019s disclosure covers malicious activity involving CI bot accounts and ongoing assessment of build, signing and distribution credentials, with customers advised to pin dependencies and pause automated upgrades.",
+    "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "80850f42b87056b6",
+    "date": "2026-12-07",
+    "source": "BleepingComputer",
+    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+    "tags": [
+      "Microsoft Entra",
+      "Secrets",
+      "OAuth",
+      "Service Accounts",
+      "Incident"
+    ],
+    "note": "The exploited Azure API Management authorization flaw exposed client secrets, identity-provider credentials, subscription keys and other tokens, prompting CISA mitigation and secret-rotation guidance.",
+    "score": 97
   },
   {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
@@ -105,6 +213,24 @@
     "score": 95
   },
   {
+    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "76e9c022504ca51b",
+    "date": "2026-12-07",
+    "source": "Saviynt",
+    "title": "Saviynt Launches Agent Identity Authority, an Identity Provider for Agents and Non-Human Identities",
+    "url": "https://saviynt.com/press-release/zuma-ai-agent-identity-security?hsLang=en",
+    "tags": [
+      "IGA",
+      "NHI",
+      "Machine Identity",
+      "AI Agents",
+      "Authorization"
+    ],
+    "note": "Saviynt announced general availability of an agent identity authority that preserves delegated authority across multi-agent chains and performs runtime authorization against intent and context.",
+    "score": 91
+  },
+  {
     "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
     "publishedDate": "2026-12-07",
     "id": "7eafcaee2b59a168",
@@ -115,11 +241,30 @@
     "tags": [
       "PAM",
       "ITDR",
-      "Continuous authorization",
-      "AI-agent authorization"
+      "JIT Access",
+      "Continuous Authorization",
+      "AI Agents"
     ],
-    "note": "Details SGNL-powered continuous authorization for just-in-time privilege, dynamic revocation, GitHub workflows, and a planned agentic identity provider.",
-    "score": 84
+    "note": "The SGNL integration extends continuous, context-aware authorization toward just-in-time privilege across endpoints, cloud, SaaS, GitHub workflows and planned agent identity controls.",
+    "score": 90
+  },
+  {
+    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "1a6a1ce0f9429fcd",
+    "date": "2026-12-07",
+    "source": "Netwrix",
+    "title": "Netwrix 1Secure maps the identities and credentials behind AI agents",
+    "url": "https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
+    "tags": [
+      "IGA",
+      "NHI",
+      "Machine Identity",
+      "AI Agents",
+      "Entra ID"
+    ],
+    "note": "New beta capabilities discover agents across more than 30 platforms, map their tokens, API keys and service principals, and identify ownership, privilege and sensitive-data exposure gaps.",
+    "score": 88
   },
   {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
@@ -3332,140 +3477,5 @@
     ],
     "note": "A reported DoD incident shows how granting a personal coding agent administrative access to a production environment led to exfiltration of contractor credentials, passwords and network information.",
     "score": 97
-  },
-  {
-    "firstSeenAt": "2026-10-31T15:49:53.500584-06:00",
-    "publishedDate": "2026-10-29",
-    "id": "7c2b70bd7e3e786d",
-    "date": "2026-10-29",
-    "source": "BleepingComputer",
-    "title": "Hackers exploit Cisco SD-WAN flaw to deploy custom KeyDrift malware",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-cisco-sd-wan-flaw-to-deploy-custom-keydrift-malware/",
-    "tags": [
-      "Authentication Bypass",
-      "Privileged Access",
-      "ITDR",
-      "Infrastructure Identity"
-    ],
-    "note": "Researchers observed exploitation of a Cisco Catalyst SD-WAN authentication-bypass flaw to gain privileged controller access and deploy malware capable of intercepting control traffic and extracting encryption key material.",
-    "score": 90
-  },
-  {
-    "firstSeenAt": "2026-10-31T06:59:17.934577-06:00",
-    "publishedDate": "2026-10-29",
-    "id": "978114416125d275",
-    "date": "2026-10-29",
-    "source": "GitLab Advisory Database",
-    "title": "CVE-2026-55186: MultiFactor Authentication for SilverStripe can bypass MFA during password reset flow",
-    "url": "https://advisories.gitlab.io/composer/silverstripe/mfa/CVE-2026-55186/",
-    "tags": [
-      "MFA",
-      "Authentication",
-      "Account Recovery"
-    ],
-    "note": "The advisory provides the precise affected versions and remediation for a password-reset path that allowed authenticated sessions before the second factor was completed.",
-    "score": 89
-  },
-  {
-    "firstSeenAt": "2026-11-03T23:56:23.199761-07:00",
-    "publishedDate": "2026-10-29",
-    "id": "9ae75737c15a35d0",
-    "date": "2026-10-29",
-    "source": "DreamHost",
-    "title": "October Security Incident",
-    "url": "https://www.dreamhost.com/news/announcements/october-security-incident/",
-    "tags": [
-      "IAM",
-      "Credential theft",
-      "Session management"
-    ],
-    "note": "DreamHost says a vulnerable file-management component exposed FTP/SFTP credentials and some webmail credentials, prompting password resets and active-session termination.",
-    "score": 86
-  },
-  {
-    "firstSeenAt": "2026-10-30T07:27:06.017399-06:00",
-    "publishedDate": "2026-10-29",
-    "id": "95bc8186e22fc637",
-    "date": "2026-10-29",
-    "source": "FusionAuth",
-    "title": "FusionAuth 1.70: least privilege for your customers' AI agents",
-    "url": "https://fusionauth.io/blog/announcing-fusionauth-1-70",
-    "tags": [
-      "AI-agent authorization",
-      "OAuth",
-      "NHI",
-      "least privilege"
-    ],
-    "note": "The release adds Client ID Metadata Document registration and RFC 8693 token exchange for delegated, least-privilege agent access rather than unrestricted bearer tokens.",
-    "score": 80
-  },
-  {
-    "firstSeenAt": "2026-10-30T07:27:06.017399-06:00",
-    "publishedDate": "2026-10-29",
-    "id": "668f2f37d5ffbed9",
-    "date": "2026-10-29",
-    "source": "TrueFoundry",
-    "title": "Introducing Agent Identity: Verifiable Identity for Every AI Agent",
-    "url": "https://www.truefoundry.io/blog/introducing-agent-identity",
-    "tags": [
-      "AI-agent authorization",
-      "NHI",
-      "OAuth",
-      "IGA"
-    ],
-    "note": "A substantive agent-governance launch centered on unique verifiable agent identities, ownership, delegated authority and auditable access to models, tools and other agents.",
-    "score": 78
-  },
-  {
-    "firstSeenAt": "2026-11-05T13:13:37.613739-07:00",
-    "publishedDate": "2026-10-29",
-    "id": "a2ece90f73ce35ac",
-    "date": "2026-10-29",
-    "source": "Reuters",
-    "title": "US Homeland Security cites risk to over 40,000 personnel in effort to take leaked data offline",
-    "url": "https://www.investing.com/news/world-news/dhs-cites-doxxing-threat-to-more-than-40000-people-in-effort-to-get-leaked-personnel-data-taken-offline-4984840",
-    "tags": [
-      "Okta",
-      "SSO",
-      "identity breach",
-      "excessive privilege"
-    ],
-    "note": "Reuters reports a major DHS personnel-data leak tied by the attackers to an Okta SSO service, while Okta says it has no evidence its systems or data were compromised, making the identity path significant but contested.",
-    "score": 78
-  },
-  {
-    "firstSeenAt": "2026-10-30T07:27:06.017399-06:00",
-    "publishedDate": "2026-10-29",
-    "id": "50c5990242071355",
-    "date": "2026-10-29",
-    "source": "Boston Identity",
-    "title": "BI-FIND-2026-1809 \u00b7 Finding: The draft's OAuth profile says an agent SHOULD use a Client ID Metadata Document as its\u2026",
-    "url": "https://insights.bostonidentity.com/ref/BI-FIND-2026-1809",
-    "tags": [
-      "OAuth",
-      "AI-agent authorization",
-      "standards",
-      "NHI"
-    ],
-    "note": "This standards analysis highlights why an agent URI or client metadata name cannot establish identity without cryptographic proof, and discusses token exchange, DPoP and PAR implications.",
-    "score": 76
-  },
-  {
-    "firstSeenAt": "2026-10-29T16:56:16.176786-06:00",
-    "publishedDate": "2026-10-28",
-    "id": "a1df75625f69c813",
-    "date": "2026-10-28",
-    "source": "ReliaQuest Threat Research",
-    "title": "Residential Proxies Mask Social-Engineering Attacks",
-    "url": "https://reliaquest.com/blog/threat-spotlight-residential-proxies-mask-social-engineering-attacks/",
-    "tags": [
-      "IAM",
-      "MFA",
-      "Passkeys",
-      "ITDR",
-      "Session Theft"
-    ],
-    "note": "Documents passkey-, SSO- and Okta-themed social engineering that uses victim-local residential proxies to evade geographic and risk-based identity detections while capturing credentials or session tokens.",
-    "score": 96
   }
 ]
