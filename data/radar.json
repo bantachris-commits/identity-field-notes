@@ -1,5 +1,22 @@
 [
   {
+    "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
+    "publishedDate": "2026-12-09",
+    "id": "520f9e9701ef429a",
+    "date": "2026-12-09",
+    "source": "Biometric Update",
+    "title": "Identity vendors expand controls over AI agents and delegated authority",
+    "url": "https://www.biometricupdate.com/202612/identity-vendors-expand-controls-over-ai-agents-and-delegated-authority",
+    "tags": [
+      "AI-agent authorization",
+      "IAM",
+      "CIAM",
+      "NHI"
+    ],
+    "note": "Useful market scan covering new Transmit Security, Ping Identity, and Saviynt controls for agent identity, delegated authority, continuous authorization, and runtime policy enforcement.",
+    "score": 87
+  },
+  {
     "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
     "publishedDate": "2026-12-09",
     "id": "904d25cbadadeb69",
@@ -15,6 +32,41 @@
     ],
     "note": "SAP\u2019s December fixes include a Kyma API Gateway authorization weakness that could leave internal routes accessible without authentication when API rules overlap.",
     "score": 82
+  },
+  {
+    "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "dfc49212c98e4535",
+    "date": "2026-12-08",
+    "source": "BleepingComputer",
+    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+    "tags": [
+      "IAM",
+      "SSO",
+      "MFA bypass",
+      "Federation",
+      "NHI"
+    ],
+    "note": "CrowdStrike-linked reporting describes three compromised CAS deployments where attackers stole TOTP seeds, Kerberos keytabs, SAML signing keys, OAuth/JWT material, service-account credentials, and LAPS passwords.",
+    "score": 99
+  },
+  {
+    "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "98e24cad16545bea",
+    "date": "2026-12-08",
+    "source": "IT Pro",
+    "title": "Researchers issue alert amid HashiCorp breach claims",
+    "url": "https://www.itpro.com/cyber-resilience/data-breaches/hold-off-on-new-releases-of-affected-projects-researchers-issue-alert-after-hashicorp-breach-exposes-credentials",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "Cloud IAM",
+      "Supply chain"
+    ],
+    "note": "Reports malicious branches in HashiCorp repositories that executed credential-stealing workflows and may have exposed release-signing keys, CI tokens, SSO credentials, and cloud identity material.",
+    "score": 96
   },
   {
     "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
@@ -33,6 +85,23 @@
     ],
     "note": "An interoperability exercise involving 32 implementations tested CIMD, OAuth protected-resource flows and Enterprise-Managed Authorization for securing MCP agent interactions.",
     "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "fd2e93ce955a9adb",
+    "date": "2026-12-08",
+    "source": "Dark Reading",
+    "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+    "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+    "tags": [
+      "Compromised credentials",
+      "Secrets",
+      "Developer identity",
+      "Supply chain"
+    ],
+    "note": "Socket research details more than 3,500 malicious repositories used to distribute Mops Stealer targeting browser sessions, developer accounts, administrative accounts, wallets, and other credentials.",
+    "score": 89
   },
   {
     "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
@@ -142,6 +211,24 @@
     "score": 98
   },
   {
+    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "8a3a27dc87777389",
+    "date": "2026-12-07",
+    "source": "IT Pro",
+    "title": "Microsoft 365 device-code phishing campaign hits hundreds of organizations",
+    "url": "https://www.itpro.com/cyber-resilience/phishing/microsoft-365-device-code-phishing-campaign-hits-hundreds-of-organizations",
+    "tags": [
+      "Entra",
+      "OAuth",
+      "MFA bypass",
+      "Token theft",
+      "ITDR"
+    ],
+    "note": "Explains how device-code phishing captured access and refresh tokens, registered rogue devices, obtained Entra primary refresh tokens, and enabled persistence beyond a password reset.",
+    "score": 98
+  },
+  {
     "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
     "publishedDate": "2026-12-07",
     "id": "80850f42b87056b6",
@@ -150,32 +237,13 @@
     "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
     "tags": [
-      "Microsoft Entra",
       "Secrets",
+      "Cloud IAM",
       "OAuth",
-      "Service Accounts",
-      "Incident"
+      "Identity providers"
     ],
-    "note": "The exploited Azure API Management authorization flaw exposed client secrets, identity-provider credentials, subscription keys and other tokens, prompting CISA mitigation and secret-rotation guidance.",
+    "note": "CISA and Microsoft-linked reporting shows Azure API Management exploitation exposing identity-provider secrets, OpenID Connect client secrets, subscription keys, and management API tokens, with energy-sector targeting reported.",
     "score": 97
-  },
-  {
-    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "8a3a27dc87777389",
-    "date": "2026-12-07",
-    "source": "Microsoft Entra",
-    "title": "Microsoft 365 device-code phishing campaign hits hundreds of organizations",
-    "url": "https://www.itpro.com/cyber-resilience/phishing/microsoft-365-device-code-phishing-campaign-hits-hundreds-of-organizations",
-    "tags": [
-      "Entra",
-      "MFA Bypass",
-      "OAuth",
-      "Session Theft",
-      "ITDR"
-    ],
-    "note": "The campaign used device-code phishing to obtain tokens, register rogue Entra devices, acquire Primary Refresh Tokens, and persist into Microsoft 365 resources even after password resets. (itpro.com",
-    "score": 96
   },
   {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
@@ -213,24 +281,6 @@
     "score": 95
   },
   {
-    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "76e9c022504ca51b",
-    "date": "2026-12-07",
-    "source": "Saviynt",
-    "title": "Saviynt Launches Agent Identity Authority, an Identity Provider for Agents and Non-Human Identities",
-    "url": "https://saviynt.com/press-release/zuma-ai-agent-identity-security?hsLang=en",
-    "tags": [
-      "IGA",
-      "NHI",
-      "Machine Identity",
-      "AI Agents",
-      "Authorization"
-    ],
-    "note": "Saviynt announced general availability of an agent identity authority that preserves delegated authority across multi-agent chains and performs runtime authorization against intent and context.",
-    "score": 91
-  },
-  {
     "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
     "publishedDate": "2026-12-07",
     "id": "7eafcaee2b59a168",
@@ -265,6 +315,23 @@
     ],
     "note": "New beta capabilities discover agents across more than 30 platforms, map their tokens, API keys and service principals, and identify ownership, privilege and sensitive-data exposure gaps.",
     "score": 88
+  },
+  {
+    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "76e9c022504ca51b",
+    "date": "2026-12-07",
+    "source": "Saviynt",
+    "title": "Saviynt Launches Agent Identity Authority, an Identity Provider for Agents and Non-Human Identities",
+    "url": "https://saviynt.com/press-release/zuma-ai-agent-identity-security?hsLang=en",
+    "tags": [
+      "AI-agent authorization",
+      "IGA",
+      "NHI",
+      "Delegated authority"
+    ],
+    "note": "A substantive product move that gives agents verifiable identities, preserves authority across multi-agent delegation, and evaluates intent-aware authorization at runtime.",
+    "score": 84
   },
   {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
@@ -317,6 +384,24 @@
     ],
     "note": "Describes an agentic SecOps beta that uses time-limited IAM delegation and requires analyst approval for disruptive actions such as disabling access keys or isolating instances.",
     "score": 74
+  },
+  {
+    "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
+    "publishedDate": "2026-12-05",
+    "id": "16645d43d704bef3",
+    "date": "2026-12-05",
+    "source": "Internet Crime Complaint Center",
+    "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector",
+    "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+    "tags": [
+      "ITDR",
+      "OAuth",
+      "Cloud IAM",
+      "NHI",
+      "Incident response"
+    ],
+    "note": "The FBI documents machine-speed attacks using ARTEX and related frameworks, including automated credential discovery, OAuth application changes, SSH-key additions, account creation, and cloud-resource abuse.",
+    "score": 98
   },
   {
     "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
@@ -387,6 +472,24 @@
     ],
     "note": "Shows how open dynamic client registration combined with redirect validation, CSRF, or consent-binding failures enabled one-click account takeover paths in three major MCP integrations.",
     "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
+    "publishedDate": "2026-12-01",
+    "id": "0ae14aaf747e87c3",
+    "date": "2026-12-01",
+    "source": "AWS",
+    "title": "AWS Identity and Access Management announces support for agent and workload identity (preview",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+    "tags": [
+      "AWS",
+      "NHI",
+      "Workload identity",
+      "AI-agent authorization",
+      "SPIFFE"
+    ],
+    "note": "AWS introduces verifiable SPIFFE-compliant agent and workload identities, short-lived credentials, an IAM credential broker, and enterprise-managed authorization for AWS MCP access.",
+    "score": 91
   },
   {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
@@ -3375,107 +3478,5 @@
     ],
     "note": "Material\u2019s follow-up tracks a live-proxy campaign that used calendar invitations to capture authenticated Google sessions despite passwords and second-factor approval, and reports takedown of 897 campaign domains.",
     "score": 90
-  },
-  {
-    "firstSeenAt": "2026-11-03T12:45:20.456659-07:00",
-    "publishedDate": "2026-10-30",
-    "id": "2c2f5ba60b52f844",
-    "date": "2026-10-30",
-    "source": "Cathay Pacific",
-    "title": "Personal data security incident involving a third-party service provider",
-    "url": "https://www.cathaypacific.com/cx/en_IE/latest-news/security-and-operational-changes/personal-data-security.html",
-    "tags": [
-      "Incident",
-      "NHI",
-      "Third-Party Risk",
-      "Credentials"
-    ],
-    "note": "Cathay reported that an attacker used credentials assigned to an Amadeus system account to access reservation data affecting about 53,000 bookings, highlighting long-lived or insufficiently monitored service-account risk.",
-    "score": 89
-  },
-  {
-    "firstSeenAt": "2026-10-31T06:59:17.934577-06:00",
-    "publishedDate": "2026-10-30",
-    "id": "ee72629317ef81d9",
-    "date": "2026-10-30",
-    "source": "CISA / BleepingComputer",
-    "title": "CISA says max severity GitLab flaw now exploited in the wild",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-max-severity-gitlab-flaw-in-attacks/amp/",
-    "tags": [
-      "Secrets",
-      "CI/CD",
-      "NHI",
-      "Vulnerability"
-    ],
-    "note": "The actively exploited GitLab flaw enables unauthenticated code execution on self-managed instances, raising immediate concerns for CI/CD credentials, runners, repositories, and deployment identities.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-10-31T00:12:24.343667-06:00",
-    "publishedDate": "2026-10-30",
-    "id": "b6b54126f4305cab",
-    "date": "2026-10-30",
-    "source": "Oracle Cloud Infrastructure",
-    "title": "Building trusted access for AI agents with OCI IAM",
-    "url": "https://blogs.oracle.com/cloud-infrastructure/building-trusted-access-for-ai-agents-with-oci-iam",
-    "tags": [
-      "AI Agents",
-      "IAM",
-      "Authorization",
-      "MCP",
-      "Human-in-the-Loop"
-    ],
-    "note": "Oracle describes IAM patterns for agent access to enterprise tools, including OAuth support for MCP, action-bound human approval and authorization decisions that distinguish user entitlement from approval of a specific agent action.",
-    "score": 86
-  },
-  {
-    "firstSeenAt": "2026-10-31T06:59:17.934577-06:00",
-    "publishedDate": "2026-10-30",
-    "id": "2676ebabd2430694",
-    "date": "2026-10-30",
-    "source": "FIDO Alliance",
-    "title": "Biometric Update: FIDO Alliance counts 7 billion passkeys as adoption gains momentum",
-    "url": "https://fidoalliance.org/biometric-update-fido-alliance-counts-7-billion-passkeys-as-adoption-gains-momentum/",
-    "tags": [
-      "Passkeys",
-      "FIDO",
-      "Authentication"
-    ],
-    "note": "FIDO reports its 2026 Passkey Index findings, including broad account eligibility but a substantial enrollment gap, and introduces a deployment rubric useful for practitioners planning adoption and measuring real usage.",
-    "score": 84
-  },
-  {
-    "firstSeenAt": "2026-11-01T00:44:53.040944-06:00",
-    "publishedDate": "2026-10-30",
-    "id": "77f66563a1464511",
-    "date": "2026-10-30",
-    "source": "ITPro",
-    "title": "\u2018A severe operational failure that places the physical safety of undercover personnel at direct risk\u2019: Hacktivist group leaks data on 40,000 Department of Homeland Security staff",
-    "url": "https://www.itpro.com/security/data-breaches/a-severe-operational-failure-that-places-the-physical-safety-of-undercover-personnel-at-direct-risk-hacktivist-group-leaks-data-on-40-000-department-of-homeland-security-staff",
-    "tags": [
-      "Incident",
-      "Okta",
-      "IAM",
-      "Compromised Credentials"
-    ],
-    "note": "ITPro reports a hacktivist claim that exposed DHS credentials were used through Okta; DHS was still investigating, so the identity-control attribution remains preliminary rather than confirmed.",
-    "score": 72
-  },
-  {
-    "firstSeenAt": "2026-10-30T07:27:06.017399-06:00",
-    "publishedDate": "2026-10-29",
-    "id": "bf3026d4c625e902",
-    "date": "2026-10-29",
-    "source": "WIRED",
-    "title": "A Defense Contractor Gave Their Personal AI Agent Access to a Secure Pentagon System",
-    "url": "https://www.wired.com/story/a-defense-contractor-gave-their-personal-ai-agent-access-to-a-secure-pentagon-system/",
-    "tags": [
-      "AI-agent authorization",
-      "NHI",
-      "PAM",
-      "credential exposure"
-    ],
-    "note": "A reported DoD incident shows how granting a personal coding agent administrative access to a production environment led to exfiltration of contractor credentials, passwords and network information.",
-    "score": 97
   }
 ]
