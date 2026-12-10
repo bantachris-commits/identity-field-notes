@@ -1,5 +1,38 @@
 [
   {
+    "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
+    "publishedDate": "2026-12-10",
+    "id": "685b9fe2904660a8",
+    "date": "2026-12-10",
+    "source": "SiliconANGLE",
+    "title": "Exclusive: Speakeasy introduces 'Okta for agents' to manage identities",
+    "url": "https://siliconangle.com/2026/12/10/exclusive-speakeasy-introduces-okta-for-agents/",
+    "tags": [
+      "AI-agent authorization",
+      "NHI",
+      "IAM"
+    ],
+    "note": "A newly launched agent-identity module links agents to accountable owners, issues short-lived credentials, and makes authorization decisions per tool call.",
+    "score": 86
+  },
+  {
+    "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
+    "publishedDate": "2026-12-09",
+    "id": "022dcbb719823460",
+    "date": "2026-12-09",
+    "source": "BleepingComputer",
+    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+    "tags": [
+      "NHI",
+      "machine identity",
+      "secrets",
+      "incident"
+    ],
+    "note": "The follow-up reports unauthorized access to HCP Terraform and service suspension, while distinguishing the cloud incident from the earlier CI bot compromise.",
+    "score": 94
+  },
+  {
     "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
     "publishedDate": "2026-12-09",
     "id": "520f9e9701ef429a",
@@ -52,6 +85,58 @@
     "score": 99
   },
   {
+    "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "98b19bb73c393ad2",
+    "date": "2026-12-08",
+    "source": "Cloud Security Alliance",
+    "title": "Short-Term Mitigations",
+    "url": "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/12/CSA_research_note_llm_assisted_apereo_cas_sso_compromise_20261208-csa-styled.pdf#page=9",
+    "tags": [
+      "ITDR",
+      "SSO",
+      "OAuth",
+      "incident",
+      "secrets"
+    ],
+    "note": "This research note analyzes three Apereo CAS compromises involving an identity-provider tier, stolen TOTP seeds and signing material, and LLM-assisted post-exploitation.",
+    "score": 99
+  },
+  {
+    "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "1045c03d79c0d49e",
+    "date": "2026-12-08",
+    "source": "CrowdStrike",
+    "title": "December 2026 Patch Tuesday: Updates and Analysis",
+    "url": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
+    "tags": [
+      "Microsoft Entra",
+      "hybrid identity",
+      "privilege escalation",
+      "ITDR"
+    ],
+    "note": "The analysis covers CVE-2026-20961, an Entra Connect hard-match authorization flaw that could let an attacker with on-premises write access seize a privileged cloud identity.",
+    "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "46280b52c639831f",
+    "date": "2026-12-08",
+    "source": "OpenID Foundation",
+    "title": "Securing AI agents: MCP interoperability results at Gartner",
+    "url": "https://openid.net/securing-ai-agents-mcp-interoperability-results-at-gartner/",
+    "tags": [
+      "AI-agent authorization",
+      "OAuth",
+      "OpenID",
+      "MCP"
+    ],
+    "note": "Reports interoperability testing across 32 implementations for CIMD, MCP OAuth, and Enterprise-Managed Authorization using ID-JAG.",
+    "score": 97
+  },
+  {
     "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
     "publishedDate": "2026-12-08",
     "id": "98e24cad16545bea",
@@ -71,20 +156,19 @@
   {
     "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
     "publishedDate": "2026-12-08",
-    "id": "46280b52c639831f",
+    "id": "a35fd193000cee0c",
     "date": "2026-12-08",
-    "source": "OpenID Foundation",
-    "title": "Securing AI agents: MCP interoperability results at Gartner",
-    "url": "https://openid.net/securing-ai-agents-mcp-interoperability-results-at-gartner/",
+    "source": "HashiCorp",
+    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 8, 2026",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-8-2026/78844",
     "tags": [
-      "OpenID",
-      "OAuth",
-      "MCP",
-      "AI Agents",
-      "Authorization"
+      "NHI",
+      "machine identity",
+      "secrets",
+      "supply chain"
     ],
-    "note": "An interoperability exercise involving 32 implementations tested CIMD, OAuth protected-resource flows and Enterprise-Managed Authorization for securing MCP agent interactions.",
-    "score": 94
+    "note": "HashiCorp's primary disclosure covers unauthorized CI activity, possible access to build and signing credentials, credential rotation, and restrictions on new releases.",
+    "score": 96
   },
   {
     "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
@@ -157,6 +241,39 @@
     "score": 84
   },
   {
+    "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "5754d2103070ac0e",
+    "date": "2026-12-08",
+    "source": "Ping Identity",
+    "title": "Ping Identity Expands Identity for AI to Detect and Control Agents Acting on Behalf of Consumers",
+    "url": "https://press.pingidentity.com/2026-12-08-Ping-Identity-Expands-Identity-for-AI-to-Detect-and-Control-Agents-Acting-on-Behalf-of-Consumers",
+    "tags": [
+      "CIAM",
+      "AI-agent authorization",
+      "OAuth"
+    ],
+    "note": "The expansion adds point-of-action controls for consumer agents, including delegated authority, consent, confirmation, policy enforcement, and revocation.",
+    "score": 84
+  },
+  {
+    "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "b883889dfee0f7de",
+    "date": "2026-12-08",
+    "source": "SailPoint",
+    "title": "SailPoint Announces Fiscal Third Quarter 2027 Results",
+    "url": "https://investor.sailpoint.com/news-releases/news-release-details/sailpoint-announces-fiscal-third-quarter-2027-results",
+    "tags": [
+      "IGA",
+      "NHI",
+      "AI-agent authorization",
+      "market"
+    ],
+    "note": "Beyond financial results, the release reports AI-driven ARR above target and highlights autonomous agents, identity security posture management, runtime authorization, and kill-switch capabilities.",
+    "score": 75
+  },
+  {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
     "publishedDate": "2026-12-08",
     "id": "e274595e8722e88d",
@@ -191,24 +308,6 @@
     ],
     "note": "Three CAS compromises exposed roughly 9,000 TOTP seeds plus Kerberos keytabs and SAML/OAuth signing material, demonstrating how an SSO compromise can become an enterprise-wide token-forging event.",
     "score": 100
-  },
-  {
-    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "a35fd193000cee0c",
-    "date": "2026-12-07",
-    "source": "HashiCorp",
-    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
-    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-8-2026/78844",
-    "tags": [
-      "NHI",
-      "Machine Identity",
-      "Secrets",
-      "Supply Chain",
-      "Incident"
-    ],
-    "note": "HashiCorp\u2019s disclosure covers malicious activity involving CI bot accounts and ongoing assessment of build, signing and distribution credentials, with customers advised to pin dependencies and pause automated upgrades.",
-    "score": 98
   },
   {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
@@ -325,13 +424,12 @@
     "title": "Saviynt Launches Agent Identity Authority, an Identity Provider for Agents and Non-Human Identities",
     "url": "https://saviynt.com/press-release/zuma-ai-agent-identity-security?hsLang=en",
     "tags": [
-      "AI-agent authorization",
       "IGA",
       "NHI",
-      "Delegated authority"
+      "AI-agent authorization"
     ],
-    "note": "A substantive product move that gives agents verifiable identities, preserves authority across multi-agent delegation, and evaluates intent-aware authorization at runtime.",
-    "score": 84
+    "note": "Saviynt made generally available an agent identity provider that binds delegated authority to verifiable agent identities across multi-agent workflows.",
+    "score": 88
   },
   {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
@@ -454,6 +552,22 @@
       "Federation"
     ],
     "note": "Covers ISO/IEC publication of OpenID for Identity Assurance 1.0, an important standards milestone for portable, auditable identity-verification claims.",
+    "score": 78
+  },
+  {
+    "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
+    "publishedDate": "2026-12-02",
+    "id": "5467141c4d318066",
+    "date": "2026-12-02",
+    "source": "Google Cloud",
+    "title": "How Confidential Agents can help you achieve continuous compliance",
+    "url": "https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance",
+    "tags": [
+      "AI-agent authorization",
+      "NHI",
+      "cloud IAM"
+    ],
+    "note": "Google Cloud's piece examines hardware-rooted protection and continuous compliance for confidential AI agents, relevant to workload identity and high-risk agent execution.",
     "score": 78
   },
   {
@@ -3357,126 +3471,5 @@
     ],
     "note": "Binance reports approximately $6.3 billion in unauthorized hot-wallet withdrawals and says its initial engineer-laptop theory was incomplete, making this a major case study in DevOps access paths, service-container privilege, and authorization controls.",
     "score": 94
-  },
-  {
-    "firstSeenAt": "2026-11-03T12:45:20.456659-07:00",
-    "publishedDate": "2026-10-30",
-    "id": "701a4bd948c862c2",
-    "date": "2026-10-30",
-    "source": "Binance",
-    "title": "Security Incident Update (2026-10-30",
-    "url": "https://www.binance.com/en-IN/square/post/382736847211186",
-    "tags": [
-      "Incident",
-      "PAM",
-      "NHI",
-      "Authorization",
-      "Compromised Credentials"
-    ],
-    "note": "Binance\u2019s initial account links a roughly $6.3 billion hot-wallet theft to a potentially compromised DevOps engineer laptop, access to a service container, and unauthorized withdrawal transactions.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-11-06T00:18:32.237732-07:00",
-    "publishedDate": "2026-10-30",
-    "id": "de66b0ddb93d6b4f",
-    "date": "2026-10-30",
-    "source": "Binance",
-    "title": "Security Incident Update (2026-10-30",
-    "url": "https://www.binance.com/en-GB/support/announcement/security-incident-update-2026-10-30-c5a8729a97ac486d963784d96c5642d7",
-    "tags": [
-      "Incident",
-      "PAM",
-      "Secrets",
-      "Excessive privilege",
-      "Service-account abuse"
-    ],
-    "note": "Binance\u2019s primary disclosure attributes a roughly $6.3 billion theft to a compromised DevOps engineer laptop, access to a service container and unauthorized withdrawal transactions.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-10-31T15:49:53.500584-06:00",
-    "publishedDate": "2026-10-30",
-    "id": "bf6d0a1c66992012",
-    "date": "2026-10-30",
-    "source": "IETF",
-    "title": "Binding Agent Dialogs to WIMSE and OAuth Credentials",
-    "url": "https://datatracker.ietf.org/doc/html/draft-reddy-wimse-oauth-dialog-binding",
-    "tags": [
-      "AI Agents",
-      "OAuth",
-      "Workload Identity",
-      "Authorization"
-    ],
-    "note": "The draft addresses a key agent-authorization gap by binding dialog context to WIMSE and OAuth credentials, helping receivers detect context swapping and prevent a token obtained in one agent interaction from being replayed in another.",
-    "score": 93
-  },
-  {
-    "firstSeenAt": "2026-11-01T00:44:53.040944-06:00",
-    "publishedDate": "2026-10-30",
-    "id": "96a0f026f2e040c0",
-    "date": "2026-10-30",
-    "source": "BleepingComputer",
-    "title": "Malicious Claude Code extension on Cursor planted SSH backdoors",
-    "url": "https://www.bleepingcomputer.com/news/security/malicious-claude-code-extension-on-cursor-planted-ssh-backdoors/",
-    "tags": [
-      "NHI",
-      "Secrets management",
-      "AI-agent authorization",
-      "PAM"
-    ],
-    "note": "A trojanized AI coding extension added attacker SSH keys, persistence and reverse-tunnel logic while exposing host details and names of environment variables associated with sensitive credentials.",
-    "score": 92
-  },
-  {
-    "firstSeenAt": "2026-11-03T23:56:23.199761-07:00",
-    "publishedDate": "2026-10-30",
-    "id": "9f3f08ad13b1ad49",
-    "date": "2026-10-30",
-    "source": "IETF OAuth Working Group",
-    "title": "Revocation Closure and Authority Epochs for Agent Delegation",
-    "url": "https://datatracker.ietf.org/doc/draft-watts-oauth-agent-revocation-closure/",
-    "tags": [
-      "OAuth",
-      "AI-agent authorization",
-      "ITDR",
-      "Token abuse"
-    ],
-    "note": "The proposal addresses why revoking one token may not close agent authority after token exchange, child-agent delegation, queued work, caching, or multi-domain execution.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-01T00:44:53.040944-06:00",
-    "publishedDate": "2026-10-30",
-    "id": "cd5ec976f11495e7",
-    "date": "2026-10-30",
-    "source": "BleepingComputer",
-    "title": "Binance links $6.3 billion crypto theft to compromised DevOps laptop",
-    "url": "https://www.bleepingcomputer.com/news/security/binance-links-63-billion-crypto-theft-compromised-devops-laptop/",
-    "tags": [
-      "PAM",
-      "NHI",
-      "Excessive privilege",
-      "Compromised credentials"
-    ],
-    "note": "Binance attributes the theft to compromise of a DevOps engineer's laptop followed by access to a service container and unauthorized withdrawal transactions, highlighting privileged workload and authorization controls.",
-    "score": 90
-  },
-  {
-    "firstSeenAt": "2026-11-06T00:18:32.237732-07:00",
-    "publishedDate": "2026-10-30",
-    "id": "f03f486a382e44d2",
-    "date": "2026-10-30",
-    "source": "Material Security",
-    "title": "897 Domains Later: How Operation CloudFire Burned the Calendar Invite Campaign",
-    "url": "https://material.security/resources/897-domains-later-how-operation-cloudfire-burned-the-calendar-invite-campaign",
-    "tags": [
-      "Incident",
-      "MFA bypass",
-      "Session/token abuse",
-      "Phishing-resistant MFA"
-    ],
-    "note": "Material\u2019s follow-up tracks a live-proxy campaign that used calendar invitations to capture authenticated Google sessions despite passwords and second-factor approval, and reports takedown of 897 campaign domains.",
-    "score": 90
   }
 ]
