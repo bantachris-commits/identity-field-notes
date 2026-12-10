@@ -1,5 +1,58 @@
 [
   {
+    "id": "2026-12-10-morning-brief",
+    "date": "2026-12-10",
+    "coverageDate": "2026-12-09",
+    "edition": "MORNING EDITION // 2026.12.10",
+    "title": "Identity Field Notes: Terraform Breach, Agent Authority and SAP Access Flaws",
+    "dek": "Highlights from 2026-12-09. Yesterday\u2019s verified identity news centered on HashiCorp\u2019s HCP Terraform compromise, emerging controls for AI-agent authority, and critical SAP authorization weaknesses.",
+    "tags": [
+      "Machine IAM",
+      "Incident",
+      "Authorization",
+      "AI-agent identity"
+    ],
+    "readTime": "6 min",
+    "featured": true,
+    "generatedBy": "OpenAI gpt-5.6-luna + web search",
+    "disclosure": "AI-generated morning recap of articles published on 2026-12-09, verified against linked sources. Edition dated 2026-12-10; coverage uses America/Denver. Verify material details at the source.",
+    "stories": [
+      {
+        "kicker": "Breach",
+        "title": "HashiCorp suspends HCP Terraform after confirming cloud-environment breach",
+        "summary": "HashiCorp suspended HCP Terraform after discovering unauthorized access to its hosted environment. The company has not yet disclosed when access began, whether customer data was accessed, or how many customers may be affected. HashiCorp has not established whether the incident is related to the earlier compromise of GitHub bot accounts and exposed credentials.",
+        "why": "The incident puts machine identity, CI/CD credentials, release integrity and infrastructure-state access in the same risk chain. Customers should review HCP Terraform activity, audit automation identities and tokens, pin provider dependencies, and avoid assuming that validly signed or automatically fetched artifacts are trustworthy until HashiCorp\u2019s investigation and credential rotation are complete.",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+        "confidence": "Independent reporting",
+        "published_date": "2026-12-09",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Machine IAM",
+        "title": "Identity vendors move AI-agent controls toward delegated authority and runtime policy",
+        "summary": "Transmit Security, Ping Identity and Saviynt announced capabilities for detecting AI agents, binding actions to the human or system that authorized them, and enforcing policies during execution. The offerings cover agent identity, customer-delegated permissions, continuous authorization, risk signals and agent-to-agent authority chains. The claims are vendor-reported and represent competing approaches rather than an established standard.",
+        "why": "The important shift is from authenticating an agent to evaluating what authority it carries, whether that authority can be delegated, and whether each action remains within scope. Practitioners should demand explicit mandate boundaries, revocation semantics, human-confirmation triggers, durable audit evidence and interoperability before treating agent identity products as enterprise authorization controls.",
+        "source": "Biometric Update",
+        "url": "https://www.biometricupdate.com/202612/identity-vendors-expand-controls-over-ai-agents-and-delegated-authority",
+        "confidence": "Vendor claim",
+        "published_date": "2026-12-09",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Authorization",
+        "title": "SAP patches critical Commerce Cloud and Kyma API Gateway access flaws",
+        "summary": "SAP\u2019s December security updates address 24 vulnerabilities, including two maximum-severity issues. One Commerce Cloud flaw could expose internal components to unauthenticated attackers, while a Kyma API Gateway authorization weakness could leave protected routes reachable when API rules overlap, enabling unauthorized access to or modification of backend records.",
+        "why": "The Kyma issue is a reminder that authorization policy composition can fail even when individual rules appear correct. Teams should prioritize the relevant SAP updates, test overlapping route and policy conditions, verify that internal endpoints fail closed, and include authorization-conflict cases in regression testing for API gateways and service meshes.",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+        "confidence": "Independent reporting",
+        "published_date": "2026-12-09",
+        "aiGenerated": true
+      }
+    ]
+  },
+  {
     "id": "2026-12-08-morning-brief",
     "date": "2026-12-08",
     "coverageDate": "2026-12-07",
@@ -13,7 +66,7 @@
       "Identity Threat"
     ],
     "readTime": "6 min",
-    "featured": true,
+    "featured": false,
     "generatedBy": "OpenAI gpt-5.6-luna + web search",
     "disclosure": "AI-generated morning recap of articles published on 2026-12-07, verified against linked sources. Edition dated 2026-12-08; coverage uses America/Denver. Verify material details at the source.",
     "stories": [
