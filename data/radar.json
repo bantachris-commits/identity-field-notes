@@ -1,5 +1,23 @@
 [
   {
+    "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
+    "publishedDate": "2026-12-10",
+    "id": "9a00e5c608d29768",
+    "date": "2026-12-10",
+    "source": "FIDO Alliance",
+    "title": "From Seoul to Hong Kong: Passkeys, Trust, and What Comes Next",
+    "url": "https://fidoalliance.org/from-seoul-to-hong-kong-passkeys-trust-and-what-comes-next/",
+    "tags": [
+      "Passkeys",
+      "FIDO",
+      "Account Recovery",
+      "AI Agents",
+      "Standards"
+    ],
+    "note": "FIDO highlights the next passkey-control issues beyond login, including SMS fallback, account recovery, phone-number possession verification, digital credentials and authentication for AI agents.",
+    "score": 87
+  },
+  {
     "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
     "publishedDate": "2026-12-10",
     "id": "685b9fe2904660a8",
@@ -171,6 +189,24 @@
     "score": 96
   },
   {
+    "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "81a94ea5c2be472d",
+    "date": "2026-12-08",
+    "source": "Ally Security",
+    "title": "International Bancshares cloud-records data theft",
+    "url": "https://www.ally.security/incidents/international-bancshares-cloud-records-data-theft-2026",
+    "tags": [
+      "IAM",
+      "Social Engineering",
+      "Cloud IAM",
+      "Credentials",
+      "Incident Response"
+    ],
+    "note": "The incident brief attributes access to an offsite cloud account to impersonation of company personnel in communications with an employee, making it a useful case study in social-engineering-resistant access controls.",
+    "score": 90
+  },
+  {
     "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
     "publishedDate": "2026-12-08",
     "id": "fd2e93ce955a9adb",
@@ -299,14 +335,14 @@
     "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
     "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
     "tags": [
-      "ITDR",
+      "IAM",
       "SSO",
       "MFA",
       "OAuth",
-      "Token Security",
-      "Incident"
+      "ITDR",
+      "AI"
     ],
-    "note": "Three CAS compromises exposed roughly 9,000 TOTP seeds plus Kerberos keytabs and SAML/OAuth signing material, demonstrating how an SSO compromise can become an enterprise-wide token-forging event.",
+    "note": "CrowdStrike details three compromises of Apereo CAS in which attackers stole roughly 9,000 TOTP seeds plus SAML and OAuth/JWT signing material capable of enabling token forgery and MFA bypass.",
     "score": 100
   },
   {
@@ -325,6 +361,24 @@
       "ITDR"
     ],
     "note": "Explains how device-code phishing captured access and refresh tokens, registered rogue devices, obtained Entra primary refresh tokens, and enabled persistence beyond a password reset.",
+    "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "8eb68a055d984b1a",
+    "date": "2026-12-07",
+    "source": "HashiCorp",
+    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844/1",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "Service Accounts",
+      "Cloud IAM",
+      "Supply Chain"
+    ],
+    "note": "HashiCorp\u2019s bulletin, updated December 9, confirms unauthorized access to HCP Terraform and ongoing investigation of CI credentials used for build, signing and distribution workflows.",
     "score": 98
   },
   {
@@ -363,6 +417,41 @@
     "score": 96
   },
   {
+    "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "2cc54c591107b35f",
+    "date": "2026-12-07",
+    "source": "Dromara MaxKey / GitHub Security Advisory",
+    "title": "MaxKey: Passkey Binding Does Not Verify User Identity or Login State, Allowing Pre-authentication Administrator Account Takeover",
+    "url": "https://github.com/dromara/MaxKey/security/advisories/GHSA-q2xr-792r-2r22",
+    "tags": [
+      "IAM",
+      "Passkeys",
+      "Authentication",
+      "Account Takeover"
+    ],
+    "note": "The advisory describes an unauthenticated passkey-registration flaw that can bind an attacker-controlled passkey to another user, including the default administrator account.",
+    "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "43c87d4be6aadd75",
+    "date": "2026-12-07",
+    "source": "Dromara MaxKey / GitHub Security Advisory",
+    "title": "MaxKey: Hard-coded Default Private Key Allows Impersonation of Any Existing Enabled User",
+    "url": "https://github.com/dromara/MaxKey/security/advisories/GHSA-98j5-7h45-7gj9",
+    "tags": [
+      "IAM",
+      "JWT",
+      "Authentication",
+      "Secrets",
+      "Account Takeover"
+    ],
+    "note": "Affected MaxKey images contain a reusable private key that lets unauthenticated attackers forge JWTs and impersonate enabled users, including administrators.",
+    "score": 96
+  },
+  {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
     "publishedDate": "2026-12-07",
     "id": "984b97d61b2cc56b",
@@ -378,6 +467,24 @@
     ],
     "note": "HashiCorp reports potentially malicious activity in CI systems, including possible exposure of build, signing, and distribution credentials; users should pause automated upgrades and review dependency provenance while the investigation continues. (discuss.hashicorp.com",
     "score": 95
+  },
+  {
+    "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "d3d95ed5dab4dd97",
+    "date": "2026-12-07",
+    "source": "SecurityWeek",
+    "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+    "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+    "tags": [
+      "OAuth",
+      "Tokens",
+      "Service Accounts",
+      "Secrets",
+      "Session Security"
+    ],
+    "note": "Mixpanel revoked pre-incident API secrets, OAuth-connected applications and service-account credentials after an attack involving a third-party software vulnerability.",
+    "score": 94
   },
   {
     "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
@@ -3368,108 +3475,5 @@
     ],
     "note": "GTIG and Mandiant report real intrusions using agentic offensive frameworks such as ARTEX, Hexstrike and CAIRN, emphasizing machine-speed abuse of compromised credentials and the need for short-lived credentials and behavioral detection.",
     "score": 98
-  },
-  {
-    "firstSeenAt": "2026-10-31T06:59:17.934577-06:00",
-    "publishedDate": "2026-10-30",
-    "id": "8064c295189a4723",
-    "date": "2026-10-30",
-    "source": "Binance / BleepingComputer",
-    "title": "Binance links $6.3 billion crypto theft to compromised DevOps laptop",
-    "url": "https://www.bleepingcomputer.com/news/security/binance-links-63-billion-crypto-theft-to-compromised-devops-laptop/amp/",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "Privileged Access",
-      "Incident"
-    ],
-    "note": "Binance attributed unauthorized withdrawal transactions to access obtained through a compromised DevOps laptop and service container, making this a high-impact case study in workload authorization and developer-endpoint trust.",
-    "score": 98
-  },
-  {
-    "firstSeenAt": "2026-11-01T00:44:53.040944-06:00",
-    "publishedDate": "2026-10-30",
-    "id": "de035062107f053e",
-    "date": "2026-10-30",
-    "source": "Chainalysis",
-    "title": "Updated Nov 10: Chainalysis Security Incident Information",
-    "url": "https://www.chainalysis.com/blog/security-incident-october-30/",
-    "tags": [
-      "Incident",
-      "Session Tokens",
-      "Credentials",
-      "MFA",
-      "ITDR"
-    ],
-    "note": "A material incident update confirmed exposure of customer usernames, password hashes and live tokens, following an earlier disclosure that initially said credentials and session tokens were not accessed.",
-    "score": 97
-  },
-  {
-    "firstSeenAt": "2026-11-01T00:44:53.040944-06:00",
-    "publishedDate": "2026-10-30",
-    "id": "ec6a0a4e6dc90e2f",
-    "date": "2026-10-30",
-    "source": "Wiz Research",
-    "title": "\u201cBlack October\u201d for AI Developer Platforms",
-    "url": "https://www.wiz.io/blog/black-october-for-ai-developer-platforms",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "AI-agent authorization",
-      "Cloud IAM"
-    ],
-    "note": "A useful cross-incident analysis of attacks against at least nine AI developer platforms, with credential access, exposed environment variables and stolen AI keys emerging as recurring control failures.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-11-01T11:03:34.904173-07:00",
-    "publishedDate": "2026-10-30",
-    "id": "b92d627b0562b1c3",
-    "date": "2026-10-30",
-    "source": "Binance",
-    "title": "Security Incident Update 2 (2026-10-30",
-    "url": "https://www.binance.com/en-TR/support/announcement/detail/d3306d9dca5243548c813b605e1d1751",
-    "tags": [
-      "PAM",
-      "privilege",
-      "secrets",
-      "incident response"
-    ],
-    "note": "Binance reports approximately $6.3 billion in unauthorized withdrawals, an initially suspected compromised DevOps laptop, additional breach points, and revoked authorizations.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-11-04T12:53:23.585822-07:00",
-    "publishedDate": "2026-10-30",
-    "id": "ad4296e15ebcf305",
-    "date": "2026-10-30",
-    "source": "Microsoft Security",
-    "title": "From help desk impersonation to AD CS abuse: Investigating ESC1 and ESC8 intrusion paths",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/10/30/help-desk-impersonation-ad-cs-abuse-investigating-esc1-esc8-intrusion-paths/",
-    "tags": [
-      "Active Directory",
-      "ITDR",
-      "Privileged Identity",
-      "MFA Bypass"
-    ],
-    "note": "Detailed primary research shows Teams help-desk impersonation leading to Quick Assist access, AD CS certificate abuse, privileged identity takeover and the persistence problem of containment exclusions.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-11-01T15:18:49.808853-07:00",
-    "publishedDate": "2026-10-30",
-    "id": "b435b9d5fb8e7891",
-    "date": "2026-10-30",
-    "source": "Binance",
-    "title": "Security Incident Update 2 (2026-10-30",
-    "url": "https://www.binance.com/en/support/announcement/detail/d3306d9dca5243548c813b605e1d1751",
-    "tags": [
-      "Incident",
-      "PAM",
-      "Secrets",
-      "Privilege"
-    ],
-    "note": "Binance reports approximately $6.3 billion in unauthorized hot-wallet withdrawals and says its initial engineer-laptop theory was incomplete, making this a major case study in DevOps access paths, service-container privilege, and authorization controls.",
-    "score": 94
   }
 ]
