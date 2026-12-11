@@ -1,5 +1,47 @@
 [
   {
+    "id": "2026-12-11-morning-brief",
+    "date": "2026-12-11",
+    "coverageDate": "2026-12-10",
+    "edition": "MORNING EDITION // 2026.12.11",
+    "title": "Identity Field Notes: Trust Moves Beyond the Login",
+    "dek": "Highlights from 2026-12-10. Yesterday\u2019s strongest identity stories focused on closing passkey recovery gaps and giving AI agents accountable, task-scoped identities.",
+    "tags": [
+      "IAM",
+      "Authentication",
+      "Machine IAM",
+      "AI Agents"
+    ],
+    "readTime": "5 min",
+    "featured": true,
+    "generatedBy": "OpenAI gpt-5.6-luna + web search",
+    "disclosure": "AI-generated morning recap of articles published on 2026-12-10, verified against linked sources. Edition dated 2026-12-11; coverage uses America/Denver. Verify material details at the source.",
+    "stories": [
+      {
+        "kicker": "Standards",
+        "title": "FIDO shifts passkey attention to recovery, phone possession and agent trust",
+        "summary": "In a December 10, 2026 update, FIDO Alliance described the next passkey-control challenges as account recovery, SMS fallback, phone-number possession and digital credentials. It also outlined work with W3C and carrier organizations on a cryptographic method for proving control of a phone number without disclosing it, while positioning open standards as foundational for authenticating AI agents. ([fidoalliance.org](https://fidoalliance.org/from-seoul-to-hong-kong-passkeys-trust-and-what-comes-next/))",
+        "why": "Passkey deployments remain vulnerable if recovery and fallback paths are weaker than the primary authenticator. Practitioners should evaluate recovery as part of the authentication assurance level\u2014not as an operational exception\u2014and track how phone possession and agent authentication standards develop.",
+        "source": "FIDO Alliance",
+        "url": "https://fidoalliance.org/from-seoul-to-hong-kong-passkeys-trust-and-what-comes-next/",
+        "confidence": "Primary source",
+        "published_date": "2026-12-10",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Machine IAM",
+        "title": "Speakeasy launches an agent-identity module built around accountable, short-lived access",
+        "summary": "Speakeasy introduced an Agent Identity module that assigns AI agents distinct identities, links them to human owners and applies authorization decisions per tool call. SiliconANGLE reports that the system integrates with Okta, Microsoft Entra and Google SSO, supports short-lived credentials and approval gates, and uses an MCP gateway for runtime authorization; intent-based controls remain under development. ([siliconangle.com](https://siliconangle.com/2026/12/10/exclusive-speakeasy-introduces-okta-for-agents/))",
+        "why": "The useful shift is from treating agents as opaque service accounts to making their owner, task, credential lifetime and tool-level actions auditable. The claims are vendor-reported, so buyers should test identity provenance, revocation latency, delegated-authority boundaries and whether per-call policy survives complex multi-agent workflows.",
+        "source": "SiliconANGLE",
+        "url": "https://siliconangle.com/2026/12/10/exclusive-speakeasy-introduces-okta-for-agents/",
+        "confidence": "Independent reporting",
+        "published_date": "2026-12-10",
+        "aiGenerated": true
+      }
+    ]
+  },
+  {
     "id": "2026-12-10-morning-brief",
     "date": "2026-12-10",
     "coverageDate": "2026-12-09",
@@ -13,7 +55,7 @@
       "AI-agent identity"
     ],
     "readTime": "6 min",
-    "featured": true,
+    "featured": false,
     "generatedBy": "OpenAI gpt-5.6-luna + web search",
     "disclosure": "AI-generated morning recap of articles published on 2026-12-09, verified against linked sources. Edition dated 2026-12-10; coverage uses America/Denver. Verify material details at the source.",
     "stories": [
