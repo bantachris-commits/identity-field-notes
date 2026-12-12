@@ -1,5 +1,38 @@
 [
   {
+    "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
+    "publishedDate": "2026-12-12",
+    "id": "7addf3f340350ef7",
+    "date": "2026-12-12",
+    "source": "SecurityWeek",
+    "title": "Avant Data Breach Impacts Close to 11 Million People",
+    "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/amp/",
+    "tags": [
+      "Compromised Credentials",
+      "Third-Party Risk",
+      "Data Breach"
+    ],
+    "note": "Avant reported that attackers accessed sensitive data beginning in April using a third-party vendor credential, making this a significant example of delegated-access and vendor-identity risk.",
+    "score": 91
+  },
+  {
+    "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
+    "publishedDate": "2026-12-11",
+    "id": "66a252309adcfac1",
+    "date": "2026-12-11",
+    "source": "BleepingComputer",
+    "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+    "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+    "tags": [
+      "OAuth",
+      "NHI",
+      "Secrets",
+      "Supply Chain"
+    ],
+    "note": "GitHub says attackers used a stolen GitHub CLI OAuth token, accessed about 4,300 internal repositories, and ran workflows to extract secrets available to them.",
+    "score": 97
+  },
+  {
     "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
     "publishedDate": "2026-12-10",
     "id": "9a00e5c608d29768",
@@ -51,6 +84,24 @@
     "score": 94
   },
   {
+    "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
+    "publishedDate": "2026-12-09",
+    "id": "b9568642c2227db9",
+    "date": "2026-12-09",
+    "source": "Google Cloud",
+    "title": "The latest governance, cost efficiency, and platform updates in Gemini",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month",
+    "tags": [
+      "AI Agents",
+      "Authorization",
+      "NHI",
+      "Runtime Security",
+      "Agent Governance"
+    ],
+    "note": "Google Cloud announced general availability of semantic governance policies, agent-registry access controls, and agent anomaly detection for continuously monitoring agent behavior and prompt-injection-related drift.",
+    "score": 90
+  },
+  {
     "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
     "publishedDate": "2026-12-09",
     "id": "520f9e9701ef429a",
@@ -93,13 +144,14 @@
     "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
     "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
     "tags": [
-      "IAM",
       "SSO",
-      "MFA bypass",
-      "Federation",
-      "NHI"
+      "MFA Bypass",
+      "OAuth",
+      "SAML",
+      "Service Accounts",
+      "AI"
     ],
-    "note": "CrowdStrike-linked reporting describes three compromised CAS deployments where attackers stole TOTP seeds, Kerberos keytabs, SAML signing keys, OAuth/JWT material, service-account credentials, and LAPS passwords.",
+    "note": "CrowdStrike-linked reporting describes three CAS compromises involving stolen TOTP seeds, Kerberos keytabs, SAML signing keys, OAuth/JWT material, LAPS passwords, and service-account abuse.",
     "score": 99
   },
   {
@@ -382,6 +434,24 @@
     "score": 98
   },
   {
+    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "4f7e68e6c7ce423f",
+    "date": "2026-12-07",
+    "source": "BleepingComputer",
+    "title": "HashiCorp GitHub breach exposes keys used to publish software",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+    "tags": [
+      "NHI",
+      "Machine Identity",
+      "Secrets",
+      "CI/CD",
+      "Cloud IAM"
+    ],
+    "note": "Attackers abused HashiCorp bot accounts and GitHub Actions workflows to exfiltrate release keys, signing credentials, registry tokens, GitHub tokens, and cloud identity tokens.",
+    "score": 98
+  },
+  {
     "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
     "publishedDate": "2026-12-07",
     "id": "80850f42b87056b6",
@@ -397,24 +467,6 @@
     ],
     "note": "CISA and Microsoft-linked reporting shows Azure API Management exploitation exposing identity-provider secrets, OpenID Connect client secrets, subscription keys, and management API tokens, with energy-sector targeting reported.",
     "score": 97
-  },
-  {
-    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "4f7e68e6c7ce423f",
-    "date": "2026-12-07",
-    "source": "BleepingComputer",
-    "title": "HashiCorp GitHub breach exposes keys used to publish software",
-    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "CI/CD",
-      "Cloud identity",
-      "Supply chain"
-    ],
-    "note": "Reports compromised HashiCorp bot accounts running credential-stealing workflows that exfiltrated release keys, signing credentials, registry tokens, and cloud authentication tokens.",
-    "score": 96
   },
   {
     "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
@@ -485,6 +537,25 @@
     ],
     "note": "Mixpanel revoked pre-incident API secrets, OAuth-connected applications and service-account credentials after an attack involving a third-party software vulnerability.",
     "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "2ca4b9a068295c56",
+    "date": "2026-12-07",
+    "source": "AWS Builder Center",
+    "title": "Three AWS re:Invent launches that make agents safer to run in mission critical environments",
+    "url": "https://builder.aws.com/content/3N8w6xtqDJOAIsFvGa5q4I8pMZs",
+    "tags": [
+      "AWS",
+      "AI Agents",
+      "IAM",
+      "NHI",
+      "Authorization",
+      "ITDR"
+    ],
+    "note": "The article details AWS IAM for Agents, deny-by-default tool-call controls, enterprise-managed authorization for MCP servers, and cross-cloud discovery of agent permissions and behavioral drift.",
+    "score": 92
   },
   {
     "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
@@ -591,6 +662,24 @@
     "score": 74
   },
   {
+    "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
+    "publishedDate": "2026-12-06",
+    "id": "9518c8e998b8b649",
+    "date": "2026-12-06",
+    "source": "IETF Datatracker",
+    "title": "Session-Scoped Authorization for AI Agents: A Per-Tool-Call Authorization Profile Building on WIMSE and OAuth",
+    "url": "https://datatracker.ietf.org/doc/draft-pandey-agent-identity/",
+    "tags": [
+      "AI Agents",
+      "OAuth",
+      "Authorization",
+      "NHI",
+      "Token Security"
+    ],
+    "note": "This draft proposes first-class agent principals, sponsor-bound delegation, short-lived sender-constrained session credentials, per-tool-call authorization, attenuation, revocation, and tamper-evident audit receipts.",
+    "score": 96
+  },
+  {
     "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
     "publishedDate": "2026-12-05",
     "id": "16645d43d704bef3",
@@ -643,6 +732,25 @@
     ],
     "note": "Microsoft confirms active exploitation of an Azure API Management authorization flaw that exposed identity-provider secrets, OIDC client secrets, subscription keys, and management tokens.",
     "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
+    "publishedDate": "2026-12-03",
+    "id": "27a546e2b2c58991",
+    "date": "2026-12-03",
+    "source": "Microsoft Entra Blog",
+    "title": "What's new in Microsoft Entra: December 2026",
+    "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459",
+    "tags": [
+      "Microsoft Entra",
+      "ITDR",
+      "IGA",
+      "PAM",
+      "AI Agents",
+      "Passkeys"
+    ],
+    "note": "Microsoft's monthly Entra update includes the Identity Risk Reduction Agent, recovery and governance improvements, reduced standing privilege, and controls extending identity and access governance to AI agents.",
+    "score": 88
   },
   {
     "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
@@ -3372,108 +3480,5 @@
     ],
     "note": "The latest OAuth 2.1 draft adds or tightens guidance relevant to consent phishing, short-lived and scoped bearer tokens, PKCE, redirect handling, token validation, and browser-based applications.",
     "score": 96
-  },
-  {
-    "firstSeenAt": "2026-11-02T14:47:56.807392-07:00",
-    "publishedDate": "2026-10-31",
-    "id": "69c0844d91403dc6",
-    "date": "2026-10-31",
-    "source": "IETF OAuth Working Group",
-    "title": "Transaction Tokens For Agents",
-    "url": "https://mailarchive.ietf.org/arch/msg/i-d-announce/mPJx1RcLbSxKcZ2ktrY2qBE3khE/",
-    "tags": [
-      "OAuth",
-      "AI Agents",
-      "Authorization",
-      "Token Security"
-    ],
-    "note": "Introduces an agent-focused transaction-token draft with explicit delegation context, agent identity propagation and safeguards against identity laundering across token-exchange hops.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-10-31T15:49:53.500584-06:00",
-    "publishedDate": "2026-10-31",
-    "id": "ba55b05e53eaee48",
-    "date": "2026-10-31",
-    "source": "BleepingComputer",
-    "title": "Northflank security breach leads to abuse of customers' AI API keys",
-    "url": "https://www.bleepingcomputer.com/news/security/northflank-security-breach-leads-to-abuse-of-customers-ai-api-keys/",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "AI-Agent Security",
-      "Cloud IAM",
-      "Incident Response"
-    ],
-    "note": "Reports Northflank\u2019s warning that stored environment variables may have been decrypted and customer-confirmed unauthorized use of AI API keys; the initial access path remained undisclosed.",
-    "score": 93
-  },
-  {
-    "firstSeenAt": "2026-10-31T15:49:53.500584-06:00",
-    "publishedDate": "2026-10-31",
-    "id": "9a73492867a45c41",
-    "date": "2026-10-31",
-    "source": "IETF",
-    "title": "Identity Assertion JWT Authorization Grant",
-    "url": "https://datatracker.ietf.org/doc/html/draft-ietf-oauth-identity-assertion-authz-grant",
-    "tags": [
-      "OAuth",
-      "Federation",
-      "Authorization",
-      "AI Agents"
-    ],
-    "note": "This new OAuth draft specifies Cross-App Access using identity assertions, token exchange and federated trust so an IdP can broker app-to-app API access while the resource server retains local authorization control.",
-    "score": 92
-  },
-  {
-    "firstSeenAt": "2026-10-31T06:59:17.934577-06:00",
-    "publishedDate": "2026-10-31",
-    "id": "546ee063747cafd7",
-    "date": "2026-10-31",
-    "source": "IETF OAuth Working Group",
-    "title": "The OAuth 2.1 Authorization Framework",
-    "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/17/",
-    "tags": [
-      "OAuth",
-      "Token abuse",
-      "Authorization"
-    ],
-    "note": "The latest OAuth 2.1 draft consolidates modern security requirements and guidance around PKCE, refresh tokens, sender-constrained tokens, redirect handling, and client authentication.",
-    "score": 90
-  },
-  {
-    "firstSeenAt": "2026-11-01T11:03:34.904173-07:00",
-    "publishedDate": "2026-10-31",
-    "id": "a291b7051796cec4",
-    "date": "2026-10-31",
-    "source": "BleepingComputer",
-    "title": "Chainalysis discloses data breach from \"offensive agentic techniques\"",
-    "url": "https://www.bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques/",
-    "tags": [
-      "AI-agent security",
-      "IAM",
-      "Incident",
-      "Identity data"
-    ],
-    "note": "Chainalysis reported unauthorized access using what it called offensive agentic techniques and exposure of user IDs, names, emails, and organizational role labels, while reporting no evidence of stolen credentials or session tokens to date.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-10-31T00:12:24.343667-06:00",
-    "publishedDate": "2026-10-30",
-    "id": "8b5f34b85bf1bd76",
-    "date": "2026-10-30",
-    "source": "Google Threat Intelligence Group",
-    "title": "ARTEX and Friends: Enter Agentic Offensive Frameworks",
-    "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
-    "tags": [
-      "AI Agents",
-      "ITDR",
-      "OAuth",
-      "Credentials",
-      "Least Privilege"
-    ],
-    "note": "GTIG and Mandiant report real intrusions using agentic offensive frameworks such as ARTEX, Hexstrike and CAIRN, emphasizing machine-speed abuse of compromised credentials and the need for short-lived credentials and behavioral detection.",
-    "score": 98
   }
 ]
