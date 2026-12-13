@@ -16,6 +16,23 @@
     "score": 91
   },
   {
+    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
+    "publishedDate": "2026-12-12",
+    "id": "d39a5d4bbfae4ef8",
+    "date": "2026-12-12",
+    "source": "BleepingComputer",
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "tags": [
+      "Incident",
+      "Compromised Credentials",
+      "Identity Exposure",
+      "Offboarding"
+    ],
+    "note": "Independent reporting adds detail on the identity-linkage impact of the stolen account data and confirms the credential-based root cause.",
+    "score": 87
+  },
+  {
     "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
     "publishedDate": "2026-12-11",
     "id": "66a252309adcfac1",
@@ -42,14 +59,48 @@
     "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover",
     "tags": [
       "IAM",
-      "ITDR",
       "NHI",
+      "Machine Identity",
       "OAuth",
-      "AI agents",
-      "PAM"
+      "Session Security",
+      "AI-Agent Authorization"
     ],
-    "note": "Google\u2019s latest account-takeover guidance connects cloud intrusions to long-lived credentials, overprivileged keys, stolen browser sessions, shadow accounts and agent/MCP identities, with concrete controls for break-glass access and just-in-time elevation.",
-    "score": 96
+    "note": "Useful defensive guidance tying cloud account takeover to long-lived credentials, overprivileged keys, leaked development secrets, session theft, and agentic offensive frameworks.",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
+    "publishedDate": "2026-12-11",
+    "id": "da14fd7895190653",
+    "date": "2026-12-11",
+    "source": "Microsoft Security",
+    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+    "tags": [
+      "ITDR",
+      "Secrets",
+      "Authorization Bypass",
+      "AI-Agent Security"
+    ],
+    "note": "Microsoft documents active exploitation, ARTEX-assisted attacks, authentication-bypass risk, machine-key exposure, and post-compromise secret harvesting.",
+    "score": 92
+  },
+  {
+    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
+    "publishedDate": "2026-12-11",
+    "id": "37a9b1b0387cab60",
+    "date": "2026-12-11",
+    "source": "Fenris Creations / EVE Online",
+    "title": "Important EVE Online Security Update \u2013 11 December 2026",
+    "url": "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026",
+    "tags": [
+      "Incident",
+      "Compromised Credentials",
+      "Secrets",
+      "Session Security"
+    ],
+    "note": "The primary disclosure says an exposed internal login-service credential was used to collect account data at scale, followed by credential replacement and service hardening.",
+    "score": 88
   },
   {
     "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
@@ -289,6 +340,23 @@
       "Supply chain"
     ],
     "note": "Socket research details more than 3,500 malicious repositories used to distribute Mops Stealer targeting browser sessions, developer accounts, administrative accounts, wallets, and other credentials.",
+    "score": 89
+  },
+  {
+    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "ce88693177dd6818",
+    "date": "2026-12-08",
+    "source": "Okta",
+    "title": "Okta launches in-line detection of known malicious infrastructure",
+    "url": "https://www.okta.com/blog/threat-intelligence/okta-launches-in-line-detection-of-known-malicious-infrastructur/",
+    "tags": [
+      "ITDR",
+      "Credential Phishing",
+      "Session Security",
+      "IAM"
+    ],
+    "note": "Okta introduces default Identity Engine behavior that blocks authentication from high-confidence adversary infrastructure and terminates pre-existing sessions.",
     "score": 89
   },
   {
@@ -554,6 +622,24 @@
     "score": 96
   },
   {
+    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "3d8f264f7a381721",
+    "date": "2026-12-07",
+    "source": "HashiCorp",
+    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 11, 2026",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844",
+    "tags": [
+      "Incident",
+      "Secrets",
+      "NHI",
+      "Supply Chain",
+      "Service Accounts"
+    ],
+    "note": "HashiCorp reports unauthorized CI activity, ongoing credential and release-integrity review, HCP Terraform impact, and precautions for dependency and provider consumers.",
+    "score": 96
+  },
+  {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
     "publishedDate": "2026-12-07",
     "id": "984b97d61b2cc56b",
@@ -681,16 +767,17 @@
     "publishedDate": "2026-12-07",
     "id": "fe27cc484df86f6e",
     "date": "2026-12-07",
-    "source": "Microsoft",
-    "title": "Prepare for SMS and voice retirement",
+    "source": "Microsoft Learn",
+    "title": "Prepare for SMS and voice retirement in Microsoft Entra ID",
     "url": "https://learn.microsoft.com/partner-center/announcements/2026-december",
     "tags": [
       "Microsoft Entra",
+      "Passkeys",
       "MFA",
-      "Passkeys"
+      "Authentication"
     ],
-    "note": "Microsoft is retiring its managed SMS and voice authentication delivery beginning February 1, 2027, making this an important migration signal for organizations moving users toward passkeys or other phishing-resistant methods.",
-    "score": 86
+    "note": "Microsoft sets a February 1, 2027 start date for retiring Microsoft-provided SMS and voice authentication, increasing the urgency of passkey and phishing-resistant MFA migration.",
+    "score": 85
   },
   {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
@@ -796,6 +883,42 @@
     ],
     "note": "The FBI documents machine-speed attacks using ARTEX and related frameworks, including automated credential discovery, OAuth application changes, SSH-key additions, account creation, and cloud-resource abuse.",
     "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
+    "publishedDate": "2026-12-04",
+    "id": "8c373b3e1c3d4fb1",
+    "date": "2026-12-04",
+    "source": "Mixpanel",
+    "title": "Security Update",
+    "url": "https://trust.mixpanel.com/updates",
+    "tags": [
+      "Incident",
+      "OAuth",
+      "Service Accounts",
+      "Secrets",
+      "Session Security"
+    ],
+    "note": "Mixpanel attributes the incident to vulnerable third-party open-source software and revoked API secrets, service-account credentials, OAuth access, and user sessions.",
+    "score": 93
+  },
+  {
+    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
+    "publishedDate": "2026-12-04",
+    "id": "b1d7b1a3125117a0",
+    "date": "2026-12-04",
+    "source": "Okta",
+    "title": "Secure AI Agents in Okta From Any Cross App Access-Supported IdP",
+    "url": "https://www.okta.com/en-sg/blog/product-innovation/secure-ai-agents-okta-xaa/",
+    "tags": [
+      "AI-Agent Authorization",
+      "OAuth",
+      "Federation",
+      "NHI",
+      "Machine Identity"
+    ],
+    "note": "This product move makes third-party agent identity assertions and Cross App Access generally available, with centralized policy, auditability, and revocation controls.",
+    "score": 90
   },
   {
     "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
@@ -3359,126 +3482,5 @@
     ],
     "note": "WorkOS disclosed unauthorized access to an internal sales application containing CRM, customer-support and Slack-derived data, with investigators identifying an AI-assisted offensive framework.",
     "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-07T23:37:23.475843-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "9bf0852ad631b202",
-    "date": "2026-11-02",
-    "source": "IETF",
-    "title": "Agent Action Confirmation Protocol (AACP",
-    "url": "https://datatracker.ietf.org/doc/html/draft-liu-agent-action-confirmation-00",
-    "tags": [
-      "AI-Agent Authorization",
-      "OAuth",
-      "Delegation",
-      "Non-Repudiation"
-    ],
-    "note": "This new individual Internet-Draft proposes signed, verifier-side evidence binding human confirmation to exact agent actions, parameters, audiences and delegation paths.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-04T12:53:23.585822-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "5b382fcb9a40c91f",
-    "date": "2026-11-02",
-    "source": "IETF",
-    "title": "OAuth SPIFFE Client Authentication",
-    "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-spiffe-client-auth/",
-    "tags": [
-      "OAuth",
-      "NHI",
-      "Machine Identity",
-      "SPIFFE"
-    ],
-    "note": "Updated draft profiles SPIFFE JWT-, workload- and X.509-SVIDs for OAuth client authentication, reducing reliance on distributed static client secrets.",
-    "score": 89
-  },
-  {
-    "firstSeenAt": "2026-11-05T00:18:07.017816-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "4ba6dd2629a83301",
-    "date": "2026-11-02",
-    "source": "IT Pro",
-    "title": "Infostealer uses LLMs to compile dossiers on victims",
-    "url": "https://www.itpro.com/security/malware/infostealer-uses-llms-to-compile-dossiers-on-victims",
-    "tags": [
-      "session/token abuse",
-      "OAuth",
-      "machine identity",
-      "secrets management"
-    ],
-    "note": "Cisco Talos analysis of Volta-Autodoxer shows an infostealer harvesting Microsoft OAuth tokens, browser sessions, SSH keys, cloud-provider keys, and other secrets before using LLMs to enrich and prioritize victims.",
-    "score": 89
-  },
-  {
-    "firstSeenAt": "2026-11-03T00:10:52.740508-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "df4c3383a4e5edee",
-    "date": "2026-11-02",
-    "source": "Genesys Cloud",
-    "title": "Genesys Cloud Collaborate/Communicate is adopting PKCE Authorization Code OAuth flow",
-    "url": "https://community.genesys.com/discussion/genesys-cloud-collaborate-communicate-is-adopting-pkce-authorization-code-oauth-flow",
-    "tags": [
-      "OAuth",
-      "Token security",
-      "Session security"
-    ],
-    "note": "Genesys is replacing the deprecated implicit grant with authorization code plus PKCE so access tokens no longer appear in browser URLs or local storage, directly addressing token leakage and session-abuse risk.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-11-03T23:56:23.199761-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "357136bfe66d6a92",
-    "date": "2026-11-02",
-    "source": "BleepingComputer",
-    "title": "Ivanti patches two more Connect Secure zero-days chained in attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/ivanti-patches-two-more-connect-secure-zero-days-chained-in-attacks/",
-    "tags": [
-      "PAM",
-      "IAM",
-      "Authentication bypass",
-      "Privilege escalation"
-    ],
-    "note": "The exploitation chain combines an authentication-bypass flaw with privilege escalation and file upload capabilities, making it relevant to remote-access identity boundaries and privileged infrastructure.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-11-04T12:53:23.585822-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "aa0c45cea862c289",
-    "date": "2026-11-02",
-    "source": "Palo Alto Networks / Idira",
-    "title": "Idira Platform Updates (September-October 2026): What Shipped for Workload and Agentic Identity Security",
-    "url": "https://www.paloaltonetworks.com/blog/identity-security/idira-machine-ai-agent-identity-updates-september-october-2026/",
-    "tags": [
-      "PAM",
-      "NHI",
-      "Machine Identity",
-      "AI-Agent Authorization",
-      "OAuth",
-      "SPIFFE"
-    ],
-    "note": "Useful release-level overview covering brokered MCP access, dynamic client registration, managed agent identities, SPIFFE SVIDs, workload attestation and short-lived credentials.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-11-09T15:39:22.520878-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "78d7e7258c281e81",
-    "date": "2026-11-02",
-    "source": "IETF",
-    "title": "OAuth SPIFFE Client Authentication, draft-ietf-oauth-spiffe-client-auth-03",
-    "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-spiffe-client-auth-03.html",
-    "tags": [
-      "NHI",
-      "Machine Identity",
-      "OAuth",
-      "SPIFFE",
-      "Secrets Management"
-    ],
-    "note": "The updated draft profiles SPIFFE SVIDs for OAuth client authentication, offering a standards-based path to replace shared client secrets with workload-bound JWT or X.509 identities.",
-    "score": 88
   }
 ]
