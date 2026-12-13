@@ -33,22 +33,23 @@
     "score": 97
   },
   {
-    "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
-    "publishedDate": "2026-12-10",
-    "id": "9a00e5c608d29768",
-    "date": "2026-12-10",
-    "source": "FIDO Alliance",
-    "title": "From Seoul to Hong Kong: Passkeys, Trust, and What Comes Next",
-    "url": "https://fidoalliance.org/from-seoul-to-hong-kong-passkeys-trust-and-what-comes-next/",
+    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
+    "publishedDate": "2026-12-11",
+    "id": "786cc413259c8f74",
+    "date": "2026-12-11",
+    "source": "Google Cloud",
+    "title": "Practical steps to harden your cloud against machine-speed account takeover",
+    "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover",
     "tags": [
-      "Passkeys",
-      "FIDO",
-      "Account Recovery",
-      "AI Agents",
-      "Standards"
+      "IAM",
+      "ITDR",
+      "NHI",
+      "OAuth",
+      "AI agents",
+      "PAM"
     ],
-    "note": "FIDO highlights the next passkey-control issues beyond login, including SMS fallback, account recovery, phone-number possession verification, digital credentials and authentication for AI agents.",
-    "score": 87
+    "note": "Google\u2019s latest account-takeover guidance connects cloud intrusions to long-lived credentials, overprivileged keys, stolen browser sessions, shadow accounts and agent/MCP identities, with concrete controls for break-glass access and just-in-time elevation.",
+    "score": 96
   },
   {
     "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
@@ -65,6 +66,21 @@
     ],
     "note": "A newly launched agent-identity module links agents to accountable owners, issues short-lived credentials, and makes authorization decisions per tool call.",
     "score": 86
+  },
+  {
+    "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
+    "publishedDate": "2026-12-10",
+    "id": "9a00e5c608d29768",
+    "date": "2026-12-10",
+    "source": "FIDO Alliance",
+    "title": "From Seoul to Hong Kong: Passkeys, Trust, and What Comes Next",
+    "url": "https://fidoalliance.org/from-seoul-to-hong-kong-passkeys-trust-and-what-comes-next/",
+    "tags": [
+      "Passkeys",
+      "FIDO"
+    ],
+    "note": "A timely FIDO update on passkey adoption, regulatory recognition and the Alliance\u2019s new phone-number possession verification work, including implications for phishing-resistant authentication strategy.",
+    "score": 82
   },
   {
     "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
@@ -390,11 +406,11 @@
       "IAM",
       "SSO",
       "MFA",
+      "Federation",
       "OAuth",
-      "ITDR",
-      "AI"
+      "ITDR"
     ],
-    "note": "CrowdStrike details three compromises of Apereo CAS in which attackers stole roughly 9,000 TOTP seeds plus SAML and OAuth/JWT signing material capable of enabling token forgery and MFA bypass.",
+    "note": "CrowdStrike reports compromises of Apereo CAS servers in which attackers obtained roughly 9,000 TOTP seeds, Kerberos keytabs, SAML signing keys and OAuth/JWT signing material capable of undermining federated authentication.",
     "score": 100
   },
   {
@@ -452,6 +468,23 @@
     "score": 98
   },
   {
+    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "0c723064f3e2e6a3",
+    "date": "2026-12-07",
+    "source": "HashiCorp",
+    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "Machine identity",
+      "Supply chain"
+    ],
+    "note": "HashiCorp\u2019s primary disclosure covers malicious activity involving CI bot identities, potential exposure of build and distribution credentials, HCP Terraform access and the controls being used to validate release integrity.",
+    "score": 98
+  },
+  {
     "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
     "publishedDate": "2026-12-07",
     "id": "80850f42b87056b6",
@@ -466,6 +499,23 @@
       "Identity providers"
     ],
     "note": "CISA and Microsoft-linked reporting shows Azure API Management exploitation exposing identity-provider secrets, OpenID Connect client secrets, subscription keys, and management API tokens, with energy-sector targeting reported.",
+    "score": 97
+  },
+  {
+    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "960f0393c5d1f585",
+    "date": "2026-12-07",
+    "source": "Aikido Security",
+    "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+    "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "Machine identity",
+      "Supply chain"
+    ],
+    "note": "Aikido\u2019s technical investigation details how two HashiCorp automation accounts pushed secret-stealing workflows across 12 repositories and exposed cloud, registry, signing and release-path credentials.",
     "score": 97
   },
   {
@@ -558,6 +608,23 @@
     "score": 92
   },
   {
+    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "7a396b5d96fe5456",
+    "date": "2026-12-07",
+    "source": "Simon Koeck",
+    "title": "How I Found an RCE on www.google.com",
+    "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
+    "tags": [
+      "NHI",
+      "Cloud IAM",
+      "Secrets",
+      "Least privilege"
+    ],
+    "note": "This disclosure demonstrates how unauthenticated template injection exposed application credentials and a service account with 58 cloud permissions, making it a useful case study in workload identity blast radius and privilege minimization.",
+    "score": 91
+  },
+  {
     "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
     "publishedDate": "2026-12-07",
     "id": "7eafcaee2b59a168",
@@ -608,6 +675,22 @@
     ],
     "note": "Saviynt made generally available an agent identity provider that binds delegated authority to verifiable agent identities across multi-agent workflows.",
     "score": 88
+  },
+  {
+    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "fe27cc484df86f6e",
+    "date": "2026-12-07",
+    "source": "Microsoft",
+    "title": "Prepare for SMS and voice retirement",
+    "url": "https://learn.microsoft.com/partner-center/announcements/2026-december",
+    "tags": [
+      "Microsoft Entra",
+      "MFA",
+      "Passkeys"
+    ],
+    "note": "Microsoft is retiring its managed SMS and voice authentication delivery beginning February 1, 2027, making this an important migration signal for organizations moving users toward passkeys or other phishing-resistant methods.",
+    "score": 86
   },
   {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
@@ -680,6 +763,23 @@
     "score": 96
   },
   {
+    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
+    "publishedDate": "2026-12-06",
+    "id": "2225223471f96629",
+    "date": "2026-12-06",
+    "source": "OpenID Foundation",
+    "title": "AAuth Rich Resource Requests (R3 1.0 \u2013 draft 00",
+    "url": "https://openid.net/specs/aauth-r3-1_0-00.html",
+    "tags": [
+      "AI agents",
+      "Authorization",
+      "OAuth",
+      "OpenID"
+    ],
+    "note": "This new draft proposes structured, vocabulary-based authorization for agents, with operation-level grants, human-readable consent context and content-addressed audit provenance in tokens.",
+    "score": 94
+  },
+  {
     "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
     "publishedDate": "2026-12-05",
     "id": "16645d43d704bef3",
@@ -713,6 +813,24 @@
       "MFA bypass"
     ],
     "note": "Huntress identified 468 rogue Entra device registrations across 305 organizations, with stolen device-flow tokens and Primary Refresh Tokens preserving access after password resets.",
+    "score": 99
+  },
+  {
+    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
+    "publishedDate": "2026-12-03",
+    "id": "cf144f2d937640ea",
+    "date": "2026-12-03",
+    "source": "Huntress",
+    "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
+    "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations?trk=public_post_comment-text",
+    "tags": [
+      "Microsoft Entra",
+      "OAuth",
+      "Token abuse",
+      "MFA bypass",
+      "ITDR"
+    ],
+    "note": "Huntress observed 468 rogue device registrations across 305 organizations after device-code phishing stole tokens, showing why password resets alone do not remove persistent Entra access.",
     "score": 99
   },
   {
@@ -3362,123 +3480,5 @@
     ],
     "note": "The updated draft profiles SPIFFE SVIDs for OAuth client authentication, offering a standards-based path to replace shared client secrets with workload-bound JWT or X.509 identities.",
     "score": 88
-  },
-  {
-    "firstSeenAt": "2026-11-03T12:45:20.456659-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "51c62b4a96d203d3",
-    "date": "2026-11-02",
-    "source": "Axiomatics",
-    "title": "Axiomatics Authorization Management Platform 26.2 Release",
-    "url": "https://axiomatics.com/news/axiomatics-authorization-management-platform-26-2-release/",
-    "tags": [
-      "Authorization",
-      "AuthZEN",
-      "AI-Agent Authorization",
-      "IGA"
-    ],
-    "note": "The release adds native AuthZEN support, graphical and AI-assisted policy authoring, policy rollback and activity history, and deployment options relevant to centralized fine-grained authorization.",
-    "score": 86
-  },
-  {
-    "firstSeenAt": "2026-11-04T12:53:23.585822-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "01d19205bbea0e4a",
-    "date": "2026-11-02",
-    "source": "AWS",
-    "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026",
-    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/",
-    "tags": [
-      "AWS",
-      "IAM",
-      "AI-Agent Authorization",
-      "NHI"
-    ],
-    "note": "Highlights Step Functions exposure as Bedrock AgentCore tools and cross-Region trusted identity propagation in IAM Identity Center, both relevant to agent authorization and auditability.",
-    "score": 84
-  },
-  {
-    "firstSeenAt": "2026-11-03T12:45:20.456659-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "305f18c012c0a5b8",
-    "date": "2026-11-02",
-    "source": "Microsoft Entra",
-    "title": "Global Secure Access: Private and Internet Access in one offering",
-    "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/global-secure-access-private-access-and-internet-access-in-one-offering/4569098",
-    "tags": [
-      "Microsoft Entra",
-      "Zero Trust",
-      "IAM",
-      "AI-Agent Authorization"
-    ],
-    "note": "Microsoft made a unified Entra Global Secure Access offering available, positioning identity-aware controls for private and internet traffic across users and AI agents.",
-    "score": 82
-  },
-  {
-    "firstSeenAt": "2026-11-03T23:56:23.199761-07:00",
-    "publishedDate": "2026-11-01",
-    "id": "ffa41fb552603a26",
-    "date": "2026-11-01",
-    "source": "IETF OAuth Working Group",
-    "title": "AAuth - Agentic Authorization OAuth 2.1 Extension",
-    "url": "https://datatracker.ietf.org/doc/draft-rosenberg-oauth-aauth/02/",
-    "tags": [
-      "OAuth",
-      "AI-agent authorization",
-      "Authorization"
-    ],
-    "note": "This new draft proposes an OAuth 2.1 agent-authorization grant with human-in-the-loop or other approval flows so agents can obtain narrowly scoped tokens at resource-access time.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-11-01T23:43:37.675704-07:00",
-    "publishedDate": "2026-11-01",
-    "id": "95b811421d316970",
-    "date": "2026-11-01",
-    "source": "IETF OAuth Working Group",
-    "title": "Deferred Token Response \u2014 draft-ietf-oauth-deferred-token-response-01",
-    "url": "https://datatracker.ietf.org/doc/html/draft-ietf-oauth-deferred-token-response",
-    "tags": [
-      "OAuth",
-      "Authorization",
-      "AI-agent authorization",
-      "Token security"
-    ],
-    "note": "New OAuth 2.1 draft defines deferred token issuance for approval, governance, and agentic authorization workflows, with sender-constrained deferral codes and polling controls.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-02T14:53:40.342678-07:00",
-    "publishedDate": "2026-11-01",
-    "id": "d2a38c58463a3753",
-    "date": "2026-11-01",
-    "source": "Trigger.dev",
-    "title": "Security Disclosure: Sunday November 1st",
-    "url": "https://trigger.dev/blog/security-incident-nov-2026",
-    "tags": [
-      "secrets",
-      "NHI",
-      "cloud security",
-      "AI-agent authorization"
-    ],
-    "note": "Trigger.dev disclosed unauthorized access to environment variables for a subset of organizations and said affected account owners were contacted to mitigate exposed credentials and tokens.",
-    "score": 90
-  },
-  {
-    "firstSeenAt": "2026-11-01T15:18:49.808853-07:00",
-    "publishedDate": "2026-10-31",
-    "id": "68361b010a51d4ae",
-    "date": "2026-10-31",
-    "source": "IETF",
-    "title": "draft-ietf-oauth-v2-1-17 - The OAuth 2.1 Authorization Framework",
-    "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/",
-    "tags": [
-      "OAuth",
-      "Authorization",
-      "Token Security",
-      "Standards"
-    ],
-    "note": "The latest OAuth 2.1 draft adds or tightens guidance relevant to consent phishing, short-lived and scoped bearer tokens, PKCE, redirect handling, token validation, and browser-based applications.",
-    "score": 96
   }
 ]
