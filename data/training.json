@@ -1,98 +1,98 @@
 [
   {
     "provider": "Microsoft Learn",
-    "title": "Implement an authentication and access management solution",
+    "title": "Secure access to resources by using Microsoft Entra",
     "level": "Intermediate",
-    "focus": "Microsoft Entra authentication, MFA, authentication methods, Conditional Access, identity protection and access controls; aligned to SC-300.",
-    "url": "https://learn.microsoft.com/en-us/training/paths/implement-authentication-access-management-solution/",
+    "focus": "Authentication, passwordless access, Conditional Access, privileged identity management, just-in-time access and identity-aware AI applications",
+    "url": "https://learn.microsoft.com/en-us/training/paths/secure-access-resources-entra/",
     "sponsored": false
   },
   {
     "provider": "Microsoft Learn",
-    "title": "Configure and govern entitlement with Microsoft Entra ID",
+    "title": "Protect identity and access in Azure",
     "level": "Intermediate",
-    "focus": "IGA, entitlement management, access packages, access reviews, privileged access and identity-event monitoring.",
-    "url": "https://learn.microsoft.com/training/paths/configure-manage-entitlement-microsoft-entra-id/",
+    "focus": "Identity protection, authentication, authorization, Entra ID Governance, external identities and secure application access",
+    "url": "https://learn.microsoft.com/en-us/training/paths/secure-identity-access/",
     "sponsored": false
   },
   {
     "provider": "Microsoft Learn",
-    "title": "Secure AI identity infrastructure with Microsoft Entra",
-    "level": "Intermediate",
-    "focus": "Workload identities, AI-agent identity architecture, RBAC, Conditional Access and identity-risk investigation.",
-    "url": "https://learn.microsoft.com/en-us/training/paths/entra-ai-secure-workloads/",
+    "title": "Introduction to Microsoft Entra",
+    "level": "Beginner",
+    "focus": "Identity principals, authentication, access management, identity protection and governance",
+    "url": "https://learn.microsoft.com/training/paths/describe-capabilities-of-microsoft-identity-access",
     "sponsored": false
   },
   {
     "provider": "Microsoft Learn",
-    "title": "Configure workload identities and permissions for AI environments",
+    "title": "Passkeys (FIDO2) authentication method in Microsoft Entra ID",
     "level": "Intermediate",
-    "focus": "App registrations, managed identities, service principals, secure credentials and least-privilege authorization for AI workloads.",
-    "url": "https://learn.microsoft.com/en-us/training/modules/microsoft-entra-ai-configure-workload-identities/",
-    "sponsored": false
-  },
-  {
-    "provider": "Microsoft Learn",
-    "title": "Microsoft Certified: Identity and Access Administrator Associate \u2014 SC-300",
-    "level": "Intermediate",
-    "focus": "Structured certification preparation for IAM, authentication, workload identities and identity governance using Microsoft Entra.",
-    "url": "https://learn.microsoft.com/en-us/learn/certifications/exams/sc-300/",
-    "sponsored": false
-  },
-  {
-    "provider": "Okta Learning",
-    "title": "Implement Phishing-Resistant Authentication",
-    "level": "Intermediate",
-    "focus": "Phishing-resistant authentication using Okta Verify and security keys, with practical identity-security configuration guidance.",
-    "url": "https://learning.okta.com/page/courses-all",
-    "sponsored": false
-  },
-  {
-    "provider": "SailPoint Identity University",
-    "title": "Identity Security Leader training and certification",
-    "level": "Beginner to intermediate",
-    "focus": "Identity security strategy, access management, governance, business value and IAM program leadership; product-agnostic.",
-    "url": "https://www.sailpoint.com/university/training-paths/identity-security-leader",
-    "sponsored": false
-  },
-  {
-    "provider": "CyberArk University",
-    "title": "Privileged Access Management Administration \u2014 Self-Paced",
-    "level": "Intermediate",
-    "focus": "CyberArk Enterprise Password Vault, Privileged Session Management and Privileged Threat Analytics administration.",
-    "url": "https://training.cyberark.com/learn/course/external/view/elearning/3/PrivilegedAccessManagementPAMAdministration-Self-Paced",
-    "sponsored": false
-  },
-  {
-    "provider": "Delinea Security Academy",
-    "title": "Delinea Certification Program",
-    "level": "Associate to advanced",
-    "focus": "PAM concepts, Delinea product administration, configuration, troubleshooting, security best practices and hands-on implementation.",
-    "url": "https://delinea.com/training/certification-program",
+    "focus": "Passkey architecture, phishing resistance, device-bound and synced credentials, attestation and credential assurance",
+    "url": "https://learn.microsoft.com/en-us/azure/active-directory/authentication/concept-authentication-passwordless",
     "sponsored": false
   },
   {
     "provider": "FIDO Alliance",
-    "title": "Passkey Implementation Overview",
+    "title": "Passkey Central",
     "level": "Beginner to intermediate",
-    "focus": "Planning and implementing passkeys for consumer, enterprise and government environments, with technical deployment resources.",
-    "url": "https://fidoalliance.org/implement-passkeys-overview/",
+    "focus": "Passkey planning, deployment strategy, implementation guidance, user education and adoption metrics",
+    "url": "https://fidoalliance.org/passkeys-2/",
     "sponsored": false
   },
   {
-    "provider": "OWASP Foundation",
-    "title": "OWASP Non-Human Identities Top 10",
-    "level": "Intermediate to advanced",
-    "focus": "NHI risks including improper offboarding, secret leakage, overprivilege, insecure authentication, long-lived secrets and human use of machine identities.",
-    "url": "https://owasp.org/projects/non-human-identities-top-10",
+    "provider": "SailPoint",
+    "title": "Identity Security Leader training path and credential",
+    "level": "Beginner",
+    "focus": "Identity security fundamentals, IGA concepts, identity lifecycle, governance and introductory identity security practices",
+    "url": "https://community.sailpoint.com/knowledge/How-do-I-register-for-the-Identity-Security-Leader-training-path",
+    "sponsored": false
+  },
+  {
+    "provider": "CyberArk",
+    "title": "CyberArk Program X certification",
+    "level": "Foundational to advanced",
+    "focus": "Privileged access security, PAM operations, implementation, architecture and threat protection",
+    "url": "https://www.cyberark.com/es/certification-program/",
+    "sponsored": false
+  },
+  {
+    "provider": "Cloud Security Alliance",
+    "title": "NHI Management Fundamentals Certification",
+    "level": "Intermediate",
+    "focus": "Non-human identity discovery, lifecycle management, secrets, service accounts, cloud workloads, CI/CD and AI-agent access",
+    "url": "https://cloudsecurityalliance.org/blog/2025/11/04/prepping-for-agentic-ai-why-we-created-the-nhi-management-fundamentals-certification",
+    "sponsored": false
+  },
+  {
+    "provider": "ISC2",
+    "title": "ISSAP Online Self-Paced Training",
+    "level": "Advanced",
+    "focus": "Security architecture with dedicated coverage of IAM architecture, governance, infrastructure and secure application design",
+    "url": "https://xmc-prod-vercel.isc2.org/training/online-self-paced/issap-online-self-paced",
     "sponsored": false
   },
   {
     "provider": "OpenID Foundation",
-    "title": "OpenID Foundation Conformance Testing and Certification",
+    "title": "OpenID Connect implementation certification resources",
     "level": "Intermediate to advanced",
-    "focus": "Hands-on interoperability and conformance testing for OpenID Connect and related identity standards, including implementation certification.",
-    "url": "https://openid.net/Certification/",
+    "focus": "OIDC, OAuth-based authentication, relying parties, providers, conformance testing and interoperability",
+    "url": "https://openid.net/certification/how-to-certify-your-implementation/",
+    "sponsored": false
+  },
+  {
+    "provider": "Okta Developer",
+    "title": "Authorization implementation guides",
+    "level": "Intermediate",
+    "focus": "OAuth 2.0, OpenID Connect, authorization servers, grant types, scopes, consent and API access management",
+    "url": "https://developer.okta.com/docs/guides/authorization/",
+    "sponsored": false
+  },
+  {
+    "provider": "SailPoint",
+    "title": "Identity University role-based and product-based training paths",
+    "level": "Beginner to advanced",
+    "focus": "IGA, identity security administration, engineering, IdentityIQ, Identity Security Cloud and identity security leadership",
+    "url": "https://www.sailpoint.com/university",
     "sponsored": false
   }
 ]
