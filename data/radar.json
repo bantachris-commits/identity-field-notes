@@ -1,5 +1,38 @@
 [
   {
+    "firstSeenAt": "2026-12-14T07:49:15.626263-07:00",
+    "publishedDate": "2026-12-14",
+    "id": "e81750fda809cda3",
+    "date": "2026-12-14",
+    "source": "Appwrite",
+    "title": "Announcing post-quantum passkeys: ML-DSA signatures in Appwrite Auth",
+    "url": "https://appwrite.io/blog/post/announcing-post-quantum-passkeys",
+    "tags": [
+      "Passkeys",
+      "Authentication",
+      "Post-Quantum"
+    ],
+    "note": "Appwrite says its Auth service now supports ML-DSA-backed passkeys, offering an early production example of post-quantum authentication for identity teams to assess carefully against emerging standards and platform support.",
+    "score": 75
+  },
+  {
+    "firstSeenAt": "2026-12-14T07:49:15.626263-07:00",
+    "publishedDate": "2026-12-14",
+    "id": "067dd1af7c59a808",
+    "date": "2026-12-14",
+    "source": "OpenID Foundation / AAuth Working Group",
+    "title": "AAuth WG Meetings",
+    "url": "https://openid.github.io/aauth/",
+    "tags": [
+      "Agent Identity",
+      "AI-Agent Authorization",
+      "OpenID",
+      "Standards"
+    ],
+    "note": "The OpenID Foundation\u2019s Agent Auth working-group meeting page is a timely pointer for practitioners tracking the emerging standards work around authenticating and authorizing AI agents.",
+    "score": 68
+  },
+  {
     "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
     "publishedDate": "2026-12-12",
     "id": "7addf3f340350ef7",
@@ -101,6 +134,23 @@
     ],
     "note": "The primary disclosure says an exposed internal login-service credential was used to collect account data at scale, followed by credential replacement and service hardening.",
     "score": 88
+  },
+  {
+    "firstSeenAt": "2026-12-14T07:49:15.626263-07:00",
+    "publishedDate": "2026-12-10",
+    "id": "4b0608fe1dc72707",
+    "date": "2026-12-10",
+    "source": "Kudelski Security Research Center",
+    "title": "Fortinet FortiManager and FortiAnalyzer - Unauthenticated Code Execution",
+    "url": "https://kudelskisecurity.com/research/fortinet-fortimanager-and-fortianalyzer---unauthenticated-code-execution",
+    "tags": [
+      "PAM",
+      "Authentication Bypass",
+      "ITDR",
+      "Incident"
+    ],
+    "note": "The analysis examines active exploitation of CVE-2026-147577, including rogue Super_User creation and administrative access through an authentication bypass in FortiManager and FortiAnalyzer.",
+    "score": 92
   },
   {
     "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
@@ -377,6 +427,23 @@
     "score": 88
   },
   {
+    "firstSeenAt": "2026-12-14T07:49:15.626263-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "e0539d18a00911bb",
+    "date": "2026-12-08",
+    "source": "Graphic Packaging International",
+    "title": "NOTICE OF DATA BREACH",
+    "url": "https://oag.ca.gov/system/files/GPI%20Sample%20Notice.pdf",
+    "tags": [
+      "Third-Party Risk",
+      "Compromised Credentials",
+      "Authorization",
+      "Incident"
+    ],
+    "note": "The notice describes unauthorized access through compromised credentials at a third-party archiving provider combined with a platform flaw that exposed information beyond the account\u2019s authorized view.",
+    "score": 88
+  },
+  {
     "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
     "publishedDate": "2026-12-08",
     "id": "6eb4dafe2dd6a606",
@@ -463,25 +530,6 @@
     "score": 72
   },
   {
-    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "a7f7d3ce218ca63d",
-    "date": "2026-12-07",
-    "source": "CrowdStrike",
-    "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
-    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
-    "tags": [
-      "IAM",
-      "SSO",
-      "MFA",
-      "Federation",
-      "OAuth",
-      "ITDR"
-    ],
-    "note": "CrowdStrike reports compromises of Apereo CAS servers in which attackers obtained roughly 9,000 TOTP seeds, Kerberos keytabs, SAML signing keys and OAuth/JWT signing material capable of undermining federated authentication.",
-    "score": 100
-  },
-  {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
     "publishedDate": "2026-12-07",
     "id": "8a3a27dc87777389",
@@ -553,6 +601,24 @@
     "score": 98
   },
   {
+    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "a7f7d3ce218ca63d",
+    "date": "2026-12-07",
+    "source": "CrowdStrike",
+    "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+    "tags": [
+      "IAM",
+      "SSO",
+      "MFA Bypass",
+      "NHI",
+      "Incident"
+    ],
+    "note": "Three intrusions into Apereo CAS exposed LDAP data, SSO tickets, TOTP seeds, Kerberos keytabs, SAML signing keys and OAuth/JWT signing material, illustrating the downstream impact of compromising an identity broker.",
+    "score": 97
+  },
+  {
     "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
     "publishedDate": "2026-12-07",
     "id": "80850f42b87056b6",
@@ -567,23 +633,6 @@
       "Identity providers"
     ],
     "note": "CISA and Microsoft-linked reporting shows Azure API Management exploitation exposing identity-provider secrets, OpenID Connect client secrets, subscription keys, and management API tokens, with energy-sector targeting reported.",
-    "score": 97
-  },
-  {
-    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "960f0393c5d1f585",
-    "date": "2026-12-07",
-    "source": "Aikido Security",
-    "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
-    "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "Machine identity",
-      "Supply chain"
-    ],
-    "note": "Aikido\u2019s technical investigation details how two HashiCorp automation accounts pushed secret-stealing workflows across 12 repositories and exposed cloud, registry, signing and release-path credentials.",
     "score": 97
   },
   {
@@ -638,6 +687,24 @@
     ],
     "note": "HashiCorp reports unauthorized CI activity, ongoing credential and release-integrity review, HCP Terraform impact, and precautions for dependency and provider consumers.",
     "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "960f0393c5d1f585",
+    "date": "2026-12-07",
+    "source": "Aikido",
+    "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+    "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "CI/CD",
+      "Cloud IAM",
+      "Incident"
+    ],
+    "note": "Compromised HashiCorp bot accounts pushed credential-stealing workflows that exposed release keys, cloud credentials, OIDC tokens and registry-sync credentials across repositories supporting Vault and Terraform providers.",
+    "score": 95
   },
   {
     "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
@@ -726,6 +793,23 @@
       "AI Agents"
     ],
     "note": "The SGNL integration extends continuous, context-aware authorization toward just-in-time privilege across endpoints, cloud, SaaS, GitHub workflows and planned agent identity controls.",
+    "score": 90
+  },
+  {
+    "firstSeenAt": "2026-12-14T07:49:15.626263-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "cbf707e2644e56e1",
+    "date": "2026-12-07",
+    "source": "Commonwealth of Massachusetts / Avant",
+    "title": "NOTICE OF DATA BREACH",
+    "url": "https://www.mass.gov/doc/2026-2174-avant-llc/download",
+    "tags": [
+      "Third-Party Risk",
+      "Compromised Credentials",
+      "Authorization",
+      "Incident"
+    ],
+    "note": "Avant\u2019s filing says an unauthorized party accessed stored data using a third-party vendor\u2019s credentials, making this a material case study in vendor identity lifecycle, credential scope and monitoring failures.",
     "score": 90
   },
   {
@@ -3398,89 +3482,5 @@
     ],
     "note": "A new benchmark evaluates how attacker-controlled RAG context can induce provider-valid AWS IAM policies that exceed intended authorization across scope, trust, permissions boundaries, and role delegation.",
     "score": 92
-  },
-  {
-    "firstSeenAt": "2026-11-07T23:37:23.475843-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "610b74ebaee50946",
-    "date": "2026-11-02",
-    "source": "IETF",
-    "title": "Agentic AI Use Cases and Requirements",
-    "url": "https://datatracker.ietf.org/doc/html/draft-agentic-ai-usecases-requirements-07",
-    "tags": [
-      "AI-Agent Authorization",
-      "Delegation",
-      "NHI",
-      "OAuth"
-    ],
-    "note": "The revised requirements draft addresses authorization propagation, progressive scope attenuation, cryptographically verifiable delegation chains and cancellation across multi-agent workflows.",
-    "score": 92
-  },
-  {
-    "firstSeenAt": "2026-11-03T23:56:23.199761-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "647e5f05d7199de5",
-    "date": "2026-11-02",
-    "source": "IETF",
-    "title": "Scenario-Based Service Discovery and Authorization Protocol in Agent Environments",
-    "url": "https://datatracker.ietf.org/doc/draft-liu-oauth-scenario-discovery-authz/",
-    "tags": [
-      "OAuth",
-      "AI-Agent Authorization",
-      "Authorization"
-    ],
-    "note": "New draft proposes capability discovery, delegated sessions, DPoP-bound tokens and runtime authorization boundaries for agents without exposing users\u2019 primary credentials.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-03T00:10:52.740508-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "0e35ca8c91cc8143",
-    "date": "2026-11-02",
-    "source": "Tom's Hardware",
-    "title": "Nvidia Brev security breach may have exposed SSH keys used to access customer VMs \u2014 investigation finds unauthorized activity spanning 16 days, but no evidence of misuse",
-    "url": "https://www.tomshardware.com/tech-industry/cyber-security/nvidia-brev-security-breach-may-have-exposed-ssh-keys-used-to-access-customer-vms-investigation-finds-unauthorized-activity-spanning-16-days-but-no-evidence-of-misuse",
-    "tags": [
-      "NHI",
-      "machine identity",
-      "secrets management",
-      "PAM"
-    ],
-    "note": "NVIDIA replaced SSH keys provisioned by Brev after unauthorized platform activity potentially exposed credentials capable of accessing customer virtual machines, although it reported no evidence of misuse.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-03T12:45:20.456659-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "96771a62c058482e",
-    "date": "2026-11-02",
-    "source": "Google Cloud",
-    "title": "Agent Anomaly Detection overview",
-    "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/agent-anomalies-overview",
-    "tags": [
-      "AI-Agent Authorization",
-      "ITDR",
-      "NHI",
-      "Authorization"
-    ],
-    "note": "Google added automatic enrollment for agent anomaly monitoring, with detections covering tool misuse, identity privilege abuse, confused-deputy behavior, rogue agents, and resource exhaustion.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-04T12:53:23.585822-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "cad413f3aa83e425",
-    "date": "2026-11-02",
-    "source": "WorkOS",
-    "title": "October 30th, 2026 Data Security Incident",
-    "url": "https://workos.com/security/bulletins/october-30th-2026-data-security-incident",
-    "tags": [
-      "Incident",
-      "AI-agent authorization",
-      "Excessive Privilege",
-      "SaaS"
-    ],
-    "note": "WorkOS disclosed unauthorized access to an internal sales application containing CRM, customer-support and Slack-derived data, with investigators identifying an AI-assisted offensive framework.",
-    "score": 91
   }
 ]
