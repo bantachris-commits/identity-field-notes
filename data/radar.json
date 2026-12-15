@@ -1,5 +1,40 @@
 [
   {
+    "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
+    "publishedDate": "2026-12-14",
+    "id": "744b3dcff1bd23ce",
+    "date": "2026-12-14",
+    "source": "AWS Security Blog",
+    "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
+    "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
+    "tags": [
+      "IAM",
+      "OAuth",
+      "Session Security",
+      "AI-Agent Authorization",
+      "NHI"
+    ],
+    "note": "AWS now permits OAuth sign-in sessions for CLI, SDK and MCP workflows to remain active for up to 90 days, with explicit session listing and revocation controls but important offboarding and token-lifetime caveats.",
+    "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
+    "publishedDate": "2026-12-14",
+    "id": "361a93fd76c5b87e",
+    "date": "2026-12-14",
+    "source": "AWS Developer Tools Blog",
+    "title": "Improving credential refresh resilience in AWS SDKs and Tools",
+    "url": "https://aws.amazon.com/blogs/developer/improving-credential-refresh-resilience-in-aws-sdks-and-tools/",
+    "tags": [
+      "IAM",
+      "NHI",
+      "Machine Identity",
+      "Credentials"
+    ],
+    "note": "AWS changed refresh behavior for temporary credentials across major SDKs and tools, which affects failure modes, cached credential use and operational assumptions around workload identity.",
+    "score": 82
+  },
+  {
     "firstSeenAt": "2026-12-14T07:49:15.626263-07:00",
     "publishedDate": "2026-12-14",
     "id": "e81750fda809cda3",
@@ -136,6 +171,24 @@
     "score": 88
   },
   {
+    "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
+    "publishedDate": "2026-12-10",
+    "id": "55d125d93b23d25c",
+    "date": "2026-12-10",
+    "source": "GitHub Security",
+    "title": "Update on the May 2026 GitHub security incident",
+    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "tags": [
+      "OAuth",
+      "Token Security",
+      "NHI",
+      "Secrets",
+      "Supply Chain"
+    ],
+    "note": "GitHub\u2019s final review documents theft of a GitHub CLI OAuth token through a malicious VS Code extension, subsequent workflow abuse, bot-token compromise and access to roughly 4,300 private repositories.",
+    "score": 97
+  },
+  {
     "firstSeenAt": "2026-12-14T07:49:15.626263-07:00",
     "publishedDate": "2026-12-10",
     "id": "4b0608fe1dc72707",
@@ -253,25 +306,6 @@
     "score": 82
   },
   {
-    "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "dfc49212c98e4535",
-    "date": "2026-12-08",
-    "source": "BleepingComputer",
-    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-    "tags": [
-      "SSO",
-      "MFA Bypass",
-      "OAuth",
-      "SAML",
-      "Service Accounts",
-      "AI"
-    ],
-    "note": "CrowdStrike-linked reporting describes three CAS compromises involving stolen TOTP seeds, Kerberos keytabs, SAML signing keys, OAuth/JWT material, LAPS passwords, and service-account abuse.",
-    "score": 99
-  },
-  {
     "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
     "publishedDate": "2026-12-08",
     "id": "98b19bb73c393ad2",
@@ -356,6 +390,25 @@
     ],
     "note": "HashiCorp's primary disclosure covers unauthorized CI activity, possible access to build and signing credentials, credential rotation, and restrictions on new releases.",
     "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "dfc49212c98e4535",
+    "date": "2026-12-08",
+    "source": "BleepingComputer",
+    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+    "tags": [
+      "IAM",
+      "SSO",
+      "MFA",
+      "Secrets",
+      "OAuth",
+      "Machine Identity"
+    ],
+    "note": "CrowdStrike-linked reporting describes compromises of Apereo CAS deployments in which attackers extracted TOTP seeds, Kerberos keytabs, SAML signing keys and OAuth/JWT signing material, enabling authentication forgery and MFA bypass.",
+    "score": 95
   },
   {
     "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
@@ -739,6 +792,24 @@
       "Session Security"
     ],
     "note": "Mixpanel revoked pre-incident API secrets, OAuth-connected applications and service-account credentials after an attack involving a third-party software vulnerability.",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "7b34a1b8f62f4239",
+    "date": "2026-12-07",
+    "source": "HashiCorp Discuss",
+    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844",
+    "tags": [
+      "NHI",
+      "Machine Identity",
+      "Secrets",
+      "OAuth",
+      "CI/CD"
+    ],
+    "note": "HashiCorp restored HCP Terraform after an incident involving CI systems and bot credentials, with extended audit retention and operational controls relevant to machine-account compromise and secret exposure investigations.",
     "score": 94
   },
   {
@@ -3414,73 +3485,5 @@
     ],
     "note": "This new WIMSE draft gives practitioners a concrete architecture for agent identity, delegated OAuth authorization, transaction tokens, cross-domain delegation and sender-constrained access.",
     "score": 95
-  },
-  {
-    "firstSeenAt": "2026-11-13T00:09:37.101303-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "afdf8a7322d746b8",
-    "date": "2026-11-02",
-    "source": "IETF Datatracker",
-    "title": "Mission-Bound Authorization for OAuth 2.0",
-    "url": "https://datatracker.ietf.org/doc/html/draft-mcguinness-oauth-mission-02",
-    "tags": [
-      "OAuth",
-      "AI-agent authorization",
-      "Authorization"
-    ],
-    "note": "This OAuth draft proposes binding an approved task or mission to consent and subsequent tokens, directly addressing agent delegation, scope, lifecycle, and revocation gaps.",
-    "score": 95
-  },
-  {
-    "firstSeenAt": "2026-11-10T12:58:02.200618-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "e7ec0acbf56b7ca5",
-    "date": "2026-11-02",
-    "source": "IETF",
-    "title": "Workload Authorization Grant",
-    "url": "https://datatracker.ietf.org/doc/html/draft-carleton-workload-authz-grant-02",
-    "tags": [
-      "OAuth",
-      "NHI",
-      "Workload Identity",
-      "AI-Agent Authorization",
-      "Standards"
-    ],
-    "note": "This new Internet-Draft proposes an OAuth grant for platform-hosted workloads and AI agents to obtain scoped access tokens using verifiable workload identity without per-workload administrator provisioning.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-11-02T14:47:56.807392-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "98d73061497950af",
-    "date": "2026-11-02",
-    "source": "Northflank",
-    "title": "Security incident",
-    "url": "https://status.northflank.com/history/1",
-    "tags": [
-      "Secrets",
-      "NHI",
-      "Cloud IAM",
-      "Incident response"
-    ],
-    "note": "Northflank\u2019s incident update says the attack focused on secrets in its control plane, required broad customer credential rotation, and involved patching CVE-2026-98432 across its fleet.",
-    "score": 93
-  },
-  {
-    "firstSeenAt": "2026-11-03T23:56:23.199761-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "6d2b5215232f178a",
-    "date": "2026-11-02",
-    "source": "arXiv",
-    "title": "IAMRAGBENCH: Benchmarking Authorization Expansions in LLM-Generated AWS IAM Policies under RAG Poisoning",
-    "url": "https://arxiv.org/abs/2611.03431",
-    "tags": [
-      "AWS",
-      "IAM",
-      "AI-agent authorization",
-      "Cloud security"
-    ],
-    "note": "A new benchmark evaluates how attacker-controlled RAG context can induce provider-valid AWS IAM policies that exceed intended authorization across scope, trust, permissions boundaries, and role delegation.",
-    "score": 92
   }
 ]
