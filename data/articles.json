@@ -1,5 +1,58 @@
 [
   {
+    "id": "2026-12-15-morning-brief",
+    "date": "2026-12-15",
+    "coverageDate": "2026-12-14",
+    "edition": "MORNING EDITION // 2026.12.15",
+    "title": "Longer AWS Sessions, Resilient Workload Credentials, and Post-Quantum Passkeys",
+    "dek": "Highlights from 2026-12-14. Yesterday\u2019s verified identity news centered on AWS session and credential-lifecycle changes, plus Appwrite\u2019s early production move toward ML-DSA-backed passkeys.",
+    "tags": [
+      "IAM",
+      "Machine Identity",
+      "Authentication",
+      "AI-Agent Authorization"
+    ],
+    "readTime": "5 min",
+    "featured": true,
+    "generatedBy": "OpenAI gpt-5.6-luna + web search",
+    "disclosure": "AI-generated morning recap of articles published on 2026-12-14, verified against linked sources. Edition dated 2026-12-15; coverage uses America/Denver. Verify material details at the source.",
+    "stories": [
+      {
+        "kicker": "Machine IAM",
+        "title": "AWS extends CLI, SDK, and MCP sign-in sessions to 90 days",
+        "summary": "AWS now allows administrators to configure sign-in sessions for IAM users and roles for up to 90 days across AWS CLI, OAuth-enabled applications, SDK workflows, and MCP clients. AWS also added session-listing and revocation controls, while emphasizing that OAuth access tokens and temporary credentials remain short-lived. ([aws.amazon.com](https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/))",
+        "why": "This is a meaningful usability change for human-to-tool and agent-adjacent workflows, but it increases the importance of session inventory, revocation, offboarding, and monitoring. A 90-day sign-in session is not a 90-day credential, but it can enable repeated credential renewal unless lifecycle controls are exercised.",
+        "source": "AWS Security Blog",
+        "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
+        "confidence": "Primary source",
+        "published_date": "2026-12-14",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Machine IAM",
+        "title": "AWS SDKs retain cached credentials during temporary refresh failures",
+        "summary": "AWS updated supported SDKs and tools to improve resilience when temporary credential refreshes fail. Applicable providers can continue using cached credentials, retry refreshes with delay, and attempt recovery after an expired-credential response; the behavior requires upgrading to a supported SDK version and does not apply to custom or process credential providers. ([aws.amazon.com](https://aws.amazon.com/blogs/developer/improving-credential-refresh-resilience-in-aws-sdks-and-tools/))",
+        "why": "The change reduces brief outages caused by credential-source disruption, but it also changes failure timing and may extend the practical exposure window of cached credentials. Teams should test expiry, refresh failure, revocation, and provider-specific behavior rather than assuming all workload-identity paths behave uniformly.",
+        "source": "AWS Developer Tools Blog",
+        "url": "https://aws.amazon.com/blogs/developer/improving-credential-refresh-resilience-in-aws-sdks-and-tools/",
+        "confidence": "Primary source",
+        "published_date": "2026-12-14",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Vendor Watch",
+        "title": "Appwrite announces ML-DSA-backed passkeys in Auth",
+        "summary": "Appwrite says its Auth service now supports passkeys using ML-DSA, NIST\u2019s post-quantum digital-signature standard, with the capability live on Appwrite Cloud since December 9, 2026. The service prefers post-quantum registration when a device or password manager supports it, but most client platforms still create conventional passkeys; existing passkeys continue to work. ([appwrite.io](https://appwrite.io/blog/post/announcing-post-quantum-passkeys))",
+        "why": "This is an early vendor implementation rather than evidence of broad ecosystem readiness. Identity teams should track interoperability, authenticator and browser support, recovery behavior, algorithm agility, and the distinction between a provider\u2019s implementation claim and an established cross-platform passkey standard.",
+        "source": "Appwrite",
+        "url": "https://appwrite.io/blog/post/announcing-post-quantum-passkeys",
+        "confidence": "Vendor claim",
+        "published_date": "2026-12-14",
+        "aiGenerated": true
+      }
+    ]
+  },
+  {
     "id": "2026-12-11-morning-brief",
     "date": "2026-12-11",
     "coverageDate": "2026-12-10",
@@ -13,7 +66,7 @@
       "AI Agents"
     ],
     "readTime": "5 min",
-    "featured": true,
+    "featured": false,
     "generatedBy": "OpenAI gpt-5.6-luna + web search",
     "disclosure": "AI-generated morning recap of articles published on 2026-12-10, verified against linked sources. Edition dated 2026-12-11; coverage uses America/Denver. Verify material details at the source.",
     "stories": [
