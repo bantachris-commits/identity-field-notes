@@ -1,5 +1,47 @@
 [
   {
+    "id": "2026-12-16-morning-brief",
+    "date": "2026-12-16",
+    "coverageDate": "2026-12-15",
+    "edition": "MORNING EDITION // 2026.12.16",
+    "title": "Identity Field Notes: Trust Paths and Persistent Access",
+    "dek": "Highlights from 2026-12-15. Yesterday\u2019s verified identity news centered on automated Microsoft 365 takeovers, federated CI/CD trust, and credentials exposed through an internet-facing server breach.",
+    "tags": [
+      "IAM",
+      "Authentication",
+      "Machine IAM",
+      "Identity Threat"
+    ],
+    "readTime": "6 min",
+    "featured": true,
+    "generatedBy": "OpenAI gpt-5.6-luna + web search",
+    "disclosure": "AI-generated morning recap of articles published on 2026-12-15, verified against linked sources. Edition dated 2026-12-16; coverage uses America/Denver. Verify material details at the source.",
+    "stories": [
+      {
+        "kicker": "Threat",
+        "title": "Hostile Harbor phishing kit hijacked 2,800 Microsoft 365 accounts",
+        "summary": "Huntress identified an adversary-in-the-middle phishing operation that automated takeovers across 265 organizations. After victims approved MFA, the kit captured authentication tokens and registered an attacker-controlled TOTP authenticator, allowing access to persist through password resets and session revocation; the fastest observed follow-on sign-in occurred 18 seconds later.",
+        "why": "MFA approval is not sufficient when the authentication flow and resulting tokens can be relayed. Monitor unexpected authenticator registrations, suspicious OAuth activity, rapid cross-location sign-ins and inbox-rule creation, while prioritizing phishing-resistant authentication such as FIDO2 security keys and passkeys.",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+        "confidence": "Independent reporting",
+        "published_date": "2026-12-15",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Breach",
+        "title": "Trend Micro says NemesIIS attacks exposed partner-portal credentials",
+        "summary": "Trend Micro confirmed that attackers exploited the NemesIIS IIS vulnerability against a Japan-specific resource server and obtained partner-portal data, including names, email addresses, usernames and login passwords. Trend Micro says it reset affected passwords and has not detected unauthorized logins, but it has not disclosed the number of impacted customers, when the breach occurred, whether passwords were hashed or encrypted, or whether the exposure extended beyond Japan.",
+        "why": "An internet-facing application can become an identity-control failure even when the core SaaS platform is not compromised. Treat exposed partner credentials as potentially reusable, investigate access to connected portals and downstream systems, and rotate secrets only after determining whether the vulnerable host was previously accessed or persisted on.",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+        "confidence": "Independent reporting",
+        "published_date": "2026-12-15",
+        "aiGenerated": true
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-morning-brief",
     "date": "2026-12-15",
     "coverageDate": "2026-12-14",
@@ -13,7 +55,7 @@
       "AI-Agent Authorization"
     ],
     "readTime": "5 min",
-    "featured": true,
+    "featured": false,
     "generatedBy": "OpenAI gpt-5.6-luna + web search",
     "disclosure": "AI-generated morning recap of articles published on 2026-12-14, verified against linked sources. Edition dated 2026-12-15; coverage uses America/Denver. Verify material details at the source.",
     "stories": [
