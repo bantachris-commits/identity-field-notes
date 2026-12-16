@@ -1,21 +1,87 @@
 [
   {
-    "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
-    "publishedDate": "2026-12-14",
-    "id": "744b3dcff1bd23ce",
-    "date": "2026-12-14",
-    "source": "AWS Security Blog",
-    "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
-    "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
+    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "5ba57fb4012e04d1",
+    "date": "2026-12-15",
+    "source": "BleepingComputer",
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
     "tags": [
       "IAM",
-      "OAuth",
-      "Session Security",
-      "AI-Agent Authorization",
-      "NHI"
+      "MFA",
+      "Entra",
+      "session/token abuse"
     ],
-    "note": "AWS now permits OAuth sign-in sessions for CLI, SDK and MCP workflows to remain active for up to 90 days, with explicit session listing and revocation controls but important offboarding and token-lifetime caveats.",
+    "note": "Huntress documented an adversary-in-the-middle kit that captures MFA-approved tokens, registers an attacker-controlled authenticator, and preserves access after password and session resets.",
     "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "b5ee0d0d921da30f",
+    "date": "2026-12-15",
+    "source": "BleepingComputer",
+    "title": "Cloud security: Credentials can be rotated, but trust can't",
+    "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+    "tags": [
+      "NHI",
+      "OIDC",
+      "federation",
+      "cloud IAM",
+      "secrets"
+    ],
+    "note": "The HCP Terraform incident illustrates why rotating stored credentials is insufficient when a compromised CI/CD issuer retains federation paths into AWS, Entra, or Google Cloud.",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "af19ba0e8c96608c",
+    "date": "2026-12-15",
+    "source": "BleepingComputer",
+    "title": "Trend Micro discloses data breach after NemesIIS attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "tags": [
+      "IAM",
+      "credentials",
+      "incident"
+    ],
+    "note": "Trend Micro confirmed that exploitation of an IIS flaw exposed customer information including partner-portal credentials, making this a concrete example of an internet-facing application becoming an identity-control failure point.",
+    "score": 88
+  },
+  {
+    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
+    "publishedDate": "2026-12-14",
+    "id": "2e3d2a824b631c5c",
+    "date": "2026-12-14",
+    "source": "Microsoft Security Blog",
+    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+    "tags": [
+      "NHI",
+      "machine identity",
+      "credentials",
+      "AI-agent security"
+    ],
+    "note": "Microsoft\u2019s technical reconstruction of the DEUTZ SerDia supply-chain compromise shows credential, session-cookie, cloud-key, SSH-key, VPN, and service-account harvesting at scale.",
+    "score": 95
+  },
+  {
+    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
+    "publishedDate": "2026-12-14",
+    "id": "65627b1c58685ac6",
+    "date": "2026-12-14",
+    "source": "FIDO Alliance",
+    "title": "Why Passkeys Remain Essential as Cryptography Evolves",
+    "url": "https://fidoalliance.org/why-passkeys-remain-essential-as-cryptography-evolves/",
+    "tags": [
+      "passkeys",
+      "FIDO",
+      "cryptographic agility"
+    ],
+    "note": "FIDO\u2019s response to new cryptographic concerns explains why current passkey deployments are not considered compromised and highlights the need for algorithm agility.",
+    "score": 84
   },
   {
     "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
@@ -33,6 +99,23 @@
     ],
     "note": "AWS changed refresh behavior for temporary credentials across major SDKs and tools, which affects failure modes, cached credential use and operational assumptions around workload identity.",
     "score": 82
+  },
+  {
+    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
+    "publishedDate": "2026-12-14",
+    "id": "a730bf75406cb41d",
+    "date": "2026-12-14",
+    "source": "Auth0",
+    "title": "Authorization Just Got Easier with Auth0 Relationship Sync",
+    "url": "https://auth0.com/blog/auth0-relationship-sync-early-access/",
+    "tags": [
+      "IAM",
+      "authorization",
+      "IGA",
+      "Okta/Auth0"
+    ],
+    "note": "Auth0 introduced an event-driven early-access capability that synchronizes users, organizations, roles, and memberships into Auth0 FGA to reduce authorization drift between identity and policy systems.",
+    "score": 79
   },
   {
     "firstSeenAt": "2026-12-14T07:49:15.626263-07:00",
@@ -137,6 +220,23 @@
     "score": 94
   },
   {
+    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
+    "publishedDate": "2026-12-11",
+    "id": "b8693cd59bfd5035",
+    "date": "2026-12-11",
+    "source": "IETF",
+    "title": "The OAuth 2.1 Authorization Framework",
+    "url": "https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1/",
+    "tags": [
+      "OAuth",
+      "session/token abuse",
+      "authorization",
+      "standards"
+    ],
+    "note": "The new OAuth 2.1 draft consolidates modern security requirements including PKCE, removal of implicit and password grants, redirect-URI exact matching, and stronger refresh-token protections.",
+    "score": 93
+  },
+  {
     "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
     "publishedDate": "2026-12-11",
     "id": "da14fd7895190653",
@@ -152,6 +252,23 @@
     ],
     "note": "Microsoft documents active exploitation, ARTEX-assisted attacks, authentication-bypass risk, machine-key exposure, and post-compromise secret harvesting.",
     "score": 92
+  },
+  {
+    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
+    "publishedDate": "2026-12-11",
+    "id": "44c28c21a4785d3d",
+    "date": "2026-12-11",
+    "source": "F5 Labs",
+    "title": "CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions",
+    "url": "https://www.f5.com/labs/security-alerts/cve-2026-80326",
+    "tags": [
+      "IGA",
+      "Ping Identity",
+      "authorization",
+      "privilege escalation"
+    ],
+    "note": "This actively exploited PingIDM flaw lets lower-privileged users bypass field-level access controls through managed-object copying, creating a direct privilege-escalation risk in an identity-governance control plane.",
+    "score": 91
   },
   {
     "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
@@ -204,6 +321,23 @@
     ],
     "note": "The analysis examines active exploitation of CVE-2026-147577, including rogue Super_User creation and administrative access through an authentication bypass in FortiManager and FortiAnalyzer.",
     "score": 92
+  },
+  {
+    "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
+    "publishedDate": "2026-12-10",
+    "id": "744b3dcff1bd23ce",
+    "date": "2026-12-10",
+    "source": "AWS Security Blog",
+    "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
+    "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
+    "tags": [
+      "AWS",
+      "MCP",
+      "AI-agent authorization",
+      "session/token abuse"
+    ],
+    "note": "AWS documented configurable sign-in sessions of up to 90 days for CLI, SDK, and MCP workflows, including the IAM and Organizations guardrails practitioners should apply to extended-lived sessions.",
+    "score": 86
   },
   {
     "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
@@ -672,6 +806,24 @@
     "score": 97
   },
   {
+    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "3d8f264f7a381721",
+    "date": "2026-12-07",
+    "source": "HashiCorp",
+    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 11, 2026",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844",
+    "tags": [
+      "NHI",
+      "machine identity",
+      "secrets",
+      "supply chain",
+      "incident"
+    ],
+    "note": "HashiCorp\u2019s incident bulletin confirms unauthorized access involving HCP Terraform and separate malicious activity in CI systems, with potential exposure of build, signing, distribution, workspace, and federation-related credentials under investigation.",
+    "score": 97
+  },
+  {
     "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
     "publishedDate": "2026-12-07",
     "id": "80850f42b87056b6",
@@ -680,13 +832,14 @@
     "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
     "tags": [
-      "Secrets",
-      "Cloud IAM",
-      "OAuth",
-      "Identity providers"
+      "Azure",
+      "authorization",
+      "secrets",
+      "cloud IAM",
+      "incident"
     ],
-    "note": "CISA and Microsoft-linked reporting shows Azure API Management exploitation exposing identity-provider secrets, OpenID Connect client secrets, subscription keys, and management API tokens, with energy-sector targeting reported.",
-    "score": 97
+    "note": "CISA and Microsoft identified active exploitation of an Azure API Management authorization flaw that enabled unauthorized administrative operations and theft of stored API credentials.",
+    "score": 96
   },
   {
     "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
@@ -721,24 +874,6 @@
       "Account Takeover"
     ],
     "note": "Affected MaxKey images contain a reusable private key that lets unauthenticated attackers forge JWTs and impersonate enabled users, including administrators.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "3d8f264f7a381721",
-    "date": "2026-12-07",
-    "source": "HashiCorp",
-    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 11, 2026",
-    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844",
-    "tags": [
-      "Incident",
-      "Secrets",
-      "NHI",
-      "Supply Chain",
-      "Service Accounts"
-    ],
-    "note": "HashiCorp reports unauthorized CI activity, ongoing credential and release-integrity review, HCP Terraform impact, and precautions for dependency and provider consumers.",
     "score": 96
   },
   {
@@ -3347,143 +3482,5 @@
     ],
     "note": "OpsShield said attackers used compromised credentials to access update-distribution infrastructure and push malicious cPGuard versions for roughly 12 hours.",
     "score": 89
-  },
-  {
-    "firstSeenAt": "2026-11-04T12:53:23.585822-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "9ca07b46843ba208",
-    "date": "2026-11-03",
-    "source": "The Hacker News",
-    "title": "mSecure Warns Users to Change Passwords, Reset 2FA and Passkeys After Suspicious Activity",
-    "url": "https://thehackernews.com/2026/11/msecure-warns-users-to-change-passwords.html",
-    "tags": [
-      "Passkeys",
-      "MFA",
-      "Credential Security",
-      "Incident Response"
-    ],
-    "note": "A timely password-manager incident watch: mSeven urged current and former users to rotate passwords, reset 2FA and replace passkeys without initially disclosing the affected systems or confirming vault compromise.",
-    "score": 86
-  },
-  {
-    "firstSeenAt": "2026-11-05T13:13:37.613739-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "28f6f729d35efd2e",
-    "date": "2026-11-03",
-    "source": "mSeven Software",
-    "title": "Important Security Notice 2026-11-03",
-    "url": "https://support.msecure.com/es/support/discussions/topics/36000038998/page/1?url_locale=es",
-    "tags": [
-      "credential compromise",
-      "passkeys",
-      "MFA",
-      "secrets"
-    ],
-    "note": "mSecure warned customers of suspicious activity associated with its password-management application and recommended changing passwords, resetting MFA and removing existing passkeys, while leaving scope and root cause unresolved.",
-    "score": 84
-  },
-  {
-    "firstSeenAt": "2026-11-06T00:18:32.237732-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "fe71f7a92512d094",
-    "date": "2026-11-03",
-    "source": "BeyondTrust",
-    "title": "Privileged Remote Access 26.3.1 release notes",
-    "url": "https://docs.beyondtrust.com/pra/changelog/privileged-remote-access-26-3-1-release-notes",
-    "tags": [
-      "PAM",
-      "FIDO2",
-      "Entra",
-      "MCP",
-      "Session monitoring"
-    ],
-    "note": "The release adds audited Oracle database credential injection, Entra-compatible client-certificate presentation, FIDO2 authentication, MCP-based configuration access and controls against unauthenticated RDP-session reconnection.",
-    "score": 84
-  },
-  {
-    "firstSeenAt": "2026-11-04T12:58:53.946267-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "d859859ded0765ef",
-    "date": "2026-11-03",
-    "source": "Palo Alto Networks",
-    "title": "Delivering More Value to CyberArk Machine Identity SaaS Customers with NGTS",
-    "url": "https://live.paloaltonetworks.com/t5/community-blogs/delivering-more-value-to-cyberark-machine-identity-saas/ba-p/1267315",
-    "tags": [
-      "Machine identity",
-      "NHI",
-      "PAM"
-    ],
-    "note": "Palo Alto Networks outlines the transition of CyberArk Machine Identity SaaS customers to Next-Generation Trust Security, including certificate usage visibility and workload identity controls.",
-    "score": 76
-  },
-  {
-    "firstSeenAt": "2026-11-03T23:56:23.199761-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "f6edbcaffade5370",
-    "date": "2026-11-02",
-    "source": "BleepingComputer",
-    "title": "Chinese hackers use ARTEX AI in automated attacks against 200 orgs",
-    "url": "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/",
-    "tags": [
-      "NHI",
-      "AI-agent authorization",
-      "IAM",
-      "Token abuse"
-    ],
-    "note": "CrowdStrike-linked reporting describes AI agents forging administrator tokens, abusing authentication keys from an old mail-server export, and conducting password spraying and credential scanning at scale.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-11-02T14:47:56.807392-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "63028db311b26f99",
-    "date": "2026-11-02",
-    "source": "Google Threat Intelligence Group",
-    "title": "The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources",
-    "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models",
-    "tags": [
-      "cloud-IAM",
-      "NHI",
-      "service-accounts",
-      "secrets",
-      "AI-agents"
-    ],
-    "note": "Mandiant details real intrusions involving stolen cloud credentials, service-account token creation, unauthorized IAM accounts, SSH-key persistence and abuse of LLM infrastructure.",
-    "score": 95
-  },
-  {
-    "firstSeenAt": "2026-11-03T12:45:20.456659-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "bfa232f07a1daae3",
-    "date": "2026-11-02",
-    "source": "Google Threat Intelligence Group",
-    "title": "The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources",
-    "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models?hl=en",
-    "tags": [
-      "NHI",
-      "IAM",
-      "Cloud Security",
-      "AI-Agent Authorization",
-      "Secrets"
-    ],
-    "note": "Mandiant details 2026 LLM-jacking incidents in which stolen cloud access keys enabled attackers to activate AI services, generate large charges, and abuse over-privileged identities.",
-    "score": 95
-  },
-  {
-    "firstSeenAt": "2026-11-08T15:25:06.086917-07:00",
-    "publishedDate": "2026-11-02",
-    "id": "6c0ce9e5b02a4070",
-    "date": "2026-11-02",
-    "source": "IETF",
-    "title": "AI Identity Management System (AIMS), draft-ietf-wimse-aims-01",
-    "url": "https://datatracker.ietf.org/doc/draft-ietf-wimse-aims/",
-    "tags": [
-      "NHI",
-      "AI Agents",
-      "OAuth",
-      "Authorization"
-    ],
-    "note": "This new WIMSE draft gives practitioners a concrete architecture for agent identity, delegated OAuth authorization, transaction tokens, cross-domain delegation and sender-constrained access.",
-    "score": 95
   }
 ]
