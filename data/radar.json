@@ -17,6 +17,23 @@
     "score": 96
   },
   {
+    "firstSeenAt": "2026-12-16T14:20:57.271187-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "62a50f978cb328cb",
+    "date": "2026-12-15",
+    "source": "Socket",
+    "title": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs",
+    "url": "https://www.socket.dev/blog/bex-compromise",
+    "tags": [
+      "NHI",
+      "Machine Identity",
+      "Secrets",
+      "CI/CD"
+    ],
+    "note": "A compromised maintainer account pushed unsigned commits that modified CI scripts and log-redaction logic to expose cloud tokens, Kubernetes secrets, OpenBao credentials and OIDC material in public GitHub Actions logs.",
+    "score": 96
+  },
+  {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
     "publishedDate": "2026-12-15",
     "id": "b5ee0d0d921da30f",
@@ -35,6 +52,22 @@
     "score": 94
   },
   {
+    "firstSeenAt": "2026-12-16T14:20:57.271187-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "15f252ad828f9b0c",
+    "date": "2026-12-15",
+    "source": "Trend Micro",
+    "title": "\u91cd\u8981 \u304a\u5ba2\u3055\u307e\u60c5\u5831\u306e\u6f0f\u6d29\u306b\u95a2\u3059\u308b\u304a\u77e5\u3089\u305b",
+    "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
+    "tags": [
+      "Incident",
+      "Credentials",
+      "Secrets"
+    ],
+    "note": "Trend Micro disclosed that exploitation of the NemesIIS IIS vulnerability exposed partner-portal names, usernames and login passwords from an affected server, with passwords reset by the company.",
+    "score": 91
+  },
+  {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
     "publishedDate": "2026-12-15",
     "id": "af19ba0e8c96608c",
@@ -49,6 +82,23 @@
     ],
     "note": "Trend Micro confirmed that exploitation of an IIS flaw exposed customer information including partner-portal credentials, making this a concrete example of an internet-facing application becoming an identity-control failure point.",
     "score": 88
+  },
+  {
+    "firstSeenAt": "2026-12-16T14:20:57.271187-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "b6e001aca018cc71",
+    "date": "2026-12-15",
+    "source": "Ory",
+    "title": "AI Agents With Human-Level Access Linked to More Than Twice the Rate of Critical Security Control Gaps",
+    "url": "https://www.globenewswire.com/news-release/2026/12/15/3421626/0/en/ai-agents-with-human-level-access-linked-to-more-than-twice-the-rate-of-critical-security-control-gaps.html",
+    "tags": [
+      "AI Agents",
+      "Authorization",
+      "NHI",
+      "Least Privilege"
+    ],
+    "note": "New research frames excessive agent authority against missing identity, delegation, traceability and revocation controls, offering a useful operational model for governing agent access.",
+    "score": 82
   },
   {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
@@ -165,6 +215,23 @@
     ],
     "note": "Avant reported that attackers accessed sensitive data beginning in April using a third-party vendor credential, making this a significant example of delegated-access and vendor-identity risk.",
     "score": 91
+  },
+  {
+    "firstSeenAt": "2026-12-16T14:20:57.271187-07:00",
+    "publishedDate": "2026-12-12",
+    "id": "cdca6edb8e58a9c3",
+    "date": "2026-12-12",
+    "source": "AuTHENA authors",
+    "title": "AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents",
+    "url": "https://arxiv.org/abs/2612.19981",
+    "tags": [
+      "AI Agents",
+      "OAuth",
+      "Authorization",
+      "Delegation"
+    ],
+    "note": "This research proposes short-lived, fine-grained agent scope tokens using OAuth Rich Authorization Requests, JWT access tokens and DPoP to avoid handing agents users\u2019 full credentials.",
+    "score": 90
   },
   {
     "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
@@ -806,42 +873,6 @@
     "score": 97
   },
   {
-    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "3d8f264f7a381721",
-    "date": "2026-12-07",
-    "source": "HashiCorp",
-    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 11, 2026",
-    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844",
-    "tags": [
-      "NHI",
-      "machine identity",
-      "secrets",
-      "supply chain",
-      "incident"
-    ],
-    "note": "HashiCorp\u2019s incident bulletin confirms unauthorized access involving HCP Terraform and separate malicious activity in CI systems, with potential exposure of build, signing, distribution, workspace, and federation-related credentials under investigation.",
-    "score": 97
-  },
-  {
-    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "80850f42b87056b6",
-    "date": "2026-12-07",
-    "source": "BleepingComputer",
-    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-    "tags": [
-      "Azure",
-      "authorization",
-      "secrets",
-      "cloud IAM",
-      "incident"
-    ],
-    "note": "CISA and Microsoft identified active exploitation of an Azure API Management authorization flaw that enabled unauthorized administrative operations and theft of stored API credentials.",
-    "score": 96
-  },
-  {
     "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
     "publishedDate": "2026-12-07",
     "id": "2cc54c591107b35f",
@@ -877,21 +908,20 @@
     "score": 96
   },
   {
-    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
+    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
     "publishedDate": "2026-12-07",
-    "id": "960f0393c5d1f585",
+    "id": "3d8f264f7a381721",
     "date": "2026-12-07",
-    "source": "Aikido",
-    "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
-    "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+    "source": "HashiCorp",
+    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844",
     "tags": [
-      "NHI",
-      "Secrets",
-      "CI/CD",
+      "Incident",
+      "Machine Identity",
       "Cloud IAM",
-      "Incident"
+      "Secrets"
     ],
-    "note": "Compromised HashiCorp bot accounts pushed credential-stealing workflows that exposed release keys, cloud credentials, OIDC tokens and registry-sync credentials across repositories supporting Vault and Terraform providers.",
+    "note": "HashiCorp\u2019s incident bulletin covers unauthorized access to CI systems and HCP Terraform, including potential exposure of build, signing, distribution and cloud-access credentials and the suspension of HCP Terraform.",
     "score": 95
   },
   {
@@ -910,6 +940,23 @@
     ],
     "note": "HashiCorp reports potentially malicious activity in CI systems, including possible exposure of build, signing, and distribution credentials; users should pause automated upgrades and review dependency provenance while the investigation continues. (discuss.hashicorp.com",
     "score": 95
+  },
+  {
+    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "80850f42b87056b6",
+    "date": "2026-12-07",
+    "source": "BleepingComputer",
+    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+    "tags": [
+      "Incident",
+      "OAuth",
+      "Secrets",
+      "Cloud IAM"
+    ],
+    "note": "The report adds incident context to CVE-2026-139934, including exploitation against energy companies and exposure of identity-provider secrets, OpenID Connect provider secrets, subscription keys and management tokens.",
+    "score": 94
   },
   {
     "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
@@ -946,6 +993,23 @@
     ],
     "note": "HashiCorp restored HCP Terraform after an incident involving CI systems and bot credentials, with extended audit retention and operational controls relevant to machine-account compromise and secret exposure investigations.",
     "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "960f0393c5d1f585",
+    "date": "2026-12-07",
+    "source": "Aikido",
+    "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+    "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+    "tags": [
+      "Incident",
+      "Machine Identity",
+      "CI/CD",
+      "Secrets"
+    ],
+    "note": "Independent technical analysis details malicious GitHub workflows pushed by compromised HashiCorp bot accounts to harvest CI/CD secrets and cloud identity tokens across Terraform, Vault and provider repositories.",
+    "score": 93
   },
   {
     "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
@@ -1252,17 +1316,16 @@
     "id": "c8ca8c0f987abc61",
     "date": "2026-12-03",
     "source": "Microsoft Security Response Center",
-    "title": "Azure API Management Elevation of Privilege Vulnerability",
+    "title": "CVE-2026-139934 - Azure API Management Elevation of Privilege Vulnerability",
     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1",
     "tags": [
-      "IAM",
+      "Microsoft Entra",
+      "Authorization",
       "Secrets",
-      "OAuth",
-      "OIDC",
-      "Cloud identity"
+      "Cloud IAM"
     ],
-    "note": "Microsoft confirms active exploitation of an Azure API Management authorization flaw that exposed identity-provider secrets, OIDC client secrets, subscription keys, and management tokens.",
-    "score": 98
+    "note": "Microsoft confirmed an exploited unauthenticated authorization flaw in Azure API Management Classic that enabled administrative operations and access to stored secrets, requiring credential rotation and activity review.",
+    "score": 97
   },
   {
     "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
@@ -3412,75 +3475,5 @@
     ],
     "note": "Binance\u2019s preliminary investigation attributes a multistage theft to compromised developer endpoints, internal AI tools, stolen deployment credentials, and excessive reach into wallet-signing operations. (binance.com",
     "score": 93
-  },
-  {
-    "firstSeenAt": "2026-11-04T12:58:53.946267-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "c136875d05ca548e",
-    "date": "2026-11-03",
-    "source": "Bitdefender / BleepingComputer",
-    "title": "UK school estate hit by 3AM ransomware in suspected AI-assisted attack",
-    "url": "https://www.bleepingcomputer.com/news/security/uk-school-estate-hit-by-3am-ransomware-in-suspected-ai-assisted-attack/",
-    "tags": [
-      "Active Directory",
-      "PAM",
-      "credential theft",
-      "ITDR",
-      "AI-agent authorization"
-    ],
-    "note": "The investigation found credential extraction from Veeam and Chrome, LSASS dumping, creation of backdoor domain-admin accounts and trust changes that expanded the attack across school domains.",
-    "score": 92
-  },
-  {
-    "firstSeenAt": "2026-11-04T12:58:53.946267-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "a60f458037d9ae2e",
-    "date": "2026-11-03",
-    "source": "Decrypt",
-    "title": "Crypto Docs Host GitBook Hit by AI Agent Security Breach, Urges Users to Rotate Keys",
-    "url": "https://decrypt.co/382465/crypto-docs-gitbook-ai-agent-security-breach",
-    "tags": [
-      "NHI",
-      "AI-agent authorization",
-      "Secrets management",
-      "OAuth"
-    ],
-    "note": "GitBook disclosed an AI-assisted intrusion involving infrastructure credentials, integration tokens, Git Sync secrets, API tokens, and MCP reauthentication.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-06T00:18:32.237732-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "99c32846d5cef5ea",
-    "date": "2026-11-03",
-    "source": "GitBook",
-    "title": "Security incident 2026-11-03",
-    "url": "https://www.gitbook.com/status/security-incident-2026-11-03",
-    "tags": [
-      "Incident",
-      "Secrets",
-      "OAuth",
-      "NHI",
-      "AI-agent authorization"
-    ],
-    "note": "GitBook reported unauthorized access to infrastructure credentials and potentially exposed integration tokens, Git Sync secrets, API tokens and MCP-related credentials, requiring customer rotation and reauthentication.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-04T12:58:53.946267-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "b0a8ea5b69867de6",
-    "date": "2026-11-03",
-    "source": "OpsShield / BleepingComputer",
-    "title": "Hackers hijack cPGuard autoupdate to deploy backdoor, steal data",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-hijack-cpguard-autoupdate-to-deploy-backdoor-steal-data/",
-    "tags": [
-      "compromised credentials",
-      "secrets",
-      "software supply chain",
-      "PAM"
-    ],
-    "note": "OpsShield said attackers used compromised credentials to access update-distribution infrastructure and push malicious cPGuard versions for roughly 12 hours.",
-    "score": 89
   }
 ]
