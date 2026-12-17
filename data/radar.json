@@ -1,5 +1,39 @@
 [
   {
+    "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "79161ddd7077c821",
+    "date": "2026-12-17",
+    "source": "Palo Alto Networks",
+    "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+    "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise",
+    "tags": [
+      "NHI",
+      "AI-agent authorization",
+      "ITDR",
+      "PAM"
+    ],
+    "note": "Palo Alto Networks plans to integrate Clutch\u2019s agent discovery, identity-lineage and NHI controls into Prisma AIRS and Idira, making this a consequential platform move for AI-agent governance.",
+    "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "0dca4f8a1beea1a8",
+    "date": "2026-12-16",
+    "source": "Redis",
+    "title": "Security Incident: Update on Redis development systems and software releases",
+    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+    "tags": [
+      "NHI",
+      "machine identity",
+      "secrets",
+      "OAuth/session/token abuse"
+    ],
+    "note": "Redis\u2019 primary disclosure details compromised GitHub tokens, CI workflow secret exposure, cloud and AI-service credentials, GitHub App keys and customer backup access.",
+    "score": 99
+  },
+  {
     "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
     "publishedDate": "2026-12-16",
     "id": "d2c7303c64f6d5e0",
@@ -14,6 +48,23 @@
       "AI-agents"
     ],
     "note": "Introduces customer-approved, time-bounded cross-account delegation with short-lived credentials and CloudTrail attribution for each engineer or agent session.",
+    "score": 95
+  },
+  {
+    "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "8389e07f6de0b05e",
+    "date": "2026-12-16",
+    "source": "IETF RFC Editor",
+    "title": "RFC 10092: OAuth Identity and Authorization Chaining Across Domains",
+    "url": "https://www.rfc-editor.org/info/rfc10092/",
+    "tags": [
+      "OAuth/session/token abuse",
+      "AI-agent authorization",
+      "authorization",
+      "federation"
+    ],
+    "note": "This proposed standard defines how identity and authorization context can be preserved across multiple OAuth trust domains using token exchange and JWT authorization grants.",
     "score": 95
   },
   {
@@ -51,6 +102,23 @@
     "score": 91
   },
   {
+    "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "8e4dc50b3a6d3692",
+    "date": "2026-12-16",
+    "source": "Okta",
+    "title": "Okta\u2019s path to post-quantum cryptography readiness",
+    "url": "https://www.okta.com/en-sg/blog/identity-security/post-quantum-cryptography-readiness/",
+    "tags": [
+      "IAM",
+      "Okta/Auth0",
+      "FIDO/OpenID",
+      "passkeys"
+    ],
+    "note": "Okta and Auth0 publish a concrete 2027 migration roadmap covering post-quantum key exchange and signatures for identity connections and issued tokens.",
+    "score": 86
+  },
+  {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
     "publishedDate": "2026-12-15",
     "id": "b5ee0d0d921da30f",
@@ -60,12 +128,12 @@
     "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
     "tags": [
       "NHI",
-      "Cloud-IAM",
-      "OAuth",
-      "Federation",
-      "Secrets"
+      "machine identity",
+      "AWS",
+      "OAuth/session/token abuse",
+      "secrets"
     ],
-    "note": "Uses the HCP Terraform incident to show why rotating exposed credentials is insufficient when external CI/CD identities retain federated trust into customer clouds.",
+    "note": "The HCP Terraform incident is a useful case study in CI compromise, exposed automation credentials and the residual trust risk of cloud roles accepting workload-identity tokens.",
     "score": 97
   },
   {
@@ -154,6 +222,23 @@
     "score": 91
   },
   {
+    "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "037a85d8ac319474",
+    "date": "2026-12-15",
+    "source": "IETF",
+    "title": "Token Status List (TSL \u2014 draft-ietf-oauth-status-list-22",
+    "url": "https://datatracker.ietf.org/doc/html/draft-ietf-oauth-status-list",
+    "tags": [
+      "OAuth/session/token abuse",
+      "authorization",
+      "federation",
+      "NHI"
+    ],
+    "note": "The updated OAuth draft advances a compact, interoperable mechanism for expressing revocation or status for JWT, SD-JWT, CWT and mdoc-style tokens.",
+    "score": 89
+  },
+  {
     "firstSeenAt": "2026-12-17T06:41:27.834914-07:00",
     "publishedDate": "2026-12-15",
     "id": "46f5807cbfac691b",
@@ -212,14 +297,14 @@
     "title": "Hostile Harbor Phishing Kit: Scripted Account Takeover",
     "url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
     "tags": [
+      "MFA bypass",
+      "Microsoft Entra",
       "ITDR",
-      "MFA",
-      "Passkeys",
-      "Session-security",
-      "Microsoft-Entra"
+      "passkeys",
+      "session/token abuse"
     ],
-    "note": "Documents an AiTM kit that relays MFA, captures sessions and registers an attacker-controlled TOTP authenticator within about 18 seconds, surviving password resets.",
-    "score": 99
+    "note": "This incident research shows an adversary-in-the-middle kit relaying MFA and registering an attacker-controlled authenticator within seconds, creating persistence that password resets alone do not remove.",
+    "score": 100
   },
   {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
@@ -270,6 +355,23 @@
       "cryptographic agility"
     ],
     "note": "FIDO\u2019s response to new cryptographic concerns explains why current passkey deployments are not considered compromised and highlights the need for algorithm agility.",
+    "score": 84
+  },
+  {
+    "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
+    "publishedDate": "2026-12-14",
+    "id": "d654e45c83dd432b",
+    "date": "2026-12-14",
+    "source": "FIDO Alliance",
+    "title": "Why Passkeys Remain Essential as Cryptography Evolves",
+    "url": "https://fidoalliance.org/why-passkeys-remain-essential-as-cryptography-evolves/?cst=",
+    "tags": [
+      "passkeys",
+      "FIDO/OpenID",
+      "MFA",
+      "cryptography"
+    ],
+    "note": "FIDO addresses current concerns about P-256 and quantum readiness while reaffirming passkeys\u2019 phishing-resistant model and emphasizing cryptographic agility in authenticators and relying parties.",
     "score": 84
   },
   {
@@ -3371,106 +3473,5 @@
     ],
     "note": "Vercel\u2019s rollout of Device Bound Session Credentials is a concrete defense against replay of stolen dashboard cookies, with useful implications for SaaS session protection.",
     "score": 87
-  },
-  {
-    "firstSeenAt": "2026-11-10T00:40:53.061166-07:00",
-    "publishedDate": "2026-11-04",
-    "id": "a637b78f61fae17b",
-    "date": "2026-11-04",
-    "source": "arXiv",
-    "title": "Rethinking Access Control for AI Agents: Recent Advances and Open Challenges",
-    "url": "https://arxiv.org/abs/2611.06764",
-    "tags": [
-      "AI-agent-authorization",
-      "IAM",
-      "Authorization"
-    ],
-    "note": "The paper surveys current agent access-control mechanisms and frames unresolved problems around authorization preservation, delegation, runtime enforcement and auditability across agent workflows.",
-    "score": 86
-  },
-  {
-    "firstSeenAt": "2026-11-06T00:18:32.237732-07:00",
-    "publishedDate": "2026-11-04",
-    "id": "190bd1ffabaed35d",
-    "date": "2026-11-04",
-    "source": "SailPoint",
-    "title": "From AI agent visibility to risk mitigation: What\u2019s new for SailPoint Agentic Fabric",
-    "url": "https://www.sailpoint.com/blog/whats-new-sailpoint-agentic-fabric-ga",
-    "tags": [
-      "IGA",
-      "NHI",
-      "AI Agents",
-      "Authorization"
-    ],
-    "note": "SailPoint describes the next phase of Agentic Fabric, including inventory, ownership, access mapping and risk controls for agents operating with forgotten, unmonitored or stolen credentials.",
-    "score": 84
-  },
-  {
-    "firstSeenAt": "2026-11-06T00:18:32.237732-07:00",
-    "publishedDate": "2026-11-04",
-    "id": "1c760f2bdaf32e3f",
-    "date": "2026-11-04",
-    "source": "Descope",
-    "title": "Introducing Descope Envoy: Delegated Access for Personal Agents",
-    "url": "https://www.descope.com/blog/post/envoy",
-    "tags": [
-      "CIAM",
-      "AI-agent authorization",
-      "Passkeys",
-      "Delegation"
-    ],
-    "note": "Descope announces a delegated-access path for personal agents using agent identity, consent, cryptographically bound sessions, federation, and scoped limits alongside existing CIAM flows.",
-    "score": 84
-  },
-  {
-    "firstSeenAt": "2026-11-10T12:58:02.200618-07:00",
-    "publishedDate": "2026-11-04",
-    "id": "b7fa55cac5d92770",
-    "date": "2026-11-04",
-    "source": "Descope",
-    "title": "Descope Unveils Envoy, an Identity-Aware Way For Personal AI Agents to Act on People\u2019s Behalf",
-    "url": "https://www.descope.com/press-release/envoy",
-    "tags": [
-      "CIAM",
-      "AI-Agent Authorization",
-      "OAuth",
-      "Passkeys",
-      "DPoP"
-    ],
-    "note": "Descope\u2019s product announcement is notable for implementing delegated rather than impersonated agent access, with agent-bound sessions, DPoP, RAR permissions and CIBA approval for sensitive actions.",
-    "score": 84
-  },
-  {
-    "firstSeenAt": "2026-11-06T23:29:42.719075-07:00",
-    "publishedDate": "2026-11-04",
-    "id": "4ba7cadb265aa20a",
-    "date": "2026-11-04",
-    "source": "BleepingComputer",
-    "title": "mSecure password manager hack prompts password reset warnings",
-    "url": "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/",
-    "tags": [
-      "IAM",
-      "Secrets Management",
-      "Passkeys",
-      "Incident"
-    ],
-    "note": "mSecure\u2019s notification to current and former users to reset passwords, 2FA and passkeys is a useful incident-management case involving a credential-management provider whose scope remained initially unclear.",
-    "score": 82
-  },
-  {
-    "firstSeenAt": "2026-11-04T12:58:53.946267-07:00",
-    "publishedDate": "2026-11-04",
-    "id": "c59f897a3506478f",
-    "date": "2026-11-04",
-    "source": "CrowdStrike",
-    "title": "CrowdStrike Unveils Agentic Adversary Emulation on the Falcon Platform to Identify and Close Exploitable Attack Paths",
-    "url": "https://crowdstrike.gcs-web.com/news-releases/news-release-details/crowdstrike-unveils-agentic-adversary-emulation-falcon-platform",
-    "tags": [
-      "ITDR",
-      "AI-agent authorization",
-      "Identity security"
-    ],
-    "note": "CrowdStrike\u2019s new agentic emulation capability explicitly chains identity gaps with vulnerabilities and misconfigurations to identify attack paths to critical assets.",
-    "score": 78
   }
 ]
