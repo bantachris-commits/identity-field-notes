@@ -35,6 +35,22 @@
     "score": 94
   },
   {
+    "firstSeenAt": "2026-12-17T06:41:27.834914-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "6addbddfb0c079e0",
+    "date": "2026-12-16",
+    "source": "AWS",
+    "title": "AWS IAM Identity Center now supports multiple external identity providers",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+    "tags": [
+      "IAM",
+      "IGA",
+      "Federation"
+    ],
+    "note": "IAM Identity Center can now connect up to three SAML external IdPs, materially changing federation and post-acquisition access-design options for AWS environments.",
+    "score": 91
+  },
+  {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
     "publishedDate": "2026-12-15",
     "id": "b5ee0d0d921da30f",
@@ -138,6 +154,23 @@
     "score": 91
   },
   {
+    "firstSeenAt": "2026-12-17T06:41:27.834914-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "46f5807cbfac691b",
+    "date": "2026-12-15",
+    "source": "IETF",
+    "title": "Flow Labels for Attenuating Agent Tokens",
+    "url": "https://datatracker.ietf.org/doc/draft-correa-oauth-aat-flow-labels/",
+    "tags": [
+      "AI-agent authorization",
+      "OAuth",
+      "NHI",
+      "Token security"
+    ],
+    "note": "A new OAuth draft adds flow-label concepts for tracking and constraining attenuating authorization tokens across agent delegation chains.",
+    "score": 88
+  },
+  {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
     "publishedDate": "2026-12-15",
     "id": "af19ba0e8c96608c",
@@ -146,12 +179,12 @@
     "title": "Trend Micro discloses data breach after NemesIIS attacks",
     "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
     "tags": [
-      "IAM",
-      "credentials",
-      "incident"
+      "Identity security",
+      "Credentials",
+      "Secrets"
     ],
-    "note": "Trend Micro confirmed that exploitation of an IIS flaw exposed customer information including partner-portal credentials, making this a concrete example of an internet-facing application becoming an identity-control failure point.",
-    "score": 88
+    "note": "Trend Micro says exploitation of an IIS flaw exposed partner-portal usernames and passwords, making credential reset, reuse analysis and downstream account monitoring central response tasks.",
+    "score": 86
   },
   {
     "firstSeenAt": "2026-12-16T14:20:57.271187-07:00",
@@ -462,6 +495,23 @@
     "score": 88
   },
   {
+    "firstSeenAt": "2026-12-17T06:41:27.834914-07:00",
+    "publishedDate": "2026-12-11",
+    "id": "68361b010a51d4ae",
+    "date": "2026-12-11",
+    "source": "IETF",
+    "title": "The OAuth 2.1 Authorization Framework",
+    "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/",
+    "tags": [
+      "OAuth",
+      "Authentication",
+      "Token security",
+      "Standards"
+    ],
+    "note": "The latest OAuth 2.1 working-group draft is a useful standards checkpoint for teams reviewing current authorization-code, PKCE, redirect and token-handling baselines.",
+    "score": 82
+  },
+  {
     "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
     "publishedDate": "2026-12-10",
     "id": "55d125d93b23d25c",
@@ -717,6 +767,23 @@
     ],
     "note": "CrowdStrike-linked reporting describes compromises of Apereo CAS deployments in which attackers extracted TOTP seeds, Kerberos keytabs, SAML signing keys and OAuth/JWT signing material, enabling authentication forgery and MFA bypass.",
     "score": 95
+  },
+  {
+    "firstSeenAt": "2026-12-17T06:41:27.834914-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "e183bb1859a4fb7c",
+    "date": "2026-12-08",
+    "source": "U.S. Securities and Exchange Commission",
+    "title": "Material Cybersecurity Incident Disclosure \u2014 International Bancshares Corporation",
+    "url": "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm",
+    "tags": [
+      "Incident",
+      "Identity security",
+      "Cloud IAM",
+      "Social engineering"
+    ],
+    "note": "The filing says an attacker impersonated company personnel to obtain access to an offsite cloud account and exfiltrate customer records, providing a concrete case study in human-mediated cloud access failure.",
+    "score": 94
   },
   {
     "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
@@ -1380,6 +1447,23 @@
     ],
     "note": "This product move makes third-party agent identity assertions and Cross App Access generally available, with centralized policy, auditability, and revocation controls.",
     "score": 90
+  },
+  {
+    "firstSeenAt": "2026-12-17T06:41:27.834914-07:00",
+    "publishedDate": "2026-12-04",
+    "id": "da2a3b917ab90d71",
+    "date": "2026-12-04",
+    "source": "Okta",
+    "title": "What's New in Okta for AI Agents \u2014 December 2026",
+    "url": "https://support.okta.com/help/s/article/what-s-new-in-okta-for-ai-agents?language=en_US",
+    "tags": [
+      "AI-agent authorization",
+      "NHI",
+      "OAuth",
+      "ITDR"
+    ],
+    "note": "Okta documents a runtime kill switch that stops gateway requests from deactivated agents, plus token metadata and lifecycle controls relevant to agent containment and authorization telemetry.",
+    "score": 84
   },
   {
     "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
@@ -3388,96 +3472,5 @@
     ],
     "note": "CrowdStrike\u2019s new agentic emulation capability explicitly chains identity gaps with vulnerabilities and misconfigurations to identify attack paths to critical assets.",
     "score": 78
-  },
-  {
-    "firstSeenAt": "2026-11-06T00:18:32.237732-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "888c16722be1dee8",
-    "date": "2026-11-03",
-    "source": "Todyl",
-    "title": "Stolen App Credentials, Real Access: An Actor Is Signing Into Entra ID and Azure DevOps as Your Workloads",
-    "url": "https://www.todyl.com/blog/stolen-app-credentials-real-access-an-actor-is-signing-into-entra-id-and-azure-devops-as-your-workloads?trk=public_post_comment-text",
-    "tags": [
-      "Incident",
-      "Entra",
-      "NHI",
-      "OAuth",
-      "Session/token abuse",
-      "MSP security"
-    ],
-    "note": "An ongoing campaign used valid application secrets, a federated workload identity and replayed session tokens to reach at least 27 MSPs and downstream customers while bypassing normal user-MFA assumptions.",
-    "score": 99
-  },
-  {
-    "firstSeenAt": "2026-11-03T23:56:23.199761-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "abfd8670eca50ba4",
-    "date": "2026-11-03",
-    "source": "Todyl",
-    "title": "Stolen App Credentials, Real Access: An Actor Is Signing Into Entra ID and Azure DevOps as Your Workloads",
-    "url": "https://www.todyl.com/blog/stolen-app-credentials-real-access-an-actor-is-signing-into-entra-id-and-azure-devops-as-your-workloads",
-    "tags": [
-      "Entra",
-      "NHI",
-      "Service accounts",
-      "Secrets management",
-      "Token abuse"
-    ],
-    "note": "Todyl provides incident-level telemetry on stolen application credentials used as workload identities across MSP environments, including rapid token acquisition, mailbox and file access, refresh-token replay, and the need to hunt back to October 28. (todyl.com",
-    "score": 98
-  },
-  {
-    "firstSeenAt": "2026-11-05T13:13:37.613739-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "317e8557e095955c",
-    "date": "2026-11-03",
-    "source": "Binance / BleepingComputer",
-    "title": "Binance says fake job interview led to $6.3 billion crypto heist",
-    "url": "https://www.bleepingcomputer.com/news/security/binance-says-fake-job-interview-led-to-63-billion-crypto-heist/",
-    "tags": [
-      "PAM",
-      "compromised credentials",
-      "NHI",
-      "secrets",
-      "excessive privilege"
-    ],
-    "note": "Binance\u2019s incident account ties the theft to malware on an engineer\u2019s device, compromise of additional wallet personnel, stolen credentials and a container deployment token reaching wallet-signing infrastructure.",
-    "score": 98
-  },
-  {
-    "firstSeenAt": "2026-11-07T15:14:22.617597-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "8fdbf1596f1f2c0b",
-    "date": "2026-11-03",
-    "source": "Todyl / Start with Identity",
-    "title": "One actor signed in as Entra ID apps with stolen secrets and reached 27 organizations, Todyl says",
-    "url": "https://startwithidentity.com/blog/2026-11-03-actor-signs-in-as-entra-id-apps-with-stolen-secrets-across-27-organizations/",
-    "tags": [
-      "Entra",
-      "NHI",
-      "service-principals",
-      "client-secrets",
-      "OAuth"
-    ],
-    "note": "A cross-tenant campaign abused stolen Entra app secrets, workload identities and DevOps session tokens to search mail and download files without interactive MFA.",
-    "score": 98
-  },
-  {
-    "firstSeenAt": "2026-11-06T12:38:57.422478-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "8c8d2bb3eb7c5e34",
-    "date": "2026-11-03",
-    "source": "Binance",
-    "title": "29 October 2026 Binance Security Incident: Initial Findings and Response Update",
-    "url": "https://www.binance.com/en/blog/community/3229153443759566763",
-    "tags": [
-      "PAM",
-      "NHI",
-      "Secrets Management",
-      "Excessive Privilege",
-      "Incident"
-    ],
-    "note": "Binance\u2019s primary disclosure traces a multistage intrusion through compromised developer endpoints, stolen credentials, an internal AI tool and a container-deployment permission token into wallet-signing operations.",
-    "score": 97
   }
 ]
