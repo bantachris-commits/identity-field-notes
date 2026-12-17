@@ -1,5 +1,58 @@
 [
   {
+    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "d2c7303c64f6d5e0",
+    "date": "2026-12-16",
+    "source": "AWS",
+    "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+    "tags": [
+      "IAM",
+      "PAM",
+      "NHI",
+      "AI-agents"
+    ],
+    "note": "Introduces customer-approved, time-bounded cross-account delegation with short-lived credentials and CloudTrail attribution for each engineer or agent session.",
+    "score": 95
+  },
+  {
+    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "3ac01d71b079942d",
+    "date": "2026-12-16",
+    "source": "Unit 42, Palo Alto Networks",
+    "title": "The Future of OAuth Threats",
+    "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+    "tags": [
+      "OAuth",
+      "ITDR",
+      "NHI",
+      "AI-agents",
+      "Token-security"
+    ],
+    "note": "Explains why valid OAuth tokens and DPoP still cannot establish execution intent when prompt-injected agents act within otherwise legitimate scopes.",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "b5ee0d0d921da30f",
+    "date": "2026-12-15",
+    "source": "BleepingComputer",
+    "title": "Cloud security: Credentials can be rotated, but trust can't",
+    "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+    "tags": [
+      "NHI",
+      "Cloud-IAM",
+      "OAuth",
+      "Federation",
+      "Secrets"
+    ],
+    "note": "Uses the HCP Terraform incident to show why rotating exposed credentials is insufficient when external CI/CD identities retain federated trust into customer clouds.",
+    "score": 97
+  },
+  {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
     "publishedDate": "2026-12-15",
     "id": "5ba57fb4012e04d1",
@@ -34,22 +87,39 @@
     "score": 96
   },
   {
-    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
+    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
     "publishedDate": "2026-12-15",
-    "id": "b5ee0d0d921da30f",
+    "id": "11bbff691f0730c2",
     "date": "2026-12-15",
-    "source": "BleepingComputer",
-    "title": "Cloud security: Credentials can be rotated, but trust can't",
-    "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+    "source": "Okta",
+    "title": "Indirect Prompt Injection via System Log Fields in Okta Open Source MCP Server CVE-2026-135413 - Dec 15, 2026",
+    "url": "https://trust.okta.com/security-advisories/indirect-prompt-injection-via-system-log-fields-in-okta-open-source-mcp-server-cve-2026-135413",
     "tags": [
-      "NHI",
-      "OIDC",
-      "federation",
-      "cloud IAM",
-      "secrets"
+      "IAM",
+      "OAuth",
+      "AI-agents",
+      "MCP",
+      "Authorization"
     ],
-    "note": "The HCP Terraform incident illustrates why rotating stored credentials is insufficient when a compromised CI/CD issuer retains federation paths into AWS, Entra, or Google Cloud.",
-    "score": 94
+    "note": "Warns that attacker-controlled System Log text can manipulate connected LLMs into executing Okta state-changing actions within configured OAuth scopes.",
+    "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "202e88a8648d3da2",
+    "date": "2026-12-15",
+    "source": "Microsoft Entra",
+    "title": "What's new in Microsoft Entra PIM: just-in-time access for the teams around you",
+    "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-pim-just-in-time-access-for-the-teams-around-you/4582060",
+    "tags": [
+      "PAM",
+      "IGA",
+      "Microsoft-Entra",
+      "AI-agents"
+    ],
+    "note": "Adds public previews for just-in-time access to Azure roles, application roles, VMs and AI agents, including approval and time-bound activation controls.",
+    "score": 93
   },
   {
     "firstSeenAt": "2026-12-16T14:20:57.271187-07:00",
@@ -101,6 +171,24 @@
     "score": 82
   },
   {
+    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
+    "publishedDate": "2026-12-14",
+    "id": "56fcdf57b731cf0e",
+    "date": "2026-12-14",
+    "source": "Huntress",
+    "title": "Hostile Harbor Phishing Kit: Scripted Account Takeover",
+    "url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
+    "tags": [
+      "ITDR",
+      "MFA",
+      "Passkeys",
+      "Session-security",
+      "Microsoft-Entra"
+    ],
+    "note": "Documents an AiTM kit that relays MFA, captures sessions and registers an attacker-controlled TOTP authenticator within about 18 seconds, surviving password resets.",
+    "score": 99
+  },
+  {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
     "publishedDate": "2026-12-14",
     "id": "2e3d2a824b631c5c",
@@ -116,6 +204,24 @@
     ],
     "note": "Microsoft\u2019s technical reconstruction of the DEUTZ SerDia supply-chain compromise shows credential, session-cookie, cloud-key, SSH-key, VPN, and service-account harvesting at scale.",
     "score": 95
+  },
+  {
+    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
+    "publishedDate": "2026-12-14",
+    "id": "f101350daedb6263",
+    "date": "2026-12-14",
+    "source": "HashiCorp",
+    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 15, 2026",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844/1",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "CI/CD",
+      "Cloud-IAM",
+      "Incident"
+    ],
+    "note": "HashiCorp's incident update covers unauthorized CI and HCP Terraform access, customer impact, service suspension and ongoing assessment of build and signing credentials.",
+    "score": 92
   },
   {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
@@ -221,17 +327,18 @@
     "publishedDate": "2026-12-12",
     "id": "cdca6edb8e58a9c3",
     "date": "2026-12-12",
-    "source": "AuTHENA authors",
+    "source": "arXiv",
     "title": "AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents",
     "url": "https://arxiv.org/abs/2612.19981",
     "tags": [
-      "AI Agents",
-      "OAuth",
+      "AI-agents",
       "Authorization",
-      "Delegation"
+      "OAuth",
+      "Delegation",
+      "NHI"
     ],
-    "note": "This research proposes short-lived, fine-grained agent scope tokens using OAuth Rich Authorization Requests, JWT access tokens and DPoP to avoid handing agents users\u2019 full credentials.",
-    "score": 90
+    "note": "Proposes short-lived, fine-grained, proof-bound authorization for agents using verifiable scopes, delegated identity, user approval and DPoP-style sender constraints.",
+    "score": 91
   },
   {
     "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
@@ -3372,108 +3479,5 @@
     ],
     "note": "Binance\u2019s primary disclosure traces a multistage intrusion through compromised developer endpoints, stolen credentials, an internal AI tool and a container-deployment permission token into wallet-signing operations.",
     "score": 97
-  },
-  {
-    "firstSeenAt": "2026-11-07T15:14:22.617597-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "6575fc0564fd7422",
-    "date": "2026-11-03",
-    "source": "Binance",
-    "title": "29 October 2026 Binance Security Incident: Initial Findings and Response Update",
-    "url": "https://www.binance.com/en-NZ/blog/community/3229153443759566763",
-    "tags": [
-      "PAM",
-      "privilege",
-      "secrets",
-      "service-accounts",
-      "AI-agents"
-    ],
-    "note": "Binance\u2019s first-party account traces wallet-signing abuse to compromised engineer endpoints, a deployment permission token, internal AI tooling and insufficient transaction-authorization controls.",
-    "score": 97
-  },
-  {
-    "firstSeenAt": "2026-11-04T12:58:53.946267-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "1aea925e3d50e8e4",
-    "date": "2026-11-03",
-    "source": "OPSSHIELD",
-    "title": "Security Incident Disclosure: manage.opsshield.com",
-    "url": "https://opsshield.com/notice/security-incident-disclosure-servermanage.html",
-    "tags": [
-      "IAM",
-      "Secrets management",
-      "Supply-chain identity"
-    ],
-    "note": "The deeper disclosure identifies a registered customer account, stolen update-signing keys, cloud access tokens, and approximately 2,950 potentially affected servers.",
-    "score": 95
-  },
-  {
-    "firstSeenAt": "2026-11-05T13:13:37.613739-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "b911f574fc9df9d7",
-    "date": "2026-11-03",
-    "source": "Google Threat Intelligence",
-    "title": "Google: LLMjacking attacks rack up $1 million in cloud AI charges",
-    "url": "https://www.bleepingcomputer.com/news/security/google-llm-jacking-attacks-rack-up-1-million-in-cloud-ai-charges/",
-    "tags": [
-      "NHI",
-      "cloud IAM",
-      "service-account abuse",
-      "AI-agent authorization",
-      "secrets"
-    ],
-    "note": "Google-linked research details attackers abusing exposed cloud credentials, service-account keys, GitHub tokens, session tokens and LLM API keys to run costly unauthorized AI workloads.",
-    "score": 95
-  },
-  {
-    "firstSeenAt": "2026-11-10T00:40:53.061166-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "423480b3699a12d4",
-    "date": "2026-11-03",
-    "source": "Chainalysis",
-    "title": "DPRK Fake Interview Playbook: How Hackers Targeted Binance",
-    "url": "https://www.chainalysis.com/blog/binance-hack-dprk-employment-fraud/",
-    "tags": [
-      "PAM",
-      "Incident",
-      "Compromised-credentials",
-      "Excessive-privilege"
-    ],
-    "note": "The analysis links the Binance theft to a fake-employment campaign that compromised an employee with privileged access and used stolen credentials and permissions to reach wallet infrastructure.",
-    "score": 95
-  },
-  {
-    "firstSeenAt": "2026-11-04T12:58:53.946267-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "293e100bf1f5972f",
-    "date": "2026-11-03",
-    "source": "OPSSHIELD",
-    "title": "cPGuard security advisory: Update channel compromise",
-    "url": "https://opsshield.com/notice/cpguard-update-channel-compromise.html",
-    "tags": [
-      "PAM",
-      "Secrets management",
-      "Supply-chain identity"
-    ],
-    "note": "A compromised credential gave an attacker access to the cPGuard update infrastructure, enabling a malicious update that collected password hashes, SSH keys, database credentials, and shell history.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-11-09T00:05:59.599055-07:00",
-    "publishedDate": "2026-11-03",
-    "id": "f457294a3eba2ad0",
-    "date": "2026-11-03",
-    "source": "Binance",
-    "title": "Binance Security Incident on October 30, 2026: Update on Preliminary Investigation Findings and Response Progress",
-    "url": "https://www.binance.com/en/square/post/384314641614134",
-    "tags": [
-      "PAM",
-      "Secrets management",
-      "Least privilege",
-      "AI agents",
-      "Token abuse"
-    ],
-    "note": "Binance\u2019s preliminary investigation attributes a multistage theft to compromised developer endpoints, internal AI tools, stolen deployment credentials, and excessive reach into wallet-signing operations. (binance.com",
-    "score": 93
   }
 ]
