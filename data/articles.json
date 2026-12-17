@@ -1,5 +1,59 @@
 [
   {
+    "id": "2026-12-17-morning-brief",
+    "date": "2026-12-17",
+    "coverageDate": "2026-12-16",
+    "edition": "MORNING EDITION // 2026.12.17",
+    "title": "Identity Field Notes: Delegation, Federation and Agent Intent",
+    "dek": "Highlights from 2026-12-16. December 16 brought AWS access-control changes for cross-organization delegation and multi-IdP federation, alongside a warning that OAuth tokens cannot establish why an AI agent took an action.",
+    "tags": [
+      "PAM",
+      "IAM",
+      "IGA",
+      "Machine IAM",
+      "AI-agents"
+    ],
+    "readTime": "6 min",
+    "featured": true,
+    "generatedBy": "OpenAI gpt-5.6-luna + web search",
+    "disclosure": "AI-generated morning recap of articles published on 2026-12-16, verified against linked sources. Edition dated 2026-12-17; coverage uses America/Denver. Verify material details at the source.",
+    "stories": [
+      {
+        "kicker": "Machine IAM",
+        "title": "AWS launches time-bounded cross-organization delegation for engineers and agents",
+        "summary": "AWS announced Cross Organization Delegation and Access (CODA), allowing service providers, managed service providers and central IT teams to request access across customer accounts, organizational units or entire organizations. Customers approve permissions and expiration dates, while AWS deploys roles and issues short-lived credentials tied to individual engineers or agents; CloudTrail records the provider, delegation and session identity.",
+        "why": "CODA addresses a familiar MSP problem\u2014repeated role creation and weak attribution across customer accounts\u2014but its value depends on disciplined permission design and review of the delegation control plane. Teams should validate how agent identities, expiration, revocation and CloudTrail evidence fit existing PAM and incident-response processes.",
+        "source": "AWS",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+        "confidence": "Primary source",
+        "published_date": "2026-12-16",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Threat",
+        "title": "Unit 42: OAuth scopes cannot prove an AI agent\u2019s execution intent",
+        "summary": "Palo Alto Networks\u2019 Unit 42 argues that OAuth was designed to answer whether an application has permission, not whether a particular action was actually intended by the user. Its hypothetical shopping-agent scenario shows how indirect prompt injection in untrusted content could trigger an in-scope transaction using a valid token; Unit 42 says DPoP does not solve the problem when the agent itself controls the signing key.",
+        "why": "This is a warning against treating sender-constrained tokens as a complete control for agentic workflows. Sensitive actions need transaction-specific approval, stronger separation between data ingestion and execution, and authorization policies that evaluate context and intent rather than relying only on durable scopes.",
+        "source": "Unit 42, Palo Alto Networks",
+        "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+        "confidence": "Research",
+        "published_date": "2026-12-16",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Vendor Watch",
+        "title": "AWS IAM Identity Center adds support for up to three external IdPs",
+        "summary": "AWS IAM Identity Center now supports connecting up to three external SAML 2.0 identity providers to one instance, with each provider provisioning its own users and groups. AWS positions the change for subsidiaries, business units, acquired companies and external partners that previously needed IdP consolidation, a broker or separate IAM Identity Center instances.",
+        "why": "The feature simplifies post-acquisition and multi-tenant access design, but it also concentrates more federation relationships in one AWS control plane. Practitioners should define source-of-authority boundaries, group-collision handling, lifecycle ownership and sign-in policy per IdP before using it as a shortcut around identity rationalization.",
+        "source": "AWS",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+        "confidence": "Primary source",
+        "published_date": "2026-12-16",
+        "aiGenerated": true
+      }
+    ]
+  },
+  {
     "id": "2026-12-16-morning-brief",
     "date": "2026-12-16",
     "coverageDate": "2026-12-15",
@@ -13,7 +67,7 @@
       "Identity Threat"
     ],
     "readTime": "6 min",
-    "featured": true,
+    "featured": false,
     "generatedBy": "OpenAI gpt-5.6-luna + web search",
     "disclosure": "AI-generated morning recap of articles published on 2026-12-15, verified against linked sources. Edition dated 2026-12-16; coverage uses America/Denver. Verify material details at the source.",
     "stories": [
