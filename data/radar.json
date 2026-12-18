@@ -1,5 +1,22 @@
 [
   {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "52eb28b41ea437e9",
+    "date": "2026-12-18",
+    "source": "SecurityWeek",
+    "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+    "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+    "tags": [
+      "IAM",
+      "ITDR",
+      "Authorization",
+      "Incident"
+    ],
+    "note": "CISA-listed active exploitation of PingAM self-service registration can let unauthenticated attackers collide with reserved identities and obtain temporary elevated access, requiring patching and forensic triage.",
+    "score": 99
+  },
+  {
     "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
     "publishedDate": "2026-12-17",
     "id": "3a6e8447346187d5",
@@ -34,20 +51,38 @@
     "score": 98
   },
   {
-    "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
     "publishedDate": "2026-12-17",
-    "id": "2942773a9b971e14",
+    "id": "0c31cd04a0e1e9a6",
     "date": "2026-12-17",
-    "source": "Palo Alto Networks",
-    "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
-    "url": "https://paloaltonetworks.gcs-web.com/node/21176/pdf",
+    "source": "Okta Threat Intelligence",
+    "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
+    "url": "https://www.okta.com/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/",
     "tags": [
-      "NHI",
-      "AI-agent authorization",
+      "IAM",
       "ITDR",
-      "PAM"
+      "MFA",
+      "Credential Abuse",
+      "AI Agents"
     ],
-    "note": "The proposed acquisition adds Clutch\u2019s identity-lineage graph for agents, secrets, tokens and machine identities to Palo Alto Networks\u2019 Prisma AIRS and Idira platforms.",
+    "note": "Okta reports an active, likely PRC-aligned campaign in which agentic offensive frameworks exploited compromised privileged credentials, unintended MFA bypasses and broken access controls.",
+    "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "b37218f7dddbfc57",
+    "date": "2026-12-17",
+    "source": "1Password",
+    "title": "November 2026 security incident: Root cause and remediation",
+    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+    "tags": [
+      "Incident",
+      "Secrets",
+      "Machine Identity",
+      "CI/CD"
+    ],
+    "note": "1Password's root-cause disclosure traces a production compromise to a stolen GitHub token and broad CI/release privileges, with relevant remediation for credential scoping, protected environments and provisioning-token exposure.",
     "score": 97
   },
   {
@@ -85,6 +120,23 @@
     "score": 95
   },
   {
+    "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "2942773a9b971e14",
+    "date": "2026-12-17",
+    "source": "Palo Alto Networks",
+    "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+    "url": "https://paloaltonetworks.gcs-web.com/node/21176/pdf",
+    "tags": [
+      "NHI",
+      "Machine Identity",
+      "AI Agents",
+      "PAM"
+    ],
+    "note": "The proposed acquisition materially expands Palo Alto Networks' identity-security strategy into discovery and protection of agent identities, tokens, keys and machine credentials.",
+    "score": 91
+  },
+  {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
     "publishedDate": "2026-12-16",
     "id": "0dca4f8a1beea1a8",
@@ -116,6 +168,24 @@
       "ERP"
     ],
     "note": "Onapsis reports active exploitation of a critical unauthenticated SAML flaw that allows forged assertions and login as SAP superuser accounts such as SAP* and DDIC.",
+    "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "4638eb13de326db4",
+    "date": "2026-12-16",
+    "source": "Okta Threat Intelligence",
+    "title": "Agentic attacks target overprivileged clients, insecure OAuth grants",
+    "url": "https://www.okta.com/blog/threat-intelligence/agentic-attacks-target/",
+    "tags": [
+      "Auth0",
+      "OAuth",
+      "AI Agents",
+      "CIAM",
+      "Authorization"
+    ],
+    "note": "Okta details agentic reconnaissance and tenant compromise enabled by Auth0 Implicit Grant, client-credentials misuse, front-channel Management API access and overly broad scopes.",
     "score": 98
   },
   {
@@ -168,6 +238,24 @@
       "Token-security"
     ],
     "note": "Explains why valid OAuth tokens and DPoP still cannot establish execution intent when prompt-injected agents act within otherwise legitimate scopes.",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "277f180decdf17f1",
+    "date": "2026-12-16",
+    "source": "IETF",
+    "title": "RFC 10092 - OAuth Identity and Authorization Chaining Across Domains",
+    "url": "https://datatracker.ietf.org/doc/rfc10092/",
+    "tags": [
+      "OAuth",
+      "Federation",
+      "Authorization",
+      "Token Exchange",
+      "AI Agents"
+    ],
+    "note": "This new Proposed Standard addresses cross-domain identity and authorization chaining through OAuth token exchange, with direct implications for delegated access and agent-to-service trust.",
     "score": 94
   },
   {
@@ -255,6 +343,24 @@
     "score": 86
   },
   {
+    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "5ba57fb4012e04d1",
+    "date": "2026-12-15",
+    "source": "BleepingComputer",
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+    "tags": [
+      "Entra",
+      "MFA",
+      "AiTM",
+      "Session Theft",
+      "ITDR"
+    ],
+    "note": "Huntress-linked reporting shows Hostile Harbor relaying MFA and registering an attacker-controlled authenticator within seconds, creating persistence that password resets may not remove.",
+    "score": 99
+  },
+  {
     "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
     "publishedDate": "2026-12-15",
     "id": "11bbff691f0730c2",
@@ -288,23 +394,6 @@
     ],
     "note": "The HCP Terraform incident is a useful case study in CI compromise, exposed automation credentials and the residual trust risk of cloud roles accepting workload-identity tokens.",
     "score": 97
-  },
-  {
-    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
-    "publishedDate": "2026-12-15",
-    "id": "5ba57fb4012e04d1",
-    "date": "2026-12-15",
-    "source": "BleepingComputer",
-    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
-    "tags": [
-      "IAM",
-      "MFA",
-      "Entra",
-      "session/token abuse"
-    ],
-    "note": "Huntress documented an adversary-in-the-middle kit that captures MFA-approved tokens, registers an attacker-controlled authenticator, and preserves access after password and session resets.",
-    "score": 96
   },
   {
     "firstSeenAt": "2026-12-16T14:20:57.271187-07:00",
@@ -536,13 +625,13 @@
     "title": "Why Passkeys Remain Essential as Cryptography Evolves",
     "url": "https://fidoalliance.org/why-passkeys-remain-essential-as-cryptography-evolves/",
     "tags": [
-      "passkeys",
+      "Passkeys",
       "FIDO",
-      "cryptography",
-      "phishing-resistant-MFA"
+      "Cryptography",
+      "MFA"
     ],
-    "note": "FIDO addresses emerging concerns about P-256, confirms no known compromise of passkey deployments and emphasizes cryptographic agility for future authenticator migration.",
-    "score": 83
+    "note": "FIDO's position paper separates current passkey security from broader cryptographic concerns and explains why algorithm agility and origin binding remain important deployment considerations.",
+    "score": 84
   },
   {
     "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
@@ -729,6 +818,23 @@
       "AI-Agent Security"
     ],
     "note": "Microsoft documents active exploitation, ARTEX-assisted attacks, authentication-bypass risk, machine-key exposure, and post-compromise secret harvesting.",
+    "score": 92
+  },
+  {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-11",
+    "id": "bcab415cc2fb2968",
+    "date": "2026-12-11",
+    "source": "IETF OAuth Working Group",
+    "title": "The OAuth 2.1 Authorization Framework",
+    "url": "https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-18",
+    "tags": [
+      "OAuth",
+      "Token Security",
+      "Session Security",
+      "Authorization"
+    ],
+    "note": "The latest OAuth 2.1 draft consolidates modern security guidance, including removal of Implicit Grant, PKCE requirements and recommendations for sender-constrained access tokens such as DPoP.",
     "score": 92
   },
   {
@@ -933,6 +1039,23 @@
     ],
     "note": "Okta added free inline blocking in Identity Engine for authentication requests originating from known adversary infrastructure, a notable shift toward identity-layer threat prevention.",
     "score": 82
+  },
+  {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-09",
+    "id": "3cfd150e573450c3",
+    "date": "2026-12-09",
+    "source": "X9",
+    "title": "X9 Issues Updated Standard for Biometric Information, Increasing Security and Usability",
+    "url": "https://x9.org/x9-issues-updated-standard-for-biometric-information-increasing-security-and-usability/",
+    "tags": [
+      "Standards",
+      "Biometrics",
+      "Passkeys",
+      "Authentication"
+    ],
+    "note": "The revised ANSI X9.84-2026 standard updates biometric security and implementation requirements for financial services, including distinctions relevant to device biometrics and identity verification.",
+    "score": 79
   },
   {
     "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
@@ -3346,125 +3469,5 @@
     ],
     "note": "OpenSSH 10.6p2 fixes a password-authentication bypass affecting some Linux systems using musl libc with PAM disabled, including configurations intended to permit key-only access.",
     "score": 93
-  },
-  {
-    "firstSeenAt": "2026-11-10T00:40:53.061166-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "95d0b275fdd06d16",
-    "date": "2026-11-05",
-    "source": "ITPro",
-    "title": "How the Binance hack happened",
-    "url": "https://www.itpro.com/security/cyber-crime/fake-interviews-compromised-laptops-and-dodgy-software-packages-how-the-binance-hack-happened",
-    "tags": [
-      "Incident",
-      "Compromised credentials",
-      "Privileged access",
-      "Secrets"
-    ],
-    "note": "Reporting links the multibillion-dollar Binance theft to a compromised engineer laptop, access to an internal AI tool and subsequent misuse of stolen credentials against wallet infrastructure.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-07T15:14:22.617597-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "3dd970433e0707d0",
-    "date": "2026-11-05",
-    "source": "Okta",
-    "title": "Okta expands collaboration with AWS with multi-year commitment to advance agentic AI security",
-    "url": "https://www.okta.com/en-gb/newsroom/press-releases/okta-expands-collaboration-with-aws-with-multi-year-commitment-to-advance-agentic-ai-security/",
-    "tags": [
-      "IAM",
-      "AI-agents",
-      "authorization",
-      "AWS",
-      "Auth0"
-    ],
-    "note": "Material platform alignment covering Cross App Access, human approval for high-risk actions, Okta as a Bedrock policy decision point, and agent access certification.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-07T15:14:22.617597-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "b3a5f02cf741d6d1",
-    "date": "2026-11-05",
-    "source": "OpenSSH",
-    "title": "OpenSSH 10.6p2 release notes",
-    "url": "https://www.openssh.org/releasenotes.html",
-    "tags": [
-      "authentication",
-      "PAM",
-      "privilege"
-    ],
-    "note": "The release fixes a password-authentication bypass affecting some musl-based Linux systems with PAM disabled, undermining assumptions about key-only accounts.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-08T15:25:06.086917-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "726eb310ff24af6d",
-    "date": "2026-11-05",
-    "source": "AWS Security Blog",
-    "title": "Introducing AWS account access manager: IAM role flexibility with centralized workforce access",
-    "url": "https://aws.amazon.com/blogs/security/introducing-aws-account-access-manager-iam-role-flexibility-with-centralized-workforce-access/",
-    "tags": [
-      "IAM",
-      "IGA",
-      "PAM",
-      "AWS",
-      "Federation"
-    ],
-    "note": "AWS introduces centralized workforce assignment of existing account IAM roles through IAM Identity Center, preserving role trust policies, ABAC, session attribution, and auditability.",
-    "score": 90
-  },
-  {
-    "firstSeenAt": "2026-11-10T00:40:53.061166-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "50307b0083c165a0",
-    "date": "2026-11-05",
-    "source": "Okta",
-    "title": "Okta for AI Agents is now Generally Available",
-    "url": "https://www.okta.com/blog/ai/okta-for-ai-agents-general-availability/",
-    "tags": [
-      "AI-agent-authorization",
-      "NHI",
-      "IAM",
-      "OAuth"
-    ],
-    "note": "Okta\u2019s GA release formalizes first-class identities, discovery, onboarding and governance for AI agents, including monitoring for unmanaged agents and OAuth consent grants.",
-    "score": 89
-  },
-  {
-    "firstSeenAt": "2026-11-07T23:37:23.475843-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "b289c8a09a34e9b8",
-    "date": "2026-11-05",
-    "source": "Okta",
-    "title": "Okta Privileged Access Device Tools release notes \u2014 Version 1.117.2",
-    "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/privileged-access/opa-release-notes-device-tools.htm",
-    "tags": [
-      "PAM",
-      "NHI",
-      "Machine Identity",
-      "AWS",
-      "Secrets"
-    ],
-    "note": "Okta Privileged Access added workload authentication using AWS IAM roles instead of static access keys, plus a systemd deployment mode for its workload token issuer.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-11-10T00:40:53.061166-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "a8953d2599b68737",
-    "date": "2026-11-05",
-    "source": "TechRadar Pro",
-    "title": "DreamHost admits major cyberattack saw hackers steal customer data and access inboxes",
-    "url": "https://www.techradar.com/pro/security/dreamhost-admits-major-cyberattack-saw-hackers-steal-customer-data-and-access-inboxes",
-    "tags": [
-      "Incident",
-      "Session-token-theft",
-      "Compromised-credentials"
-    ],
-    "note": "DreamHost\u2019s disclosure indicates attackers reached webmail systems and obtained session information, including credentials, making this a relevant session and account-control incident.",
-    "score": 87
   }
 ]
