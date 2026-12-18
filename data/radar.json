@@ -1,5 +1,22 @@
 [
   {
+    "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "2942773a9b971e14",
+    "date": "2026-12-17",
+    "source": "Palo Alto Networks",
+    "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+    "url": "https://paloaltonetworks.gcs-web.com/node/21176/pdf",
+    "tags": [
+      "NHI",
+      "AI-agent authorization",
+      "ITDR",
+      "PAM"
+    ],
+    "note": "The proposed acquisition adds Clutch\u2019s identity-lineage graph for agents, secrets, tokens and machine identities to Palo Alto Networks\u2019 Prisma AIRS and Idira platforms.",
+    "score": 97
+  },
+  {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
     "publishedDate": "2026-12-17",
     "id": "79161ddd7077c821",
@@ -34,23 +51,6 @@
     "score": 99
   },
   {
-    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
-    "publishedDate": "2026-12-16",
-    "id": "d2c7303c64f6d5e0",
-    "date": "2026-12-16",
-    "source": "AWS",
-    "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
-    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
-    "tags": [
-      "IAM",
-      "PAM",
-      "NHI",
-      "AI-agents"
-    ],
-    "note": "Introduces customer-approved, time-bounded cross-account delegation with short-lived credentials and CloudTrail attribution for each engineer or agent session.",
-    "score": 95
-  },
-  {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
     "publishedDate": "2026-12-16",
     "id": "8389e07f6de0b05e",
@@ -66,6 +66,23 @@
     ],
     "note": "This proposed standard defines how identity and authorization context can be preserved across multiple OAuth trust domains using token exchange and JWT authorization grants.",
     "score": 95
+  },
+  {
+    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "d2c7303c64f6d5e0",
+    "date": "2026-12-16",
+    "source": "AWS",
+    "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+    "tags": [
+      "IAM",
+      "PAM",
+      "NHI",
+      "cloud IAM"
+    ],
+    "note": "AWS introduces customer-approved, time-bounded delegated access for MSPs and central IT, with short-lived credentials, per-person or per-agent attribution and customer revocation.",
+    "score": 94
   },
   {
     "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
@@ -117,6 +134,23 @@
     ],
     "note": "Okta and Auth0 publish a concrete 2027 migration roadmap covering post-quantum key exchange and signatures for identity connections and issued tokens.",
     "score": 86
+  },
+  {
+    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "11bbff691f0730c2",
+    "date": "2026-12-15",
+    "source": "Okta Security",
+    "title": "Indirect Prompt Injection via System Log Fields in Okta Open Source MCP Server CVE-2026-135413",
+    "url": "https://trust.okta.com/security-advisories/indirect-prompt-injection-via-system-log-fields-in-okta-open-source-mcp-server-cve-2026-135413",
+    "tags": [
+      "OAuth",
+      "AI-agent authorization",
+      "NHI",
+      "identity security"
+    ],
+    "note": "Crafted System Log fields could be interpreted as instructions by an LLM connected to the self-hosted MCP server and trigger actions within its configured OAuth scopes; upgrade to 1.1.9 or later.",
+    "score": 98
   },
   {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
@@ -173,24 +207,6 @@
   {
     "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
     "publishedDate": "2026-12-15",
-    "id": "11bbff691f0730c2",
-    "date": "2026-12-15",
-    "source": "Okta",
-    "title": "Indirect Prompt Injection via System Log Fields in Okta Open Source MCP Server CVE-2026-135413 - Dec 15, 2026",
-    "url": "https://trust.okta.com/security-advisories/indirect-prompt-injection-via-system-log-fields-in-okta-open-source-mcp-server-cve-2026-135413",
-    "tags": [
-      "IAM",
-      "OAuth",
-      "AI-agents",
-      "MCP",
-      "Authorization"
-    ],
-    "note": "Warns that attacker-controlled System Log text can manipulate connected LLMs into executing Okta state-changing actions within configured OAuth scopes.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
-    "publishedDate": "2026-12-15",
     "id": "202e88a8648d3da2",
     "date": "2026-12-15",
     "source": "Microsoft Entra",
@@ -220,6 +236,40 @@
     ],
     "note": "Trend Micro disclosed that exploitation of the NemesIIS IIS vulnerability exposed partner-portal names, usernames and login passwords from an affected server, with passwords reset by the company.",
     "score": 91
+  },
+  {
+    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "af19ba0e8c96608c",
+    "date": "2026-12-15",
+    "source": "BleepingComputer",
+    "title": "Trend Micro discloses data breach after NemesIIS attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "tags": [
+      "credentials",
+      "secrets",
+      "IAM",
+      "incident"
+    ],
+    "note": "Attackers exploiting the NemesIIS IIS flaw accessed a Trend Micro Japan resource server and stole partner-portal usernames and passwords, prompting resets and password-reuse warnings.",
+    "score": 91
+  },
+  {
+    "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "a01f402157e7fb4f",
+    "date": "2026-12-15",
+    "source": "Okta",
+    "title": "Okta Managed MCP Server release notes",
+    "url": "https://help.okta.com/mcp/en-us/content/topics/releasenotes/mcpserver/versions/release-mcp-2026-50-1.htm",
+    "tags": [
+      "AI-agent authorization",
+      "OAuth",
+      "NHI",
+      "IGA"
+    ],
+    "note": "Okta\u2019s MCP changes separate read and write tools and add elicitation-based confirmation for sensitive actions such as credential, factor, policy and access changes.",
+    "score": 90
   },
   {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
@@ -254,22 +304,6 @@
     ],
     "note": "A new OAuth draft adds flow-label concepts for tracking and constraining attenuating authorization tokens across agent delegation chains.",
     "score": 88
-  },
-  {
-    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
-    "publishedDate": "2026-12-15",
-    "id": "af19ba0e8c96608c",
-    "date": "2026-12-15",
-    "source": "BleepingComputer",
-    "title": "Trend Micro discloses data breach after NemesIIS attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-    "tags": [
-      "Identity security",
-      "Credentials",
-      "Secrets"
-    ],
-    "note": "Trend Micro says exploitation of an IIS flaw exposed partner-portal usernames and passwords, making credential reset, reuse analysis and downstream account monitoring central response tasks.",
-    "score": 86
   },
   {
     "firstSeenAt": "2026-12-16T14:20:57.271187-07:00",
@@ -367,11 +401,11 @@
     "url": "https://fidoalliance.org/why-passkeys-remain-essential-as-cryptography-evolves/?cst=",
     "tags": [
       "passkeys",
-      "FIDO/OpenID",
-      "MFA",
-      "cryptography"
+      "FIDO",
+      "authentication",
+      "cryptographic agility"
     ],
-    "note": "FIDO addresses current concerns about P-256 and quantum readiness while reaffirming passkeys\u2019 phishing-resistant model and emphasizing cryptographic agility in authenticators and relying parties.",
+    "note": "FIDO\u2019s response to recent cryptographic concerns explains why current passkey deployments are not considered compromised and highlights algorithm agility as a practical planning issue.",
     "score": 84
   },
   {
@@ -442,6 +476,23 @@
     "score": 68
   },
   {
+    "firstSeenAt": "2026-12-16T14:20:57.271187-07:00",
+    "publishedDate": "2026-12-12",
+    "id": "cdca6edb8e58a9c3",
+    "date": "2026-12-12",
+    "source": "arXiv",
+    "title": "AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents",
+    "url": "https://arxiv.org/abs/2612.19981",
+    "tags": [
+      "AI-agent authorization",
+      "OAuth",
+      "NHI",
+      "delegation"
+    ],
+    "note": "This research proposes short-lived, fine-grained scope tokens using Rich Authorization Requests, JWTs and DPoP to distinguish agent actions from user actions and prove authorized intent.",
+    "score": 92
+  },
+  {
     "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
     "publishedDate": "2026-12-12",
     "id": "7addf3f340350ef7",
@@ -455,24 +506,6 @@
       "Data Breach"
     ],
     "note": "Avant reported that attackers accessed sensitive data beginning in April using a third-party vendor credential, making this a significant example of delegated-access and vendor-identity risk.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-12-16T14:20:57.271187-07:00",
-    "publishedDate": "2026-12-12",
-    "id": "cdca6edb8e58a9c3",
-    "date": "2026-12-12",
-    "source": "arXiv",
-    "title": "AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents",
-    "url": "https://arxiv.org/abs/2612.19981",
-    "tags": [
-      "AI-agents",
-      "Authorization",
-      "OAuth",
-      "Delegation",
-      "NHI"
-    ],
-    "note": "Proposes short-lived, fine-grained, proof-bound authorization for agents using verifiable scopes, delegated identity, user approval and DPoP-style sender constraints.",
     "score": 91
   },
   {
@@ -763,6 +796,23 @@
       "Incident Prevention"
     ],
     "note": "SAP\u2019s December fixes include a Kyma API Gateway authorization weakness that could leave internal routes accessible without authentication when API rules overlap.",
+    "score": 82
+  },
+  {
+    "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
+    "publishedDate": "2026-12-09",
+    "id": "b8b18b907a1f7adf",
+    "date": "2026-12-09",
+    "source": "Okta Security",
+    "title": "Okta launches in-line blocking of known malicious infrastructure",
+    "url": "https://sec.okta.com/articles/okta-launches-blocking-of-known-phishing-infrastructure/",
+    "tags": [
+      "ITDR",
+      "authentication",
+      "phishing-resistant MFA",
+      "identity security"
+    ],
+    "note": "Okta added free inline blocking in Identity Engine for authentication requests originating from known adversary infrastructure, a notable shift toward identity-layer threat prevention.",
     "score": 82
   },
   {
@@ -1184,6 +1234,23 @@
     "score": 96
   },
   {
+    "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "8812c4600810e6a6",
+    "date": "2026-12-07",
+    "source": "HashiCorp",
+    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844",
+    "tags": [
+      "NHI",
+      "secrets",
+      "OAuth",
+      "cloud IAM"
+    ],
+    "note": "HashiCorp\u2019s latest update confirms exposure of internal automation credentials and potential malicious use of customer API tokens, making this a useful case study in CI identity containment and token response.",
+    "score": 96
+  },
+  {
     "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
     "publishedDate": "2026-12-07",
     "id": "3d8f264f7a381721",
@@ -1478,6 +1545,23 @@
     ],
     "note": "This draft proposes first-class agent principals, sponsor-bound delegation, short-lived sender-constrained session credentials, per-tool-call authorization, attenuation, revocation, and tamper-evident audit receipts.",
     "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
+    "publishedDate": "2026-12-06",
+    "id": "32cab4419153e0ab",
+    "date": "2026-12-06",
+    "source": "OpenID Foundation",
+    "title": "AAuth Protocol 1.0 \u2013 draft 00",
+    "url": "https://openid.net/specs/aauth-protocol_1_0.html",
+    "tags": [
+      "OpenID",
+      "OAuth",
+      "AI-agent authorization",
+      "delegation"
+    ],
+    "note": "The new AAuth draft defines agent identity, person identity, missions, resource tokens and federated authorization patterns for agents acting across organizational boundaries.",
+    "score": 95
   },
   {
     "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
@@ -3390,88 +3474,5 @@
     ],
     "note": "A vulnerable File Manager exposed customers' FTP/SFTP credentials and, for some users, webmail session information; DreamHost invalidated passwords and active sessions.",
     "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-07T15:14:22.617597-07:00",
-    "publishedDate": "2026-11-04",
-    "id": "e557e28cb4b86c5a",
-    "date": "2026-11-04",
-    "source": "Start with Identity",
-    "title": "DreamHost says File Manager attacker took FTP passwords and webmail sessions for about ten weeks",
-    "url": "https://startwithidentity.com/blog/2026-11-04-dreamhost-says-file-manager-attacker-took-ftp-passwords-and-webmail-sessions-for-ten-weeks/",
-    "tags": [
-      "credentials",
-      "session-hijacking",
-      "account-recovery"
-    ],
-    "note": "The incident shows how compromised login forms can capture long-lived FTP credentials and webmail sessions, including sessions that bypass the need for a password or MFA.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-10T00:40:53.061166-07:00",
-    "publishedDate": "2026-11-04",
-    "id": "ac7d20dbfeaafe4f",
-    "date": "2026-11-04",
-    "source": "Elastic Security",
-    "title": "Identity and AiTM",
-    "url": "https://www.elastic.co/pdf/elastic-threats-etc-elastic-security-command-nov-2026.pdf",
-    "tags": [
-      "ITDR",
-      "Microsoft Entra",
-      "MFA-bypass",
-      "Session-token-theft"
-    ],
-    "note": "The quarterly threat report documents adversary-in-the-middle phishing, replayed session tokens and Entra primary refresh token issuance as practical identity attack paths.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-04T12:58:53.946267-07:00",
-    "publishedDate": "2026-11-04",
-    "id": "9ad31758930619dd",
-    "date": "2026-11-04",
-    "source": "Appwrite",
-    "title": "Incident report: Sites & Functions runtime vulnerability, November 1st, 2026",
-    "url": "https://appwrite.io/blog/post/incident-report-sites-functions-runtime-vulnerability",
-    "tags": [
-      "NHI",
-      "Secrets management",
-      "Cloud IAM"
-    ],
-    "note": "Appwrite reports exploitation that exposed an internal service credential capable of reading customer function and site environment variables across Frankfurt compute.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-11-11T00:00:07.438931-07:00",
-    "publishedDate": "2026-11-04",
-    "id": "35574f3f3564dff3",
-    "date": "2026-11-04",
-    "source": "AWS",
-    "title": "AWS Sign-In now supports OAuth 2.0 Token Exchange",
-    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-signin-token-exchange/",
-    "tags": [
-      "AWS",
-      "OAuth",
-      "NHI",
-      "Workload Identity"
-    ],
-    "note": "AWS now supports exchanging third-party OIDC tokens for short-lived, service-scoped AWS access tokens, reducing the need to distribute AWS credentials to integrations.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-11-07T15:14:22.617597-07:00",
-    "publishedDate": "2026-11-04",
-    "id": "f6be5652d6e725e1",
-    "date": "2026-11-04",
-    "source": "Vercel / Start with Identity",
-    "title": "Vercel starts binding dashboard sessions to devices with DBSC in Chrome",
-    "url": "https://startwithidentity.com/blog/2026-11-04-vercel-starts-binding-dashboard-sessions-to-devices-with-dbsc-in-chrome/",
-    "tags": [
-      "session-tokens",
-      "token-theft",
-      "ITDR",
-      "OAuth"
-    ],
-    "note": "Vercel\u2019s rollout of Device Bound Session Credentials is a concrete defense against replay of stolen dashboard cookies, with useful implications for SaaS session protection.",
-    "score": 87
   }
 ]
