@@ -1,5 +1,39 @@
 [
   {
+    "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "3a6e8447346187d5",
+    "date": "2026-12-17",
+    "source": "CERT-EU",
+    "title": "Critical Vulnerability in Keycloak",
+    "url": "https://cert.europa.eu/publications/security-advisories/2026-029/pdf#page=1",
+    "tags": [
+      "IAM",
+      "authentication",
+      "federation",
+      "MFA-bypass"
+    ],
+    "note": "CVE-2026-127227 enables authentication bypass and impersonation of local users, including realm administrators, in affected Keycloak external-identity-broker deployments.",
+    "score": 99
+  },
+  {
+    "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "b9332c739e1577c2",
+    "date": "2026-12-17",
+    "source": "Beazley Security Labs",
+    "title": "Critical Privilege Escalation Vulnerability in Ping Identity PingAM Under Active Exploitation (CVE-2026-133146",
+    "url": "https://labs.beazley.security/advisories/BSL-A1270",
+    "tags": [
+      "IAM",
+      "ITDR",
+      "authentication",
+      "privilege-escalation"
+    ],
+    "note": "The actively exploited PingAM flaw affects default self-registration configurations and can turn attacker-created accounts into privileged identities, requiring urgent exposure review and remediation.",
+    "score": 98
+  },
+  {
     "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
     "publishedDate": "2026-12-17",
     "id": "2942773a9b971e14",
@@ -34,6 +68,23 @@
     "score": 96
   },
   {
+    "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "e28e7562841f092c",
+    "date": "2026-12-17",
+    "source": "Palo Alto Networks",
+    "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+    "url": "https://paloaltonetworks.gcs-web.com/node/21176/pdf#page=1",
+    "tags": [
+      "NHI",
+      "AI-agents",
+      "ITDR",
+      "PAM"
+    ],
+    "note": "Palo Alto Networks plans to integrate Clutch\u2019s agent-to-identity lineage, credential discovery and lifecycle controls into Prisma AIRS and Idira, signaling a major platform shift around AI-agent identity security.",
+    "score": 95
+  },
+  {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
     "publishedDate": "2026-12-16",
     "id": "0dca4f8a1beea1a8",
@@ -49,6 +100,23 @@
     ],
     "note": "Redis\u2019 primary disclosure details compromised GitHub tokens, CI workflow secret exposure, cloud and AI-service credentials, GitHub App keys and customer backup access.",
     "score": 99
+  },
+  {
+    "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "680302cefbe50e1f",
+    "date": "2026-12-16",
+    "source": "Help Net Security",
+    "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017",
+    "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+    "tags": [
+      "SAML",
+      "federation",
+      "authentication-bypass",
+      "ERP"
+    ],
+    "note": "Onapsis reports active exploitation of a critical unauthenticated SAML flaw that allows forged assertions and login as SAP superuser accounts such as SAP* and DDIC.",
+    "score": 98
   },
   {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
@@ -103,6 +171,23 @@
     "score": 94
   },
   {
+    "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "47a3318bfdafff0c",
+    "date": "2026-12-16",
+    "source": "Cloudflare",
+    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+    "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "tags": [
+      "NHI",
+      "machine-identity",
+      "secrets",
+      "OIDC"
+    ],
+    "note": "Cloudflare\u2019s open-beta bindings move OIDC signing, token exchange and credential handling outside Worker code, reducing exposure of raw tokens, static keys and short-lived cloud credentials.",
+    "score": 92
+  },
+  {
     "firstSeenAt": "2026-12-17T06:41:27.834914-07:00",
     "publishedDate": "2026-12-16",
     "id": "6addbddfb0c079e0",
@@ -116,6 +201,23 @@
       "Federation"
     ],
     "note": "IAM Identity Center can now connect up to three SAML external IdPs, materially changing federation and post-acquisition access-design options for AWS environments.",
+    "score": 91
+  },
+  {
+    "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "2d811c154b1cc941",
+    "date": "2026-12-16",
+    "source": "Auth0",
+    "title": "Auth0 adds PAR and JWE ID Token Support to Enterprise Connections",
+    "url": "https://auth0.com/blog/enterprise-connections-support-par-jwe-tokens-early-access/",
+    "tags": [
+      "OAuth",
+      "OIDC",
+      "federation",
+      "token-security"
+    ],
+    "note": "Auth0 adds PAR and encrypted ID-token support to upstream enterprise OIDC connections, closing important FAPI 2.0 federation gaps for high-value identity providers.",
     "score": 91
   },
   {
@@ -133,6 +235,23 @@
       "passkeys"
     ],
     "note": "Okta and Auth0 publish a concrete 2027 migration roadmap covering post-quantum key exchange and signatures for identity connections and issued tokens.",
+    "score": 86
+  },
+  {
+    "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "746a12d4971d0f7b",
+    "date": "2026-12-16",
+    "source": "Semperis",
+    "title": "Semperis and Tenable: Connect Critical Identity Risk Data to Security Exposure Management",
+    "url": "https://www.semperis.com/blog/semperis-and-tenable-connect-critical-identity-risk-data-to-security-exposure-management/",
+    "tags": [
+      "ITDR",
+      "IGA",
+      "Entra",
+      "Active-Directory"
+    ],
+    "note": "The new Lightning connector brings excessive privilege, stale-account, weak-authentication and identity attack-path findings into Tenable One for broader exposure prioritization.",
     "score": 86
   },
   {
@@ -214,12 +333,12 @@
     "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-pim-just-in-time-access-for-the-teams-around-you/4582060",
     "tags": [
       "PAM",
-      "IGA",
       "Microsoft-Entra",
+      "JIT",
       "AI-agents"
     ],
-    "note": "Adds public previews for just-in-time access to Azure roles, application roles, VMs and AI agents, including approval and time-bound activation controls.",
-    "score": 93
+    "note": "Microsoft previews PIM support for eligible, just-in-time access by AI agents to Azure roles, groups and application roles, alongside new VM and session-control capabilities.",
+    "score": 94
   },
   {
     "firstSeenAt": "2026-12-16T14:20:57.271187-07:00",
@@ -331,13 +450,12 @@
     "title": "Hostile Harbor Phishing Kit: Scripted Account Takeover",
     "url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
     "tags": [
-      "MFA bypass",
-      "Microsoft Entra",
       "ITDR",
-      "passkeys",
-      "session/token abuse"
+      "MFA-bypass",
+      "session-theft",
+      "Microsoft-Entra"
     ],
-    "note": "This incident research shows an adversary-in-the-middle kit relaying MFA and registering an attacker-controlled authenticator within seconds, creating persistence that password resets alone do not remove.",
+    "note": "Huntress documents an adversary-in-the-middle kit that relays real MFA, captures sessions and registers an attacker-controlled TOTP authenticator within roughly 18 seconds, surviving password resets.",
     "score": 100
   },
   {
@@ -358,6 +476,23 @@
     "score": 95
   },
   {
+    "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
+    "publishedDate": "2026-12-14",
+    "id": "744b3dcff1bd23ce",
+    "date": "2026-12-14",
+    "source": "AWS Security Blog",
+    "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
+    "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
+    "tags": [
+      "AWS",
+      "OAuth",
+      "session-security",
+      "AI-agents"
+    ],
+    "note": "AWS introduces configurable OAuth sign-in sessions of up to 90 days for CLI, SDK and MCP workflows, making session inventory, revocation and offboarding controls especially important.",
+    "score": 93
+  },
+  {
     "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
     "publishedDate": "2026-12-14",
     "id": "f101350daedb6263",
@@ -376,22 +511,6 @@
     "score": 92
   },
   {
-    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
-    "publishedDate": "2026-12-14",
-    "id": "65627b1c58685ac6",
-    "date": "2026-12-14",
-    "source": "FIDO Alliance",
-    "title": "Why Passkeys Remain Essential as Cryptography Evolves",
-    "url": "https://fidoalliance.org/why-passkeys-remain-essential-as-cryptography-evolves/",
-    "tags": [
-      "passkeys",
-      "FIDO",
-      "cryptographic agility"
-    ],
-    "note": "FIDO\u2019s response to new cryptographic concerns explains why current passkey deployments are not considered compromised and highlights the need for algorithm agility.",
-    "score": 84
-  },
-  {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
     "publishedDate": "2026-12-14",
     "id": "d654e45c83dd432b",
@@ -407,6 +526,23 @@
     ],
     "note": "FIDO\u2019s response to recent cryptographic concerns explains why current passkey deployments are not considered compromised and highlights algorithm agility as a practical planning issue.",
     "score": 84
+  },
+  {
+    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
+    "publishedDate": "2026-12-14",
+    "id": "65627b1c58685ac6",
+    "date": "2026-12-14",
+    "source": "FIDO Alliance",
+    "title": "Why Passkeys Remain Essential as Cryptography Evolves",
+    "url": "https://fidoalliance.org/why-passkeys-remain-essential-as-cryptography-evolves/",
+    "tags": [
+      "passkeys",
+      "FIDO",
+      "cryptography",
+      "phishing-resistant-MFA"
+    ],
+    "note": "FIDO addresses emerging concerns about P-256, confirms no known compromise of passkey deployments and emphasizes cryptographic agility for future authenticator migration.",
+    "score": 83
   },
   {
     "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
@@ -682,23 +818,6 @@
     "score": 92
   },
   {
-    "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
-    "publishedDate": "2026-12-10",
-    "id": "744b3dcff1bd23ce",
-    "date": "2026-12-10",
-    "source": "AWS Security Blog",
-    "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
-    "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
-    "tags": [
-      "AWS",
-      "MCP",
-      "AI-agent authorization",
-      "session/token abuse"
-    ],
-    "note": "AWS documented configurable sign-in sessions of up to 90 days for CLI, SDK, and MCP workflows, including the IAM and Organizations guardrails practitioners should apply to extended-lived sessions.",
-    "score": 86
-  },
-  {
     "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
     "publishedDate": "2026-12-10",
     "id": "685b9fe2904660a8",
@@ -834,6 +953,23 @@
     "score": 99
   },
   {
+    "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
+    "publishedDate": "2026-12-08",
+    "id": "dfc49212c98e4535",
+    "date": "2026-12-08",
+    "source": "BleepingComputer",
+    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+    "tags": [
+      "SSO",
+      "secrets",
+      "MFA-bypass",
+      "service-accounts"
+    ],
+    "note": "CrowdStrike-linked reporting describes compromises of Apereo CAS servers that exposed TOTP seeds, Kerberos keytabs, SAML signing keys and OAuth/JWT signing material.",
+    "score": 99
+  },
+  {
     "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
     "publishedDate": "2026-12-08",
     "id": "1045c03d79c0d49e",
@@ -900,25 +1036,6 @@
     ],
     "note": "HashiCorp's primary disclosure covers unauthorized CI activity, possible access to build and signing credentials, credential rotation, and restrictions on new releases.",
     "score": 96
-  },
-  {
-    "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "dfc49212c98e4535",
-    "date": "2026-12-08",
-    "source": "BleepingComputer",
-    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-    "tags": [
-      "IAM",
-      "SSO",
-      "MFA",
-      "Secrets",
-      "OAuth",
-      "Machine Identity"
-    ],
-    "note": "CrowdStrike-linked reporting describes compromises of Apereo CAS deployments in which attackers extracted TOTP seeds, Kerberos keytabs, SAML signing keys and OAuth/JWT signing material, enabling authentication forgery and MFA bypass.",
-    "score": 95
   },
   {
     "firstSeenAt": "2026-12-17T06:41:27.834914-07:00",
@@ -3349,130 +3466,5 @@
     ],
     "note": "DreamHost\u2019s disclosure indicates attackers reached webmail systems and obtained session information, including credentials, making this a relevant session and account-control incident.",
     "score": 87
-  },
-  {
-    "firstSeenAt": "2026-11-09T15:39:22.520878-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "1a39a444dba6b797",
-    "date": "2026-11-05",
-    "source": "Microsoft Security Blog",
-    "title": "What\u2019s new in Microsoft Security: November 2026",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/whats-new-in-microsoft-security-november-2026/",
-    "tags": [
-      "Microsoft Entra",
-      "PAM",
-      "AI Agents",
-      "ITDR"
-    ],
-    "note": "Microsoft introduced Dynamic Permissions and Dynamic Agent Risk concepts for task-scoped agent authority, adaptive restriction and human approval when behavior or context changes.",
-    "score": 86
-  },
-  {
-    "firstSeenAt": "2026-11-06T12:38:57.422478-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "10b1885bfe6cd447",
-    "date": "2026-11-05",
-    "source": "IETF",
-    "title": "SD-JWT-based Verifiable Digital Credentials (SD-JWT VC draft-ietf-oauth-sd-jwt-vc-25",
-    "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-sd-jwt-vc/25/",
-    "tags": [
-      "IAM",
-      "OAuth",
-      "Verifiable Credentials",
-      "Standards"
-    ],
-    "note": "The revised draft advances selective-disclosure credentials toward standardization and remains directly relevant to strong authentication, proof-of-possession and privacy-preserving identity assertions.",
-    "score": 86
-  },
-  {
-    "firstSeenAt": "2026-11-12T13:21:51.673117-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "a83c18f47d32bec8",
-    "date": "2026-11-05",
-    "source": "Okta",
-    "title": "Okta expands collaboration with AWS with multi-year commitment to advance agentic AI security",
-    "url": "https://www.okta.com/newsroom/press-releases/okta-expands-collaboration-with-aws-with-multi-year-commitment-to-advance-agentic-ai-security/",
-    "tags": [
-      "Okta",
-      "Auth0",
-      "AWS",
-      "IGA",
-      "OAuth",
-      "AI-Agent Authorization"
-    ],
-    "note": "The expanded Okta-AWS collaboration targets Cross-App Access, human approval for high-risk actions, AgentCore policy decisions, and access certification for agents.",
-    "score": 82
-  },
-  {
-    "firstSeenAt": "2026-11-04T12:58:53.946267-07:00",
-    "publishedDate": "2026-11-04",
-    "id": "76f398aa937ffa51",
-    "date": "2026-11-04",
-    "source": "SecurityWeek",
-    "title": "Rigged Coding Assignment, Abused AI Tool Opened Path to $6 Billion Binance Heist",
-    "url": "https://www.securityweek.com/rigged-coding-assignment-abused-ai-tool-opened-path-to-6-billion-binance-heist/",
-    "tags": [
-      "PAM",
-      "NHI",
-      "Secrets management",
-      "AI-agent authorization"
-    ],
-    "note": "Binance\u2019s incident account traces the theft through compromised developer endpoints, stolen credentials, a container-deployment token, and wallet-signing authorization.",
-    "score": 97
-  },
-  {
-    "firstSeenAt": "2026-11-05T00:18:07.017816-07:00",
-    "publishedDate": "2026-11-04",
-    "id": "3b6af3c9f587ffba",
-    "date": "2026-11-04",
-    "source": "Google Cloud",
-    "title": "Helping you build and defend at machine-speed in the agentic era",
-    "url": "https://cloud.google.com/blog/products/identity-security/helping-you-build-and-defend-at-machine-speed-in-the-agentic-era",
-    "tags": [
-      "NHI",
-      "Machine Identity",
-      "AI-Agent Authorization",
-      "OAuth",
-      "Workload Identity",
-      "AWS"
-    ],
-    "note": "Google Cloud announced generally available Auth Manager for agent OAuth 2.0/PKCE flows and preview Agent Identity JWT support for cross-cloud and MCP authentication without long-lived API keys.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-11-07T15:14:22.617597-07:00",
-    "publishedDate": "2026-11-04",
-    "id": "a8b31d456e065de9",
-    "date": "2026-11-04",
-    "source": "Apache OFBiz / Openwall oss-security",
-    "title": "Apache OFBiz: CVE Announcements",
-    "url": "https://www.openwall.com/lists/oss-security/2026/11/04/9",
-    "tags": [
-      "authentication",
-      "authorization",
-      "JWT",
-      "OAuth",
-      "account-takeover"
-    ],
-    "note": "A concentrated set of fixes covers hard-coded JWT signing keys, password-reset takeover, cross-tenant authorization bypass, social-login account binding and default-open REST authentication.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-11-06T12:38:57.422478-07:00",
-    "publishedDate": "2026-11-04",
-    "id": "1413af0079f42d2d",
-    "date": "2026-11-04",
-    "source": "BleepingComputer",
-    "title": "DreamHost confirms data breach exposed FTP logins and webmail sessions",
-    "url": "https://www.bleepingcomputer.com/news/security/dreamhost-confirms-data-breach-exposed-ftp-logins-and-webmail-sessions/",
-    "tags": [
-      "Incident",
-      "Credential Theft",
-      "Session Tokens",
-      "Secrets",
-      "PAM"
-    ],
-    "note": "A vulnerable File Manager exposed customers' FTP/SFTP credentials and, for some users, webmail session information; DreamHost invalidated passwords and active sessions.",
-    "score": 91
   }
 ]
