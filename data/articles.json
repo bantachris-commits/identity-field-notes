@@ -1,5 +1,59 @@
 [
   {
+    "id": "2026-12-18-morning-brief",
+    "date": "2026-12-18",
+    "coverageDate": "2026-12-17",
+    "edition": "MORNING EDITION // 2026.12.18",
+    "title": "Identity Field Notes: Three Moves That Matter",
+    "dek": "Highlights from 2026-12-17. Yesterday\u2019s identity news centered on critical authentication flaws in Keycloak and PingAM, plus Palo Alto Networks\u2019 proposed acquisition of AI-agent identity specialist Clutch Security.",
+    "tags": [
+      "IAM",
+      "Authentication",
+      "ITDR",
+      "Machine IAM",
+      "AI-agent identity"
+    ],
+    "readTime": "5 min",
+    "featured": true,
+    "generatedBy": "OpenAI gpt-5.6-luna + web search",
+    "disclosure": "AI-generated morning recap of articles published on 2026-12-17, verified against linked sources. Edition dated 2026-12-18; coverage uses America/Denver. Verify material details at the source.",
+    "stories": [
+      {
+        "kicker": "Threat",
+        "title": "CERT-EU warns of critical Keycloak authentication bypass",
+        "summary": "CERT-EU published an advisory for CVE-2026-127227, a critical flaw in Keycloak deployments using external identity brokering. An attacker with a valid brokered account can manipulate authentication-session state to impersonate local users, including realm administrators, without the victim\u2019s password or MFA.",
+        "why": "Organizations using Keycloak federation should identify affected versions and verify that brokered authentication state is correctly bound to the initiating user. Treat realm-administrator impersonation as a potential compromise scenario, not merely a patching task.",
+        "source": "CERT-EU",
+        "url": "https://cert.europa.eu/publications/security-advisories/2026-029/pdf#page=1",
+        "confidence": "Primary source",
+        "published_date": "2026-12-17",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Threat",
+        "title": "PingAM privilege-escalation flaw is reported under active exploitation",
+        "summary": "Beazley Security Labs reported that CVE-2026-133146 affects self-hosted PingAM deployments exposing self-service registration in the top-level realm. The advisory says an unauthenticated attacker can create an account colliding with a reserved identity and obtain elevated access; it also reports that CISA added the vulnerability to its Known Exploited Vulnerabilities catalog on December 17.",
+        "why": "Disable or tightly restrict public registration until remediation is confirmed, then review newly created accounts, administrative actions and authentication-journey changes. Hardening prevents further abuse but does not establish whether an attacker already gained privileged access.",
+        "source": "Beazley Security Labs",
+        "url": "https://labs.beazley.security/advisories/BSL-A1270",
+        "confidence": "Research",
+        "published_date": "2026-12-17",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Machine IAM",
+        "title": "Palo Alto Networks plans to acquire Clutch Security for AI-agent identity controls",
+        "summary": "Palo Alto Networks announced its intent to acquire Clutch Security, whose technology discovers AI agents and maps their relationships to non-human identities, secrets, tokens and human owners. Palo Alto Networks says the capability will be integrated into Prisma AIRS and Idira; the proposed transaction is expected to close in its fiscal third quarter of 2027, subject to customary conditions.",
+        "why": "The deal reinforces a shift from treating AI agents as isolated application objects to governing the identities, credentials and delegated permissions they use. Practitioners should track whether promised lineage, discovery and lifecycle controls become operational product capabilities rather than acquisition messaging.",
+        "source": "Palo Alto Networks",
+        "url": "https://paloaltonetworks.gcs-web.com/node/21176/pdf",
+        "confidence": "Vendor claim",
+        "published_date": "2026-12-17",
+        "aiGenerated": true
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-morning-brief",
     "date": "2026-12-17",
     "coverageDate": "2026-12-16",
@@ -14,7 +68,7 @@
       "AI-agents"
     ],
     "readTime": "6 min",
-    "featured": true,
+    "featured": false,
     "generatedBy": "OpenAI gpt-5.6-luna + web search",
     "disclosure": "AI-generated morning recap of articles published on 2026-12-16, verified against linked sources. Edition dated 2026-12-17; coverage uses America/Denver. Verify material details at the source.",
     "stories": [
