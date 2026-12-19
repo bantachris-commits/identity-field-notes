@@ -9,12 +9,46 @@
     "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
     "tags": [
       "IAM",
-      "ITDR",
-      "Authorization",
-      "Incident"
+      "SSO",
+      "Federation",
+      "ITDR"
     ],
-    "note": "CISA-listed active exploitation of PingAM self-service registration can let unauthenticated attackers collide with reserved identities and obtain temporary elevated access, requiring patching and forensic triage.",
-    "score": 99
+    "note": "CISA-listed exploitation of a PingAM flaw could let attackers register reserved usernames and gain temporary elevated access in vulnerable self-hosted deployments.",
+    "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "4c319c4a75e37a72",
+    "date": "2026-12-18",
+    "source": "SecurityWeek",
+    "title": "Fake Job Interview Led to 1Password Data Breach",
+    "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+    "tags": [
+      "OAuth",
+      "Secrets",
+      "NHI",
+      "ITDR"
+    ],
+    "note": "A stolen GitHub CLI OAuth token, hard-coded AWS service-account key, GitHub App keys and CI/CD permissions enabled source-code tampering and customer-data theft.",
+    "score": 97
+  },
+  {
+    "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "7df29f131ed70119",
+    "date": "2026-12-18",
+    "source": "CrowdStrike",
+    "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+    "url": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+    "tags": [
+      "AI-agent-authorization",
+      "ITDR",
+      "MCP",
+      "NHI"
+    ],
+    "note": "CrowdStrike demonstrates tracing suspicious AI-agent activity from user prompts through tools, skills, MCP servers, processes and credential-theft detections.",
+    "score": 88
   },
   {
     "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
@@ -138,6 +172,23 @@
     "score": 95
   },
   {
+    "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "322956b87948c616",
+    "date": "2026-12-17",
+    "source": "AWS Security Blog",
+    "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
+    "url": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
+    "tags": [
+      "IAM",
+      "PAM",
+      "JIT",
+      "Third-party-access"
+    ],
+    "note": "AWS introduces CODA for customer-approved, time-bounded cross-account provider access with scoped capabilities, session context and CloudTrail attribution.",
+    "score": 94
+  },
+  {
     "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
     "publishedDate": "2026-12-17",
     "id": "2942773a9b971e14",
@@ -152,6 +203,23 @@
       "PAM"
     ],
     "note": "The proposed acquisition materially expands Palo Alto Networks' identity-security strategy into discovery and protection of agent identities, tokens, keys and machine credentials.",
+    "score": 91
+  },
+  {
+    "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "ef73e25a194607b8",
+    "date": "2026-12-17",
+    "source": "Okta",
+    "title": "Configuration Designer: Govern AI agent connections in one view",
+    "url": "https://www.okta.com/en-ca/blog/ai/configuration-designer-govern-ai-agent-connections/",
+    "tags": [
+      "AI-agent-authorization",
+      "NHI",
+      "IGA",
+      "OAuth"
+    ],
+    "note": "The new graph maps inbound and outbound agent connections, delegation chains, MCP servers and privileged resources to expose unintended authorization paths before production.",
     "score": 91
   },
   {
@@ -205,6 +273,23 @@
     ],
     "note": "Okta details agentic reconnaissance and tenant compromise enabled by Auth0 Implicit Grant, client-credentials misuse, front-channel Management API access and overly broad scopes.",
     "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "358afb00df00b022",
+    "date": "2026-12-16",
+    "source": "The Record by Recorded Future News",
+    "title": "Scottish health board warned twice before hackers stole two decades of patient data",
+    "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+    "tags": [
+      "MFA",
+      "IAM",
+      "Excessive-privilege",
+      "ITDR"
+    ],
+    "note": "A regulator found that valid credentials for an account lacking proper remote-access restrictions, weak passwords, absent MFA and excessive permissions contributed to a major breach.",
+    "score": 96
   },
   {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
@@ -1153,12 +1238,13 @@
     "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
     "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
     "tags": [
+      "IAM",
       "SSO",
-      "secrets",
       "MFA-bypass",
-      "service-accounts"
+      "OAuth",
+      "AI-assisted-attack"
     ],
-    "note": "CrowdStrike-linked reporting describes compromises of Apereo CAS servers that exposed TOTP seeds, Kerberos keytabs, SAML signing keys and OAuth/JWT signing material.",
+    "note": "Three CAS compromises exposed LDAP data, TOTP seeds, Kerberos keytabs, SAML signing keys and OAuth/JWT signing material with potential federation and MFA-bypass impact.",
     "score": 99
   },
   {
@@ -3380,93 +3466,5 @@
     ],
     "note": "A meaningful workforce-access move that lets administrators use passkeys directly for protected applications while retaining application-level policy enforcement.",
     "score": 82
-  },
-  {
-    "firstSeenAt": "2026-11-03T23:56:23.199761-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "061aa79c518fa966",
-    "date": "2026-11-06",
-    "source": "CyberArk / Idira",
-    "title": "CyberArk is now Idira\u00ae: Frequently Asked Questions",
-    "url": "https://community.cyberark.com/s/article/CyberArk-is-now-Idira-Frequently-Asked-Questions",
-    "tags": [
-      "PAM",
-      "CyberArk",
-      "Palo Alto Networks",
-      "Market Shift"
-    ],
-    "note": "The FAQ gives customers concrete migration and support-platform details ahead of the November 16 transition as CyberArk\u2019s identity-security business is integrated into Palo Alto Networks under the Idira brand.",
-    "score": 78
-  },
-  {
-    "firstSeenAt": "2026-11-08T11:02:59.984582-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "0ea2bc3df024353a",
-    "date": "2026-11-05",
-    "source": "Red Hat Product Security",
-    "title": "CVE-2026-117691 - Red Hat Customer Portal",
-    "url": "https://access.redhat.com/security/cve/cve-2026-117691",
-    "tags": [
-      "Federation",
-      "SAML",
-      "Account Takeover",
-      "Authentication"
-    ],
-    "note": "A Keycloak SAML HTTP-Redirect parsing discrepancy lets unauthenticated attackers bypass signature verification with percent-encoded parameter names and log in as arbitrary federated users.",
-    "score": 99
-  },
-  {
-    "firstSeenAt": "2026-11-06T00:18:32.237732-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "9ba6da309821d411",
-    "date": "2026-11-05",
-    "source": "Microsoft Security Blog",
-    "title": "Threat actors use agentic AI tooling to find and abuse exposed secrets",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-AI-tooling-to-find-and-abuse-exposed-secrets/",
-    "tags": [
-      "AI Agents",
-      "NHI",
-      "Secrets",
-      "Entra ID",
-      "OAuth",
-      "Cloud IAM"
-    ],
-    "note": "Microsoft describes automated discovery of exposed secrets followed by service-principal sign-ins, OAuth application abuse, Key Vault exfiltration, Graph access, and Azure Run Command activity across tenants.",
-    "score": 99
-  },
-  {
-    "firstSeenAt": "2026-11-06T23:29:42.719075-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "886e9406677fab21",
-    "date": "2026-11-05",
-    "source": "BleepingComputer",
-    "title": "Fake OpenAI, SpaceX events used to steal Microsoft, Google accounts",
-    "url": "https://www.bleepingcomputer.com/news/security/fake-openai-spacex-events-used-to-steal-microsoft-google-accounts/",
-    "tags": [
-      "Entra",
-      "OAuth",
-      "MFA Bypass",
-      "AiTM",
-      "Session Theft"
-    ],
-    "note": "The campaign combines Kali365 device-code phishing with VoidProxy AiTM attacks to steal Microsoft and Google credentials, tokens and session cookies while bypassing MFA.",
-    "score": 98
-  },
-  {
-    "firstSeenAt": "2026-11-11T00:00:07.438931-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "350327fdd7cd3bdb",
-    "date": "2026-11-05",
-    "source": "The Record from Recorded Future News",
-    "title": "Chainalysis warns all users hit in cyber breach involving \u2018agentic\u2019 techniques",
-    "url": "https://therecord.media/chainalysis-all-users-hit-by-agentic-cyberattack",
-    "tags": [
-      "Session security",
-      "Tokens",
-      "Secrets",
-      "Incident"
-    ],
-    "note": "Chainalysis later disclosed exposure of usernames, password hashes, and live tokens, illustrating why token revocation and rotation\u2014not only password resets or MFA\u2014are required after session compromise.",
-    "score": 97
   }
 ]
