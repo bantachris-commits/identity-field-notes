@@ -34,6 +34,24 @@
     "score": 99
   },
   {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "b37218f7dddbfc57",
+    "date": "2026-12-17",
+    "source": "1Password",
+    "title": "November 2026 security incident: Root cause and remediation",
+    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+    "tags": [
+      "IAM",
+      "OAuth",
+      "NHI",
+      "Secrets",
+      "Incident Response"
+    ],
+    "note": "A detailed vendor postmortem traces customer-data exposure to a stolen GitHub CLI OAuth token, SSH pivoting, permissive release controls, and deployment of attacker code to production.",
+    "score": 99
+  },
+  {
     "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
     "publishedDate": "2026-12-17",
     "id": "b9332c739e1577c2",
@@ -69,21 +87,21 @@
     "score": 98
   },
   {
-    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "firstSeenAt": "2026-12-18T22:40:06.672323-07:00",
     "publishedDate": "2026-12-17",
-    "id": "b37218f7dddbfc57",
+    "id": "6c5c5328276e31d4",
     "date": "2026-12-17",
-    "source": "1Password",
-    "title": "November 2026 security incident: Root cause and remediation",
-    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+    "source": "CERT-EU",
+    "title": "Security Advisory 2026-029: Critical Vulnerability in Keycloak",
+    "url": "https://www.cert.europa.eu/publications/security-advisories/2026-029/pdf#page=1",
     "tags": [
-      "Incident",
-      "Secrets",
-      "Machine Identity",
-      "CI/CD"
+      "IAM",
+      "Federation",
+      "MFA Bypass",
+      "Authentication"
     ],
-    "note": "1Password's root-cause disclosure traces a production compromise to a stolen GitHub token and broad CI/release privileges, with relevant remediation for credential scoping, protected environments and provisioning-token exposure.",
-    "score": 97
+    "note": "The advisory covers a critical Keycloak identity-broker flaw that can let a valid brokered user impersonate local accounts, including realm administrators, without the victim password or MFA.",
+    "score": 98
   },
   {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
@@ -343,6 +361,23 @@
     "score": 86
   },
   {
+    "firstSeenAt": "2026-12-18T22:40:06.672323-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "7c10f170ef9b71c8",
+    "date": "2026-12-16",
+    "source": "Semperis",
+    "title": "Semperis Joins Tenable OPEN Technology Partner Program",
+    "url": "https://www.semperis.com/press-release/semperis-joins-tenable-open-technology-partner-program/",
+    "tags": [
+      "ITDR",
+      "IGA",
+      "Entra ID",
+      "Active Directory"
+    ],
+    "note": "The new Lightning connector brings AD and Entra identity exposures, including excessive privilege and stale-account findings, into Tenable One exposure-management workflows.",
+    "score": 85
+  },
+  {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
     "publishedDate": "2026-12-15",
     "id": "5ba57fb4012e04d1",
@@ -378,6 +413,23 @@
     "score": 98
   },
   {
+    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "56fcdf57b731cf0e",
+    "date": "2026-12-15",
+    "source": "Huntress",
+    "title": "Hostile Harbor Phishing Kit: Scripted Account Takeover",
+    "url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
+    "tags": [
+      "ITDR",
+      "MFA Bypass",
+      "Session Theft",
+      "Entra ID"
+    ],
+    "note": "Huntress documents an adversary-in-the-middle kit that relays Microsoft sign-ins, captures tokens, registers attacker-controlled authenticators, and can survive password resets.",
+    "score": 98
+  },
+  {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
     "publishedDate": "2026-12-15",
     "id": "b5ee0d0d921da30f",
@@ -393,6 +445,23 @@
       "secrets"
     ],
     "note": "The HCP Terraform incident is a useful case study in CI compromise, exposed automation credentials and the residual trust risk of cloud roles accepting workload-identity tokens.",
+    "score": 97
+  },
+  {
+    "firstSeenAt": "2026-12-18T22:40:06.672323-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "188683a13bbdffb1",
+    "date": "2026-12-15",
+    "source": "Red Hat",
+    "title": "CVE-2026-127227",
+    "url": "https://access.redhat.com/security/cve/cve-2026-127227",
+    "tags": [
+      "IAM",
+      "Federation",
+      "Authentication Bypass",
+      "Keycloak"
+    ],
+    "note": "Red Hat\u2019s primary advisory explains how reusable post-broker authentication state can enable account takeover and administrator impersonation in affected Keycloak deployments.",
     "score": 97
   },
   {
@@ -531,21 +600,22 @@
     "score": 82
   },
   {
-    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
-    "publishedDate": "2026-12-14",
-    "id": "56fcdf57b731cf0e",
-    "date": "2026-12-14",
-    "source": "Huntress",
-    "title": "Hostile Harbor Phishing Kit: Scripted Account Takeover",
-    "url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
+    "firstSeenAt": "2026-12-18T22:40:06.672323-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "db56fde2c08fb2e3",
+    "date": "2026-12-15",
+    "source": "Accenture",
+    "title": "Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
+    "url": "https://newsroom.accenture.com/news/2026/accenture-acquires-indigo-consulting-to-expand-identity-cybersecurity-capabilities-in-canada",
     "tags": [
-      "ITDR",
-      "MFA-bypass",
-      "session-theft",
-      "Microsoft-Entra"
+      "IAM",
+      "IGA",
+      "PAM",
+      "CIAM",
+      "Market"
     ],
-    "note": "Huntress documents an adversary-in-the-middle kit that relays real MFA, captures sessions and registers an attacker-controlled TOTP authenticator within roughly 18 seconds, surviving password resets.",
-    "score": 100
+    "note": "The acquisition adds an IAM consultancy spanning IGA, PAM, CIAM, managed services, fraud prevention, and AI-enabled identity security to Accenture\u2019s North American practice.",
+    "score": 76
   },
   {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
@@ -582,24 +652,6 @@
     "score": 93
   },
   {
-    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
-    "publishedDate": "2026-12-14",
-    "id": "f101350daedb6263",
-    "date": "2026-12-14",
-    "source": "HashiCorp",
-    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 15, 2026",
-    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844/1",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "CI/CD",
-      "Cloud-IAM",
-      "Incident"
-    ],
-    "note": "HashiCorp's incident update covers unauthorized CI and HCP Terraform access, customer impact, service suspension and ongoing assessment of build and signing credentials.",
-    "score": 92
-  },
-  {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
     "publishedDate": "2026-12-14",
     "id": "d654e45c83dd432b",
@@ -627,11 +679,11 @@
     "tags": [
       "Passkeys",
       "FIDO",
-      "Cryptography",
-      "MFA"
+      "Authentication",
+      "Cryptography"
     ],
-    "note": "FIDO's position paper separates current passkey security from broader cryptographic concerns and explains why algorithm agility and origin binding remain important deployment considerations.",
-    "score": 84
+    "note": "FIDO addresses concerns about P-256 and passkey deployments, emphasizing algorithm agility and the absence of evidence for an immediate compromise of deployed passkeys.",
+    "score": 82
   },
   {
     "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
@@ -709,13 +761,14 @@
     "title": "AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents",
     "url": "https://arxiv.org/abs/2612.19981",
     "tags": [
-      "AI-agent authorization",
+      "AI Agents",
+      "Authorization",
       "OAuth",
       "NHI",
-      "delegation"
+      "DPoP"
     ],
-    "note": "This research proposes short-lived, fine-grained scope tokens using Rich Authorization Requests, JWTs and DPoP to distinguish agent actions from user actions and prove authorized intent.",
-    "score": 92
+    "note": "The paper proposes short-lived, scope-bound agent tokens with human-approved mandates, Rich Authorization Requests, JWTs, DPoP, and formally analyzed delegation controls.",
+    "score": 91
   },
   {
     "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
@@ -768,23 +821,22 @@
     "score": 97
   },
   {
-    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
+    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
     "publishedDate": "2026-12-11",
-    "id": "786cc413259c8f74",
+    "id": "f101350daedb6263",
     "date": "2026-12-11",
-    "source": "Google Cloud",
-    "title": "Practical steps to harden your cloud against machine-speed account takeover",
-    "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover",
+    "source": "HashiCorp",
+    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844/1",
     "tags": [
-      "IAM",
       "NHI",
       "Machine Identity",
-      "OAuth",
-      "Session Security",
-      "AI-Agent Authorization"
+      "Secrets",
+      "Cloud IAM",
+      "Incident Response"
     ],
-    "note": "Useful defensive guidance tying cloud account takeover to long-lived credentials, overprivileged keys, leaked development secrets, session theft, and agentic offensive frameworks.",
-    "score": 94
+    "note": "HashiCorp\u2019s incident bulletin covers unauthorized access involving CI bot identities and a separate HCP Terraform investigation affecting a small subset of customers.",
+    "score": 96
   },
   {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
@@ -870,6 +922,23 @@
     ],
     "note": "The primary disclosure says an exposed internal login-service credential was used to collect account data at scale, followed by credential replacement and service hardening.",
     "score": 88
+  },
+  {
+    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
+    "publishedDate": "2026-12-11",
+    "id": "786cc413259c8f74",
+    "date": "2026-12-11",
+    "source": "Google Cloud",
+    "title": "Practical steps to harden your cloud against machine-speed account takeover",
+    "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover",
+    "tags": [
+      "ITDR",
+      "Cloud IAM",
+      "Account Takeover",
+      "AI Agents"
+    ],
+    "note": "Google Cloud distills incident-response lessons into controls for compromised cloud credentials, API keys, workload identities, self-hosted AI gateways, and rapid privilege escalation.",
+    "score": 87
   },
   {
     "firstSeenAt": "2026-12-17T06:41:27.834914-07:00",
@@ -3399,75 +3468,5 @@
     ],
     "note": "Chainalysis later disclosed exposure of usernames, password hashes, and live tokens, illustrating why token revocation and rotation\u2014not only password resets or MFA\u2014are required after session compromise.",
     "score": 97
-  },
-  {
-    "firstSeenAt": "2026-11-06T12:38:57.422478-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "cdf0b39dab102354",
-    "date": "2026-11-05",
-    "source": "Push Security",
-    "title": "Analyzing a fake event campaign combining AiTM and device code phishing payloads",
-    "url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-    "tags": [
-      "AiTM",
-      "OAuth",
-      "Session theft",
-      "MFA bypass",
-      "Microsoft Entra",
-      "Google Cloud Identity"
-    ],
-    "note": "The campaign combines AI-themed lures, Microsoft device-code phishing, Google AiTM proxies, captured passwords, MFA responses, session cookies, and issued tokens.",
-    "score": 95
-  },
-  {
-    "firstSeenAt": "2026-11-06T23:29:42.719075-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "3bc058b957f31d5d",
-    "date": "2026-11-05",
-    "source": "Okta",
-    "title": "Agentic attack tools accelerate reconnaissance of identity flows",
-    "url": "https://www.okta.com/en-ca/blog/threat-intelligence/agentic-attack-tools-used-to-accelerate-reconnaissance-of-identi/",
-    "tags": [
-      "Okta",
-      "OAuth",
-      "AI Agents",
-      "Authorization",
-      "ITDR"
-    ],
-    "note": "Okta reports broad agent-assisted probing of registration and OAuth controls, including redirect validation, scopes, PKCE, DPoP and JWT-signature verification.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-11-06T12:38:57.422478-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "6b1d9cd5a096d574",
-    "date": "2026-11-05",
-    "source": "DigiCert / BleepingComputer",
-    "title": "DigiCert data breach exposes customer information, identity documents",
-    "url": "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/",
-    "tags": [
-      "authorization",
-      "identity-proofing",
-      "data-exposure"
-    ],
-    "note": "A server migration exposed an internal system whose self-registration and authorization flaws allowed external accounts to read archived customer validation records.",
-    "score": 93
-  },
-  {
-    "firstSeenAt": "2026-11-08T11:02:59.984582-07:00",
-    "publishedDate": "2026-11-05",
-    "id": "ba37dcecc4fd246f",
-    "date": "2026-11-05",
-    "source": "OpenSSH",
-    "title": "OpenSSH: Release Notes - OpenSSH 10.6p2",
-    "url": "https://www.openssh.org/releasenotes.html#10.6p2",
-    "tags": [
-      "PAM",
-      "Authentication",
-      "SSH",
-      "Privilege"
-    ],
-    "note": "OpenSSH 10.6p2 fixes a password-authentication bypass affecting some Linux systems using musl libc with PAM disabled, including configurations intended to permit key-only access.",
-    "score": 93
   }
 ]
