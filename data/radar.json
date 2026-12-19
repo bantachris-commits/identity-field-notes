@@ -1,5 +1,22 @@
 [
   {
+    "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "b5c8f2cd1e97de8e",
+    "date": "2026-12-18",
+    "source": "NCSC Netherlands",
+    "title": "Security Advisory NCSC-2026-0589: Vulnerability fixed in Ping Identity PingAM",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
+    "tags": [
+      "IAM",
+      "Authentication",
+      "ITDR",
+      "Ping Identity"
+    ],
+    "note": "CVE-2026-133146 is reportedly being exploited to obtain elevated PingAM access by registering usernames that collide with reserved identities in exposed self-service registration.",
+    "score": 99
+  },
+  {
     "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
     "publishedDate": "2026-12-18",
     "id": "52eb28b41ea437e9",
@@ -68,24 +85,6 @@
     "score": 99
   },
   {
-    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
-    "publishedDate": "2026-12-17",
-    "id": "b37218f7dddbfc57",
-    "date": "2026-12-17",
-    "source": "1Password",
-    "title": "November 2026 security incident: Root cause and remediation",
-    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
-    "tags": [
-      "IAM",
-      "OAuth",
-      "NHI",
-      "Secrets",
-      "Incident Response"
-    ],
-    "note": "A detailed vendor postmortem traces customer-data exposure to a stolen GitHub CLI OAuth token, SSH pivoting, permissive release controls, and deployment of attacker code to production.",
-    "score": 99
-  },
-  {
     "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
     "publishedDate": "2026-12-17",
     "id": "b9332c739e1577c2",
@@ -138,6 +137,41 @@
     "score": 98
   },
   {
+    "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "84af5212a824d861",
+    "date": "2026-12-17",
+    "source": "CERT-EU",
+    "title": "Critical Vulnerability in Keycloak",
+    "url": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+    "tags": [
+      "IAM",
+      "SSO",
+      "Federation",
+      "Authentication"
+    ],
+    "note": "CVE-2026-127227 enables an authenticated brokered user to impersonate local users, including realm administrators, through an external identity-brokering session flaw.",
+    "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "b37218f7dddbfc57",
+    "date": "2026-12-17",
+    "source": "1Password",
+    "title": "November 2026 security incident: Root cause and remediation",
+    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+    "tags": [
+      "IAM",
+      "OAuth",
+      "NHI",
+      "Secrets",
+      "Supply Chain"
+    ],
+    "note": "A stolen GitHub CLI OAuth token enabled source access and malicious production deployment, exposing how unmanaged developer endpoints, broad CI credentials and weak release controls compounded.",
+    "score": 97
+  },
+  {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
     "publishedDate": "2026-12-17",
     "id": "79161ddd7077c821",
@@ -152,6 +186,24 @@
       "PAM"
     ],
     "note": "Palo Alto Networks plans to integrate Clutch\u2019s agent discovery, identity-lineage and NHI controls into Prisma AIRS and Idira, making this a consequential platform move for AI-agent governance.",
+    "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "322956b87948c616",
+    "date": "2026-12-17",
+    "source": "AWS Security Blog",
+    "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
+    "url": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
+    "tags": [
+      "PAM",
+      "IAM",
+      "JIT",
+      "Cloud",
+      "NHI"
+    ],
+    "note": "AWS CODA introduces customer-approved, expiring cross-account delegation with short-lived credentials, permissions boundaries and operator attribution in CloudTrail.",
     "score": 96
   },
   {
@@ -172,20 +224,21 @@
     "score": 95
   },
   {
-    "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
+    "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
     "publishedDate": "2026-12-17",
-    "id": "322956b87948c616",
+    "id": "879f1471d885f009",
     "date": "2026-12-17",
     "source": "AWS Security Blog",
-    "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
-    "url": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
+    "title": "How AWS and OpenAI created a more secure training environment for frontier models",
+    "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
     "tags": [
+      "NHI",
+      "AI Agents",
+      "Cloud",
       "IAM",
-      "PAM",
-      "JIT",
-      "Third-party-access"
+      "Authorization"
     ],
-    "note": "AWS introduces CODA for customer-approved, time-bounded cross-account provider access with scoped capabilities, session context and CloudTrail attribution.",
+    "note": "The exercise details how elevated agent workloads were contained using IAM role-chain analysis, least privilege, SCP stop controls, network egress restrictions and independent monitoring.",
     "score": 94
   },
   {
@@ -405,11 +458,11 @@
     "tags": [
       "OAuth",
       "OIDC",
-      "federation",
-      "token-security"
+      "Federation",
+      "Okta/Auth0"
     ],
-    "note": "Auth0 adds PAR and encrypted ID-token support to upstream enterprise OIDC connections, closing important FAPI 2.0 federation gaps for high-value identity providers.",
-    "score": 91
+    "note": "Auth0 enterprise connections add PAR and encrypted ID tokens, closing important FAPI 2.0 gaps for direct federation with high-assurance providers such as Singpass.",
+    "score": 88
   },
   {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
@@ -426,23 +479,6 @@
       "passkeys"
     ],
     "note": "Okta and Auth0 publish a concrete 2027 migration roadmap covering post-quantum key exchange and signatures for identity connections and issued tokens.",
-    "score": 86
-  },
-  {
-    "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
-    "publishedDate": "2026-12-16",
-    "id": "746a12d4971d0f7b",
-    "date": "2026-12-16",
-    "source": "Semperis",
-    "title": "Semperis and Tenable: Connect Critical Identity Risk Data to Security Exposure Management",
-    "url": "https://www.semperis.com/blog/semperis-and-tenable-connect-critical-identity-risk-data-to-security-exposure-management/",
-    "tags": [
-      "ITDR",
-      "IGA",
-      "Entra",
-      "Active-Directory"
-    ],
-    "note": "The new Lightning connector brings excessive privilege, stale-account, weak-authentication and identity attack-path findings into Tenable One for broader exposure prioritization.",
     "score": 86
   },
   {
@@ -463,6 +499,23 @@
     "score": 85
   },
   {
+    "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "746a12d4971d0f7b",
+    "date": "2026-12-16",
+    "source": "Semperis",
+    "title": "Semperis and Tenable: Connect Critical Identity Risk Data to Security Exposure Management",
+    "url": "https://www.semperis.com/blog/semperis-and-tenable-connect-critical-identity-risk-data-to-security-exposure-management/",
+    "tags": [
+      "ITDR",
+      "IGA",
+      "AD",
+      "Entra ID"
+    ],
+    "note": "The Lightning connector brings Active Directory and Entra identity attack paths, Tier 0 classification and over-privileged account findings into Tenable exposure workflows.",
+    "score": 84
+  },
+  {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
     "publishedDate": "2026-12-15",
     "id": "5ba57fb4012e04d1",
@@ -478,6 +531,24 @@
       "ITDR"
     ],
     "note": "Huntress-linked reporting shows Hostile Harbor relaying MFA and registering an attacker-controlled authenticator within seconds, creating persistence that password resets may not remove.",
+    "score": 99
+  },
+  {
+    "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "1e485053084d8748",
+    "date": "2026-12-15",
+    "source": "BleepingComputer",
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+    "tags": [
+      "ITDR",
+      "MFA",
+      "Session Theft",
+      "OAuth",
+      "Entra"
+    ],
+    "note": "The Hostile Harbor AiTM kit relays real MFA, steals the resulting session and rapidly registers an attacker-controlled authenticator that can survive password resets.",
     "score": 99
   },
   {
@@ -571,17 +642,17 @@
     "publishedDate": "2026-12-15",
     "id": "202e88a8648d3da2",
     "date": "2026-12-15",
-    "source": "Microsoft Entra",
+    "source": "Microsoft Entra Blog",
     "title": "What's new in Microsoft Entra PIM: just-in-time access for the teams around you",
     "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-pim-just-in-time-access-for-the-teams-around-you/4582060",
     "tags": [
       "PAM",
-      "Microsoft-Entra",
       "JIT",
-      "AI-agents"
+      "Entra",
+      "AI Agents"
     ],
-    "note": "Microsoft previews PIM support for eligible, just-in-time access by AI agents to Azure roles, groups and application roles, alongside new VM and session-control capabilities.",
-    "score": 94
+    "note": "Entra PIM previews extend just-in-time activation to Azure and Arc VMs, application roles and AI agents, while warning that already-issued tokens may outlive deactivation.",
+    "score": 95
   },
   {
     "firstSeenAt": "2026-12-16T14:20:57.271187-07:00",
@@ -737,6 +808,23 @@
     "score": 93
   },
   {
+    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
+    "publishedDate": "2026-12-14",
+    "id": "65627b1c58685ac6",
+    "date": "2026-12-14",
+    "source": "FIDO Alliance",
+    "title": "Why Passkeys Remain Essential as Cryptography Evolves",
+    "url": "https://fidoalliance.org/why-passkeys-remain-essential-as-cryptography-evolves/",
+    "tags": [
+      "Passkeys",
+      "FIDO",
+      "MFA",
+      "Cryptography"
+    ],
+    "note": "FIDO addresses recent cryptographic concerns, reiterates that there is no evidence of an immediate passkey compromise and emphasizes algorithm agility for future transitions.",
+    "score": 86
+  },
+  {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
     "publishedDate": "2026-12-14",
     "id": "d654e45c83dd432b",
@@ -752,23 +840,6 @@
     ],
     "note": "FIDO\u2019s response to recent cryptographic concerns explains why current passkey deployments are not considered compromised and highlights algorithm agility as a practical planning issue.",
     "score": 84
-  },
-  {
-    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
-    "publishedDate": "2026-12-14",
-    "id": "65627b1c58685ac6",
-    "date": "2026-12-14",
-    "source": "FIDO Alliance",
-    "title": "Why Passkeys Remain Essential as Cryptography Evolves",
-    "url": "https://fidoalliance.org/why-passkeys-remain-essential-as-cryptography-evolves/",
-    "tags": [
-      "Passkeys",
-      "FIDO",
-      "Authentication",
-      "Cryptography"
-    ],
-    "note": "FIDO addresses concerns about P-256 and passkey deployments, emphasizing algorithm agility and the absence of evidence for an immediate compromise of deployed passkeys.",
-    "score": 82
   },
   {
     "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
@@ -3398,73 +3469,5 @@
     ],
     "note": "Notable production changes add HashiCorp Vault discovery for agents, machines, tokens, PATs and API keys, plus Atlassian credential aggregation and stronger Entra role-assignment failure handling.",
     "score": 88
-  },
-  {
-    "firstSeenAt": "2026-11-12T13:21:51.673117-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "0bf3f82ddf079606",
-    "date": "2026-11-06",
-    "source": "The Register",
-    "title": "DigiCert admits 16-month security lapse exposed customer information",
-    "url": "https://www.theregister.com/security/2026/11/06/digicert-admits-16-month-security-lapse-exposed-customer-information/5308097",
-    "tags": [
-      "IAM",
-      "MFA",
-      "Account Provisioning",
-      "Authorization",
-      "Incident"
-    ],
-    "note": "A network migration exposed an internal archive where self-registration without MFA and a permissions flaw let an unauthorized account browse customer records.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-11-08T11:02:59.984582-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "c5532d0fb1f05c44",
-    "date": "2026-11-06",
-    "source": "The Record from Recorded Future News",
-    "title": "Certificate authority DigiCert reports data breach involving business customer info",
-    "url": "https://therecord.media/digicert-certificate-authority-reports-data-breach",
-    "tags": [
-      "Incident",
-      "Stale Identities",
-      "Exposed Services",
-      "Account Provisioning"
-    ],
-    "note": "DigiCert attributed the incident to an infrastructure move that exposed an internal system, an unassigned account and insufficient alerting for account creation and request activity.",
-    "score": 84
-  },
-  {
-    "firstSeenAt": "2026-11-07T06:28:18.013408-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "982e4d41f719446e",
-    "date": "2026-11-06",
-    "source": "Glean",
-    "title": "November 6, 2026",
-    "url": "https://docs.glean.com/release-notes/releases/2026-11-06-november-release",
-    "tags": [
-      "OAuth",
-      "Authorization",
-      "AI-Agent Authorization",
-      "IGA"
-    ],
-    "note": "Glean added an OAuth client-API restriction requiring the authenticated user's email domain to match configured company domains and fixed a cross-department agent-administration permission issue.",
-    "score": 84
-  },
-  {
-    "firstSeenAt": "2026-11-06T23:29:42.719075-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "f7fc70f1225811d5",
-    "date": "2026-11-06",
-    "source": "Cloudflare",
-    "title": "Sign in to Cloudflare Access with passkeys",
-    "url": "https://developers.cloudflare.com/changelog/post/2026-11-06-access-passkeys/",
-    "tags": [
-      "passkeys",
-      "IAM",
-      "phishing-resistant-MFA"
-    ],
-    "note": "A meaningful workforce-access move that lets administrators use passkeys directly for protected applications while retaining application-level policy enforcement.",
-    "score": 82
   }
 ]
