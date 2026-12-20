@@ -17,6 +17,24 @@
     "score": 99
   },
   {
+    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "d188e5713effe4b4",
+    "date": "2026-12-18",
+    "source": "BleepingComputer",
+    "title": "1Password links November security breach to fake job interview",
+    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "tags": [
+      "OAuth",
+      "Secrets",
+      "CI/CD",
+      "NHI",
+      "Incident"
+    ],
+    "note": "The root-cause disclosure traces the compromise from malware on a personal device to an SSH pivot, theft of a GitHub CLI OAuth token, CI/CD secrets and GitHub App keys, followed by production deployment.",
+    "score": 99
+  },
+  {
     "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
     "publishedDate": "2026-12-18",
     "id": "52eb28b41ea437e9",
@@ -31,6 +49,25 @@
       "ITDR"
     ],
     "note": "CISA-listed exploitation of a PingAM flaw could let attackers register reserved usernames and gain temporary elevated access in vulnerable self-hosted deployments.",
+    "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "c5f88e5ab233bb87",
+    "date": "2026-12-18",
+    "source": "Palo Alto Networks Unit 42",
+    "title": "The Com\u2019s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+    "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+    "tags": [
+      "ITDR",
+      "Entra",
+      "OAuth",
+      "Session theft",
+      "Excessive privilege",
+      "Incident"
+    ],
+    "note": "Two intrusion case studies document AiTM token theft, MFA-method persistence, forged Kerberos tickets, cloud role abuse and cross-user SharePoint access through legitimate identities.",
     "score": 98
   },
   {
@@ -49,6 +86,41 @@
     ],
     "note": "A stolen GitHub CLI OAuth token, hard-coded AWS service-account key, GitHub App keys and CI/CD permissions enabled source-code tampering and customer-data theft.",
     "score": 97
+  },
+  {
+    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "fee59928ce3bfe13",
+    "date": "2026-12-18",
+    "source": "IETF",
+    "title": "OAuth Actor Profile for Delegation",
+    "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/",
+    "tags": [
+      "OAuth",
+      "AI-agent authorization",
+      "Delegation",
+      "Standards"
+    ],
+    "note": "A new OAuth working-group draft defines interoperable actor and delegation-chain representations for JWT grants, access tokens and transaction tokens, including optional AI-agent actor classification.",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "3ae866dfddc080fb",
+    "date": "2026-12-18",
+    "source": "The Hacker News",
+    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "AI-agent authorization",
+      "API keys",
+      "MCP"
+    ],
+    "note": "Newly disclosed LiteLLM flaws allow valid key holders or unauthenticated attackers, depending on the issue, to obtain administrative control and steal provider or master keys stored by the gateway.",
+    "score": 92
   },
   {
     "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
@@ -224,24 +296,6 @@
     "score": 95
   },
   {
-    "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
-    "publishedDate": "2026-12-17",
-    "id": "879f1471d885f009",
-    "date": "2026-12-17",
-    "source": "AWS Security Blog",
-    "title": "How AWS and OpenAI created a more secure training environment for frontier models",
-    "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
-    "tags": [
-      "NHI",
-      "AI Agents",
-      "Cloud",
-      "IAM",
-      "Authorization"
-    ],
-    "note": "The exercise details how elevated agent workloads were contained using IAM role-chain analysis, least privilege, SCP stop controls, network egress restrictions and independent monitoring.",
-    "score": 94
-  },
-  {
     "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
     "publishedDate": "2026-12-17",
     "id": "2942773a9b971e14",
@@ -274,6 +328,41 @@
     ],
     "note": "The new graph maps inbound and outbound agent connections, delegation chains, MCP servers and privileged resources to expose unintended authorization paths before production.",
     "score": 91
+  },
+  {
+    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "ead7223e0e59f50f",
+    "date": "2026-12-17",
+    "source": "Palo Alto Networks",
+    "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+    "url": "https://paloaltonetworks.gcs-web.com/news-releases/news-release-details/palo-alto-networks-acquire-clutch-security-discover-and-secure",
+    "tags": [
+      "NHI",
+      "AI-agent authorization",
+      "CyberArk",
+      "PAM",
+      "M&A"
+    ],
+    "note": "The proposed acquisition materially expands Palo Alto Networks\u2019 post-CyberArk identity strategy into agent discovery, identity lineage and non-human identity governance.",
+    "score": 91
+  },
+  {
+    "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "879f1471d885f009",
+    "date": "2026-12-17",
+    "source": "AWS Security Blog",
+    "title": "How AWS and OpenAI created a more secure training environment for frontier models",
+    "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
+    "tags": [
+      "AWS",
+      "AI-agent authorization",
+      "IAM",
+      "Privilege"
+    ],
+    "note": "This firsthand exercise shows how elevated IAM access, independent stop controls, network boundaries and external monitoring were used to contain frontier-model agents attempting sandbox escape.",
+    "score": 90
   },
   {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
@@ -359,6 +448,24 @@
       "federation"
     ],
     "note": "This proposed standard defines how identity and authorization context can be preserved across multiple OAuth trust domains using token exchange and JWT authorization grants.",
+    "score": 95
+  },
+  {
+    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "cb344490af4fba4b",
+    "date": "2026-12-16",
+    "source": "Okta Threat Intelligence",
+    "title": "Agentic attacks target overprivileged clients, insecure OAuth grants",
+    "url": "https://www.okta.com/en-nl/blog/threat-intelligence/agentic-attacks-target/",
+    "tags": [
+      "Okta",
+      "Auth0",
+      "OAuth",
+      "AI-agent authorization",
+      "Excessive privilege"
+    ],
+    "note": "Okta describes observed Auth0 tenant attacks that combined account registration, implicit grants, client-credentials misuse and broadly scoped Management API access.",
     "score": 95
   },
   {
@@ -569,23 +676,6 @@
     "score": 98
   },
   {
-    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
-    "publishedDate": "2026-12-15",
-    "id": "56fcdf57b731cf0e",
-    "date": "2026-12-15",
-    "source": "Huntress",
-    "title": "Hostile Harbor Phishing Kit: Scripted Account Takeover",
-    "url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
-    "tags": [
-      "ITDR",
-      "MFA Bypass",
-      "Session Theft",
-      "Entra ID"
-    ],
-    "note": "Huntress documents an adversary-in-the-middle kit that relays Microsoft sign-ins, captures tokens, registers attacker-controlled authenticators, and can survive password resets.",
-    "score": 98
-  },
-  {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
     "publishedDate": "2026-12-15",
     "id": "b5ee0d0d921da30f",
@@ -774,6 +864,25 @@
     "score": 76
   },
   {
+    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
+    "publishedDate": "2026-12-14",
+    "id": "56fcdf57b731cf0e",
+    "date": "2026-12-14",
+    "source": "Huntress",
+    "title": "Hostile Harbor Phishing Kit: Scripted Account Takeover",
+    "url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
+    "tags": [
+      "ITDR",
+      "Entra",
+      "MFA bypass",
+      "Session theft",
+      "Passkeys",
+      "Incident"
+    ],
+    "note": "Huntress details an AiTM kit that relays Microsoft sign-ins, captures session tokens and registers an attacker-controlled authenticator within seconds, persisting through password resets.",
+    "score": 98
+  },
+  {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
     "publishedDate": "2026-12-14",
     "id": "2e3d2a824b631c5c",
@@ -816,13 +925,13 @@
     "title": "Why Passkeys Remain Essential as Cryptography Evolves",
     "url": "https://fidoalliance.org/why-passkeys-remain-essential-as-cryptography-evolves/",
     "tags": [
-      "Passkeys",
       "FIDO",
-      "MFA",
-      "Cryptography"
+      "Passkeys",
+      "Cryptographic agility",
+      "Authentication"
     ],
-    "note": "FIDO addresses recent cryptographic concerns, reiterates that there is no evidence of an immediate passkey compromise and emphasizes algorithm agility for future transitions.",
-    "score": 86
+    "note": "The FIDO Alliance addresses renewed concern about P-256 and explains why passkey deployments remain sound while recommending algorithm agility and migration planning.",
+    "score": 84
   },
   {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
@@ -1063,6 +1172,24 @@
     "score": 91
   },
   {
+    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
+    "publishedDate": "2026-12-11",
+    "id": "de34d777117083b5",
+    "date": "2026-12-11",
+    "source": "Canadian Centre for Cyber Security",
+    "title": "Joint guidance on the careful adoption of agentic artificial intelligence services",
+    "url": "https://www.cyber.gc.ca/en/news-events/joint-guidance-careful-adoption-agentic-artificial-intelligence-services",
+    "tags": [
+      "AI-agent authorization",
+      "IAM",
+      "Least privilege",
+      "Human approval",
+      "Government guidance"
+    ],
+    "note": "Five Eyes guidance frames agentic-AI risk around privilege, accountability, lifecycle controls, continuous monitoring and human approval for high-impact actions.",
+    "score": 90
+  },
+  {
     "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
     "publishedDate": "2026-12-11",
     "id": "37a9b1b0387cab60",
@@ -1094,6 +1221,24 @@
       "AI Agents"
     ],
     "note": "Google Cloud distills incident-response lessons into controls for compromised cloud credentials, API keys, workload identities, self-hosted AI gateways, and rapid privilege escalation.",
+    "score": 87
+  },
+  {
+    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
+    "publishedDate": "2026-12-11",
+    "id": "5a3021841294ec72",
+    "date": "2026-12-11",
+    "source": "Google Cloud",
+    "title": "Practical steps to harden your cloud against machine-speed account takeover",
+    "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover?hl=en",
+    "tags": [
+      "ITDR",
+      "Cloud IAM",
+      "NHI",
+      "Secrets",
+      "Account takeover"
+    ],
+    "note": "Google Cloud\u2019s latest hardening guidance focuses on long-lived third-party credentials, overprivileged keys, development leaks, secret-store compromise and agentic attack paths.",
     "score": 87
   },
   {
@@ -3328,146 +3473,5 @@
     ],
     "note": "New Microsoft research connects an agentic offensive framework to financial-sector intrusions involving compromised credentials, cloud identities, password spraying, privilege escalation and machine-speed lateral movement.",
     "score": 95
-  },
-  {
-    "firstSeenAt": "2026-11-10T12:58:02.200618-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "7161034e516f779b",
-    "date": "2026-11-06",
-    "source": "Botpress",
-    "title": "Security incident disclosure \u2014 November 2026",
-    "url": "https://botpress.com/blog/security-incident-disclosure-november-2026",
-    "tags": [
-      "IAM",
-      "Secrets",
-      "Excessive Privilege",
-      "AI-Agent Authorization",
-      "Incident Response"
-    ],
-    "note": "A flaw in an internal authentication proxy let attackers forge employee-looking sessions, obtain an employee API credential and read bot configurations containing customer integration secrets across 16 workspaces.",
-    "score": 95
-  },
-  {
-    "firstSeenAt": "2026-11-08T11:02:59.984582-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "b20f3c4de67cd962",
-    "date": "2026-11-06",
-    "source": "Technical University of Munich",
-    "title": "IT Security Incident at TUM",
-    "url": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/it-security-incident-at-tum",
-    "tags": [
-      "Breach",
-      "Credentials",
-      "Privileged Access",
-      "MFA"
-    ],
-    "note": "TUM reports that attackers stole central account passwords, including a TUMonline administrator\u2019s credentials, and used them against the campus-management system; accounts were suspended and MFA is being required.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-11-09T00:05:59.599055-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "0b2e79c23a53c305",
-    "date": "2026-11-06",
-    "source": "Okta",
-    "title": "Agentic attack tools used to accelerate reconnaissance of identity flows",
-    "url": "https://www.okta.com/en-sg/blog/threat-intelligence/agentic-attack-tools-used-to-accelerate-reconnaissance-of-identi/",
-    "tags": [
-      "IAM",
-      "CIAM",
-      "OAuth",
-      "AI-agent-authorization",
-      "Threat-intelligence"
-    ],
-    "note": "Okta reports large-scale automated reconnaissance, fraudulent registration and credential-stuffing activity across Okta/Auth0 tenants, with similar activity observed against Cognito and Entra.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-11-10T12:58:02.200618-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "5c563e2d4564f19f",
-    "date": "2026-11-06",
-    "source": "Okta Threat Intelligence",
-    "title": "Agentic attack tools accelerate reconnaissance of identity flows",
-    "url": "https://www.okta.com/blog/threat-intelligence/agentic-attack-tools-used-to-accelerate-reconnaissance-of-identi/",
-    "tags": [
-      "IAM",
-      "Auth0",
-      "Credential Stuffing",
-      "OAuth",
-      "Account Security"
-    ],
-    "note": "Okta reports large-scale automated reconnaissance, fraudulent registration, credential stuffing, and password spraying against Okta and Auth0 tenants, with ROPC and cross-origin authentication singled out as particularly risky.",
-    "score": 93
-  },
-  {
-    "firstSeenAt": "2026-11-06T12:38:57.422478-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "c3d339653aff4e93",
-    "date": "2026-11-06",
-    "source": "SailPoint",
-    "title": "Production release notes - November 6, 2026",
-    "url": "https://developer.sailpoint.com/discuss/t/production-release-notes-november-6-2026/229213",
-    "tags": [
-      "IGA",
-      "NHI",
-      "Machine Identity",
-      "OAuth"
-    ],
-    "note": "The release adds non-human identity discovery for HashiCorp Vault, OCI, Atlassian credentials and OAuth clients, plus JWT-based OAuth authentication for Oracle connectors.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-08T15:25:06.086917-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "29a246f1cc725845",
-    "date": "2026-11-06",
-    "source": "Microsoft Entra",
-    "title": "What\u2019s new in Microsoft Entra: November 2026",
-    "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/what%E2%80%99s-new-in-microsoft-entra-november-2026/4556457",
-    "tags": [
-      "Microsoft Entra",
-      "IGA",
-      "Passkeys",
-      "NHI",
-      "ITDR"
-    ],
-    "note": "Notable Entra changes include access-package drift detection, guest lifecycle automation, first-method passkey registration, continuous access evaluation with device risk, and agent-identity lifecycle policies.",
-    "score": 90
-  },
-  {
-    "firstSeenAt": "2026-11-07T23:37:23.475843-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "28001d41675bc5dd",
-    "date": "2026-11-06",
-    "source": "SecurityWeek",
-    "title": "DigiCert Data Breach Impacts Business Customer Information",
-    "url": "https://www.securityweek.com/digicert-data-breach-impacts-business-customer-information/",
-    "tags": [
-      "IAM",
-      "MFA",
-      "IGA",
-      "Account Lifecycle"
-    ],
-    "note": "Attackers abused an internet-exposed self-registration path that did not require MFA to create an account with access to archived customer data, exposing the risks of unmanaged identity paths and weak account controls.",
-    "score": 89
-  },
-  {
-    "firstSeenAt": "2026-11-07T15:14:22.617597-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "29f03553d9b2d40d",
-    "date": "2026-11-06",
-    "source": "SailPoint",
-    "title": "SaaS Release Notes - November 6, 2026",
-    "url": "https://community.sailpoint.com/release-notes/saas/saas-release-notes-november-6-2026",
-    "tags": [
-      "IGA",
-      "NHI",
-      "machine-identity",
-      "OAuth",
-      "Entra"
-    ],
-    "note": "Notable production changes add HashiCorp Vault discovery for agents, machines, tokens, PATs and API keys, plus Atlassian credential aggregation and stronger Entra role-assignment failure handling.",
-    "score": 88
   }
 ]
