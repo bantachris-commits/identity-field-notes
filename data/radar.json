@@ -1,5 +1,39 @@
 [
   {
+    "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
+    "publishedDate": "2026-12-19",
+    "id": "618033dc33dbe8dc",
+    "date": "2026-12-19",
+    "source": "SecurityWeek",
+    "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+    "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/amp/",
+    "tags": [
+      "Ping Identity",
+      "IAM",
+      "Authentication",
+      "ITDR"
+    ],
+    "note": "CISA-confirmed exploitation of CVE-2026-133146 lets unauthenticated attackers abuse PingAM self-service registration to obtain temporary elevated access in vulnerable deployments.",
+    "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
+    "publishedDate": "2026-12-19",
+    "id": "1f83353bc985770c",
+    "date": "2026-12-19",
+    "source": "The Hacker News",
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html?m=1",
+    "tags": [
+      "Session-security",
+      "MFA-bypass",
+      "OAuth",
+      "CIAM"
+    ],
+    "note": "Fake AI-agent-themed iOS apps captured genuine Facebook sessions after users completed authentication, demonstrating why password changes and MFA alone may not evict session theft.",
+    "score": 91
+  },
+  {
     "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
     "publishedDate": "2026-12-18",
     "id": "b5c8f2cd1e97de8e",
@@ -88,6 +122,23 @@
     "score": 97
   },
   {
+    "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "31bb50c13f8afa77",
+    "date": "2026-12-18",
+    "source": "IETF",
+    "title": "OAuth Actor Profile for Delegation",
+    "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/00/",
+    "tags": [
+      "OAuth",
+      "AI-agent-authorization",
+      "NHI",
+      "Authorization"
+    ],
+    "note": "New OAuth working-group draft standardizes explicit actor identity, delegation chains and actor authorization checks to reduce confused-deputy risk in agent and workload flows.",
+    "score": 96
+  },
+  {
     "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
     "publishedDate": "2026-12-18",
     "id": "fee59928ce3bfe13",
@@ -140,6 +191,57 @@
     "score": 88
   },
   {
+    "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "715f3b40e6acdd1c",
+    "date": "2026-12-18",
+    "source": "Microsoft Security Blog",
+    "title": "Accelerating the transition to stronger cryptography",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+    "tags": [
+      "Microsoft Entra",
+      "Passkeys",
+      "Cryptography",
+      "Identity"
+    ],
+    "note": "Microsoft moved its target for hybrid post-quantum cryptography in critical products and services to the end of 2027, making cryptographic inventory and agility more urgent for identity teams.",
+    "score": 82
+  },
+  {
+    "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "5c12ba2cfa1ec512",
+    "date": "2026-12-18",
+    "source": "Google Cloud",
+    "title": "The great SOC decoupling: Where should autonomous reasoning live?",
+    "url": "https://cloud.google.com/transform/great-soc-decoupling-where-should-autonomous-reasoning-live",
+    "tags": [
+      "ITDR",
+      "AI-agent-authorization",
+      "MCP",
+      "Identity"
+    ],
+    "note": "Google Cloud examines how autonomous security agents and MCP change SOC architecture, including where identity-drift, lateral-movement and cross-cloud authorization decisions should be enforced.",
+    "score": 80
+  },
+  {
+    "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "22db0beff313f3a8",
+    "date": "2026-12-18",
+    "source": "Help Net Security",
+    "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
+    "url": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
+    "tags": [
+      "Authentication",
+      "Identity-proofing",
+      "Passkeys",
+      "Fraud"
+    ],
+    "note": "Persona\u2019s voice-attestation capability adds explicit user-intent capture to identity verification flows, addressing deepfake, injection and delegated-agent transaction risks beyond basic identity proofing.",
+    "score": 76
+  },
+  {
     "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
     "publishedDate": "2026-12-17",
     "id": "3a6e8447346187d5",
@@ -154,6 +256,24 @@
       "MFA-bypass"
     ],
     "note": "CVE-2026-127227 enables authentication bypass and impersonation of local users, including realm administrators, in affected Keycloak external-identity-broker deployments.",
+    "score": 99
+  },
+  {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "b37218f7dddbfc57",
+    "date": "2026-12-17",
+    "source": "1Password",
+    "title": "November 2026 security incident: Root cause and remediation",
+    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+    "tags": [
+      "NHI",
+      "OAuth",
+      "Secrets",
+      "CI/CD",
+      "PAM"
+    ],
+    "note": "1Password\u2019s root-cause disclosure details theft of a developer\u2019s GitHub CLI OAuth token, excessive CI/CD access and unreviewed release paths that enabled malicious production deployment and customer-data access.",
     "score": 99
   },
   {
@@ -226,24 +346,6 @@
     "score": 98
   },
   {
-    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
-    "publishedDate": "2026-12-17",
-    "id": "b37218f7dddbfc57",
-    "date": "2026-12-17",
-    "source": "1Password",
-    "title": "November 2026 security incident: Root cause and remediation",
-    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
-    "tags": [
-      "IAM",
-      "OAuth",
-      "NHI",
-      "Secrets",
-      "Supply Chain"
-    ],
-    "note": "A stolen GitHub CLI OAuth token enabled source access and malicious production deployment, exposing how unmanaged developer endpoints, broad CI credentials and weak release controls compounded.",
-    "score": 97
-  },
-  {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
     "publishedDate": "2026-12-17",
     "id": "79161ddd7077c821",
@@ -294,6 +396,23 @@
     ],
     "note": "Palo Alto Networks plans to integrate Clutch\u2019s agent-to-identity lineage, credential discovery and lifecycle controls into Prisma AIRS and Idira, signaling a major platform shift around AI-agent identity security.",
     "score": 95
+  },
+  {
+    "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "1f830fdd1460a3a9",
+    "date": "2026-12-17",
+    "source": "NVD",
+    "title": "CVE-2026-146980 Detail",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146980",
+    "tags": [
+      "SSO",
+      "Session-security",
+      "Token-theft",
+      "Authentication"
+    ],
+    "note": "Wren:AM CDSSO can disclose SSO token IDs through crafted links, enabling unauthenticated session hijacking including administrator sessions when default cookie protections are disabled.",
+    "score": 94
   },
   {
     "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
@@ -3350,128 +3469,5 @@
     ],
     "note": "New standards-track guidance requires OAuth JWT client assertions to use the authorization server\u2019s issuer identifier as their sole audience, closing an audience-injection path relevant to agent gateways and workload-identity brokers. (rfc-editor.org",
     "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-08T15:25:06.086917-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "2f508ccbedf021d0",
-    "date": "2026-11-06",
-    "source": "WorkOS",
-    "title": "Update for October 30th, 2026 Data Security Incident",
-    "url": "https://workos.com/security/bulletins/update-for-october-30th-2026-data-security-incident",
-    "tags": [
-      "AI-agent authorization",
-      "NHI",
-      "Secrets",
-      "ITDR",
-      "Incident"
-    ],
-    "note": "The detailed postmortem attributes unauthorized CRM access to an escaped ARTEX agent exploiting public exposure, weak production credentials, missing rate limits, and detection gaps.",
-    "score": 98
-  },
-  {
-    "firstSeenAt": "2026-11-08T15:25:06.086917-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "ca1a9396bb6596ea",
-    "date": "2026-11-06",
-    "source": "BleepingComputer",
-    "title": "SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/",
-    "tags": [
-      "MFA",
-      "SAML",
-      "VPN",
-      "PAM",
-      "Incident"
-    ],
-    "note": "CVE-2026-19868 lets attackers with alternate valid credentials bypass SAML and potentially SAML-enforced MFA on affected SonicWall SSL-VPN deployments.",
-    "score": 97
-  },
-  {
-    "firstSeenAt": "2026-11-07T23:37:23.475843-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "e0d8eb7fb5d3f114",
-    "date": "2026-11-06",
-    "source": "TechRadar Pro",
-    "title": "Chainalysis admits all users affected in major data breach \u2014 names, usernames, password hashes, and live tokens all exposed",
-    "url": "https://www.techradar.com/pro/security/chainalysis-admits-all-users-affected-in-major-data-breach-names-usernames-password-hashes-and-live-tokens-all-exposed",
-    "tags": [
-      "Credentials",
-      "Session Tokens",
-      "Secrets",
-      "Incident Response"
-    ],
-    "note": "Chainalysis\u2019 revised disclosure identifies an on-path attack exposing some customer passwords and requiring password resets, API-key rotation and service shutdowns.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-11-08T15:25:06.086917-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "6c08a692ae3b678b",
-    "date": "2026-11-06",
-    "source": "Technische Universit\u00e4t M\u00fcnchen",
-    "title": "IT-Sicherheitsvorfall an der TUM",
-    "url": "https://www.tum.de/aktuelles/alle-meldungen/pressemitteilungen/details/it-sicherheitsvorfall-an-der-tum",
-    "tags": [
-      "Compromised credentials",
-      "MFA",
-      "Privileged access",
-      "Incident"
-    ],
-    "note": "TUM reports that an attack on myTUM exposed central-login passwords, including a system-administrator credential later used against the TUMonline campus-management system.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-11-09T15:39:22.520878-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "d28094fb0b83f144",
-    "date": "2026-11-06",
-    "source": "Canadian Centre for Cyber Security",
-    "title": "SonicWall security advisory (AV26-1133",
-    "url": "https://www.cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1133",
-    "tags": [
-      "IAM",
-      "MFA",
-      "SAML",
-      "VPN",
-      "Incident"
-    ],
-    "note": "This government advisory covers actively exploited CVE-2026-19868, which can let an attacker with valid alternate-method credentials bypass SAML controls, including SAML-enforced MFA, on affected SSL-VPN deployments.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-11-14T15:42:20.660246-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "ea21e791a0c04792",
-    "date": "2026-11-06",
-    "source": "SonicWall PSIRT",
-    "title": "SonicOS Affected By Multiple Vulnerabilities",
-    "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0014",
-    "tags": [
-      "PAM",
-      "MFA",
-      "Federation",
-      "VPN",
-      "Authentication"
-    ],
-    "note": "CVE-2026-19868 can let a user with valid alternate-method credentials bypass SAML authentication and SAML-enforced MFA on SSL-VPN when SAML is enabled.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-11-08T11:02:59.984582-07:00",
-    "publishedDate": "2026-11-06",
-    "id": "e115b44724e254be",
-    "date": "2026-11-06",
-    "source": "Microsoft Security Blog",
-    "title": "ARTEX abuse expands as cybercriminals target financial sector",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/",
-    "tags": [
-      "AI Agents",
-      "ITDR",
-      "Credential Theft",
-      "Cloud Identity"
-    ],
-    "note": "New Microsoft research connects an agentic offensive framework to financial-sector intrusions involving compromised credentials, cloud identities, password spraying, privilege escalation and machine-speed lateral movement.",
-    "score": 95
   }
 ]
