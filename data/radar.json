@@ -148,11 +148,11 @@
     "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/",
     "tags": [
       "OAuth",
-      "AI-agent authorization",
-      "Delegation",
-      "Standards"
+      "AI agents",
+      "Authorization",
+      "NHI"
     ],
-    "note": "A new OAuth working-group draft defines interoperable actor and delegation-chain representations for JWT grants, access tokens and transaction tokens, including optional AI-agent actor classification.",
+    "note": "New OAuth working-group draft standardizes explicit actor identity and delegation-chain handling so resource servers can authorize both the subject and the actor, rather than inferring delegation from client_id alone. (datatracker.ietf.org",
     "score": 94
   },
   {
@@ -171,6 +171,23 @@
       "MCP"
     ],
     "note": "Newly disclosed LiteLLM flaws allow valid key holders or unauthenticated attackers, depending on the issue, to obtain administrative control and steal provider or master keys stored by the gateway.",
+    "score": 92
+  },
+  {
+    "firstSeenAt": "2026-12-20T14:53:10.218831-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "8c60aca71a08ed72",
+    "date": "2026-12-18",
+    "source": "IETF",
+    "title": "DPoP for the OAuth 2.0 Device Authorization Grant",
+    "url": "https://datatracker.ietf.org/doc/draft-parecki-oauth-dpop-device-flow/01/",
+    "tags": [
+      "OAuth",
+      "Token security",
+      "Session security",
+      "Device authorization"
+    ],
+    "note": "The updated draft binds the device_code to the client\u2019s DPoP key from the initial request, closing a token-theft path in which an attacker redeems a stolen device code with their own key. (datatracker.ietf.org",
     "score": 92
   },
   {
@@ -267,14 +284,14 @@
     "title": "November 2026 security incident: Root cause and remediation",
     "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
     "tags": [
-      "NHI",
-      "OAuth",
-      "Secrets",
+      "Incident",
+      "Compromised credentials",
+      "GitHub",
       "CI/CD",
-      "PAM"
+      "Secrets"
     ],
-    "note": "1Password\u2019s root-cause disclosure details theft of a developer\u2019s GitHub CLI OAuth token, excessive CI/CD access and unreviewed release paths that enabled malicious production deployment and customer-data access.",
-    "score": 99
+    "note": "1Password\u2019s root-cause disclosure identifies a stolen GitHub CLI OAuth token, permissive release controls and inadequate endpoint isolation as contributors to malicious code reaching production and accessing customer metadata. (1password.com",
+    "score": 98
   },
   {
     "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
@@ -344,6 +361,24 @@
     ],
     "note": "CVE-2026-127227 enables an authenticated brokered user to impersonate local users, including realm administrators, through an external identity-brokering session flaw.",
     "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-20T14:53:10.218831-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "77d7a57c301e045c",
+    "date": "2026-12-17",
+    "source": "CVE.org",
+    "title": "CVE-2026-133146: Privilege Escalation through Self-Service Registration in PingAM and ForgeOps Platform deployments",
+    "url": "https://www.cve.org/CVERecord?id=CVE-2026-133146",
+    "tags": [
+      "Ping Identity",
+      "IAM",
+      "Privilege escalation",
+      "Authentication",
+      "CISA KEV"
+    ],
+    "note": "A newly published and actively exploited PingAM flaw lets unauthenticated users register names colliding with reserved identities and obtain temporary unintended elevated access in exposed self-hosted deployments. (cve.org",
+    "score": 97
   },
   {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
@@ -467,6 +502,24 @@
     "score": 91
   },
   {
+    "firstSeenAt": "2026-12-20T14:53:10.218831-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "331c331c91d0f0b1",
+    "date": "2026-12-17",
+    "source": "The Asia Business Daily",
+    "title": "Woori Bank President: \u201cBypassing Two-Factor Authentication, Exploiting AI... Reassessing Security from the Ground Up\u201d",
+    "url": "https://www.asiae.co.kr/en/article/2026121718515743109",
+    "tags": [
+      "Incident",
+      "MFA bypass",
+      "External identities",
+      "Partner access",
+      "Excessive privilege"
+    ],
+    "note": "Woori Bank says attackers bypassed existing two-factor authentication on an externally connected partner-service application system and exposed 14,175 employee and applicant records. (asiae.co.kr",
+    "score": 91
+  },
+  {
     "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
     "publishedDate": "2026-12-17",
     "id": "879f1471d885f009",
@@ -492,12 +545,32 @@
     "title": "Security Incident: Update on Redis development systems and software releases",
     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
     "tags": [
+      "Incident",
       "NHI",
-      "machine identity",
-      "secrets",
-      "OAuth/session/token abuse"
+      "Secrets",
+      "CI/CD",
+      "Cloud credentials",
+      "Supply chain"
     ],
-    "note": "Redis\u2019 primary disclosure details compromised GitHub tokens, CI workflow secret exposure, cloud and AI-service credentials, GitHub App keys and customer backup access.",
+    "note": "Redis reports that a compromised access key and GitHub tokens enabled secret-dumping workflows, exposure of CI credentials and retrieval of 8.4 MB from backups belonging to 26 entry-level databases. (redis.io",
+    "score": 99
+  },
+  {
+    "firstSeenAt": "2026-12-20T14:53:10.218831-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "dfdd22e584bcb5c4",
+    "date": "2026-12-16",
+    "source": "SecurityWeek",
+    "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+    "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+    "tags": [
+      "Incident",
+      "SAML",
+      "Federation",
+      "Authentication bypass",
+      "Privileged access"
+    ],
+    "note": "Onapsis observed automated exploitation of a CVSS 10 SAP NetWeaver SAML flaw that can forge assertions and impersonate existing users, including built-in privileged accounts such as SAP* and DDIC. (securityweek.com",
     "score": 99
   },
   {
@@ -992,14 +1065,14 @@
     "url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
     "tags": [
       "ITDR",
-      "Entra",
       "MFA bypass",
+      "AiTM",
       "Session theft",
-      "Passkeys",
-      "Incident"
+      "Microsoft Entra",
+      "OAuth"
     ],
-    "note": "Huntress details an AiTM kit that relays Microsoft sign-ins, captures session tokens and registers an attacker-controlled authenticator within seconds, persisting through password resets.",
-    "score": 98
+    "note": "Huntress documents more than 2,890 successful logins across 286 identities, with an adversary-in-the-middle kit relaying MFA and registering an attacker-controlled TOTP authenticator within about 18 seconds. (huntress.com",
+    "score": 100
   },
   {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
@@ -3401,73 +3474,6 @@
       "Offboarding"
     ],
     "note": "Technical University of Munich reported stolen portal passwords, including an administrator credential used in a follow-on attack; accounts with MFA were protected.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-11T00:00:07.438931-07:00",
-    "publishedDate": "2026-11-09",
-    "id": "7097f73c5fb179cf",
-    "date": "2026-11-09",
-    "source": "Barracuda Networks",
-    "title": "Pre-Authentication Authorization Bypass and Command Injection Vulnerabilities in Certain Barracuda Products",
-    "url": "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection",
-    "tags": [
-      "ITDR",
-      "Authorization",
-      "Incident"
-    ],
-    "note": "Barracuda confirmed exploitation of a vulnerability chain that bypasses authorization controls and can provide root access to affected email security gateways.",
-    "score": 89
-  },
-  {
-    "firstSeenAt": "2026-11-10T00:40:53.061166-07:00",
-    "publishedDate": "2026-11-08",
-    "id": "529c4950faabf002",
-    "date": "2026-11-08",
-    "source": "Dosu",
-    "title": "Nov 2, 2026 Security Incident Post-Mortem",
-    "url": "https://dosu.dev/security/incident-2026-11-02",
-    "tags": [
-      "IAM",
-      "IGA",
-      "NHI",
-      "Secrets",
-      "AI-agent-authorization",
-      "Incident"
-    ],
-    "note": "A detailed primary disclosure shows an authorization flaw enabling organization takeover, credential exfiltration, CI privilege escalation and cloud compromise, including attempted prompt-injection against an internal AI agent.",
-    "score": 98
-  },
-  {
-    "firstSeenAt": "2026-11-08T11:02:59.984582-07:00",
-    "publishedDate": "2026-11-07",
-    "id": "d702dc68317cba31",
-    "date": "2026-11-07",
-    "source": "IETF",
-    "title": "RFC 10070 - Updates to OAuth 2.0 JSON Web Token (JWT Client Authentication and Assertion-Based Authorization Grants",
-    "url": "https://datatracker.ietf.org/doc/rfc10070/",
-    "tags": [
-      "OAuth",
-      "OIDC",
-      "Identity Security"
-    ],
-    "note": "A new Proposed Standard closes an audience-confusion vulnerability affecting JWT client authentication and assertion-based authorization grants, with direct implications for authorization-server validation and interoperability rollouts.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-11-09T00:05:59.599055-07:00",
-    "publishedDate": "2026-11-07",
-    "id": "cd076038178d8b44",
-    "date": "2026-11-07",
-    "source": "IETF RFC Editor",
-    "title": "RFC 10070: Updates to OAuth 2.0 JSON Web Token (JWT Client Authentication and Assertion-Based Authorization Grants",
-    "url": "https://www.rfc-editor.org/rfc/rfc10070.html",
-    "tags": [
-      "OAuth",
-      "Authorization",
-      "AI agents"
-    ],
-    "note": "New standards-track guidance requires OAuth JWT client assertions to use the authorization server\u2019s issuer identifier as their sole audience, closing an audience-injection path relevant to agent gateways and workload-identity brokers. (rfc-editor.org",
     "score": 91
   }
 ]
