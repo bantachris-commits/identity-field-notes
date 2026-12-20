@@ -1,98 +1,98 @@
 [
   {
     "provider": "Microsoft Learn",
+    "title": "Perform basic identity and access tasks",
+    "level": "Beginner",
+    "focus": "Microsoft Entra fundamentals, users, groups, authentication, Conditional Access, identity governance and PIM",
+    "url": "https://learn.microsoft.com/en-us/training/paths/perform-basic-identity-access-tasks/",
+    "sponsored": false
+  },
+  {
+    "provider": "Microsoft Learn",
     "title": "Secure access to resources by using Microsoft Entra",
     "level": "Intermediate",
-    "focus": "Authentication, passwordless access, Conditional Access, privileged identity management, just-in-time access and identity-aware AI applications",
+    "focus": "Authentication, passwordless access, Conditional Access, PIM, least privilege and identity-aware AI applications",
     "url": "https://learn.microsoft.com/en-us/training/paths/secure-access-resources-entra/",
+    "sponsored": false
+  },
+  {
+    "provider": "Microsoft Learn",
+    "title": "Implement an authentication and access management solution",
+    "level": "Intermediate",
+    "focus": "MFA, authentication methods, Conditional Access, Identity Protection, Azure RBAC and managed identities",
+    "url": "https://learn.microsoft.com/en-us/training/paths/implement-authentication-access-management-solution/",
     "sponsored": false
   },
   {
     "provider": "Microsoft Learn",
     "title": "Protect identity and access in Azure",
     "level": "Intermediate",
-    "focus": "Identity protection, authentication, authorization, Entra ID Governance, external identities and secure application access",
-    "url": "https://learn.microsoft.com/en-us/training/paths/secure-identity-access/",
+    "focus": "Identity protection, authentication, authorization, identity lifecycle, access reviews, entitlement management and PIM",
+    "url": "https://learn.microsoft.com/training/paths/manage-identity-access/",
     "sponsored": false
   },
   {
     "provider": "Microsoft Learn",
-    "title": "Introduction to Microsoft Entra",
+    "title": "Microsoft Applied Skills: Get started with identities and access using Microsoft Entra",
     "level": "Beginner",
-    "focus": "Identity principals, authentication, access management, identity protection and governance",
-    "url": "https://learn.microsoft.com/training/paths/describe-capabilities-of-microsoft-identity-access",
-    "sponsored": false
-  },
-  {
-    "provider": "Microsoft Learn",
-    "title": "Passkeys (FIDO2) authentication method in Microsoft Entra ID",
-    "level": "Intermediate",
-    "focus": "Passkey architecture, phishing resistance, device-bound and synced credentials, attestation and credential assurance",
-    "url": "https://learn.microsoft.com/en-us/azure/active-directory/authentication/concept-authentication-passwordless",
-    "sponsored": false
-  },
-  {
-    "provider": "FIDO Alliance",
-    "title": "Passkey Central",
-    "level": "Beginner to intermediate",
-    "focus": "Passkey planning, deployment strategy, implementation guidance, user education and adoption metrics",
-    "url": "https://fidoalliance.org/passkeys-2/",
-    "sponsored": false
-  },
-  {
-    "provider": "SailPoint",
-    "title": "Identity Security Leader training path and credential",
-    "level": "Beginner",
-    "focus": "Identity security fundamentals, IGA concepts, identity lifecycle, governance and introductory identity security practices",
-    "url": "https://community.sailpoint.com/knowledge/How-do-I-register-for-the-Identity-Security-Leader-training-path",
+    "focus": "Hands-on validation of user management, group management, MFA, password protection, SSPR and Conditional Access",
+    "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-identities-and-access-using-microsoft-entra/",
     "sponsored": false
   },
   {
     "provider": "CyberArk",
-    "title": "CyberArk Program X certification",
-    "level": "Foundational to advanced",
-    "focus": "Privileged access security, PAM operations, implementation, architecture and threat protection",
-    "url": "https://www.cyberark.com/es/certification-program/",
+    "title": "PAM Boot Camp",
+    "level": "Beginner to intermediate",
+    "focus": "PAM fundamentals, least privilege, just-in-time access, identity threat detection, access certification, provisioning and third-party privilege",
+    "url": "https://lp.cyberark.com/2023-pam-boot-camp-on-demand-en-registrationlp.html",
     "sponsored": false
   },
   {
-    "provider": "Cloud Security Alliance",
-    "title": "NHI Management Fundamentals Certification",
-    "level": "Intermediate",
-    "focus": "Non-human identity discovery, lifecycle management, secrets, service accounts, cloud workloads, CI/CD and AI-agent access",
-    "url": "https://cloudsecurityalliance.org/blog/2025/11/04/prepping-for-agentic-ai-why-we-created-the-nhi-management-fundamentals-certification",
-    "sponsored": false
-  },
-  {
-    "provider": "ISC2",
-    "title": "ISSAP Online Self-Paced Training",
-    "level": "Advanced",
-    "focus": "Security architecture with dedicated coverage of IAM architecture, governance, infrastructure and secure application design",
-    "url": "https://xmc-prod-vercel.isc2.org/training/online-self-paced/issap-online-self-paced",
-    "sponsored": false
-  },
-  {
-    "provider": "OpenID Foundation",
-    "title": "OpenID Connect implementation certification resources",
-    "level": "Intermediate to advanced",
-    "focus": "OIDC, OAuth-based authentication, relying parties, providers, conformance testing and interoperability",
-    "url": "https://openid.net/certification/how-to-certify-your-implementation/",
+    "provider": "Delinea Security Academy",
+    "title": "Delinea Certification Program",
+    "level": "Associate to consultant",
+    "focus": "PAM product administration, implementation, troubleshooting, configuration, integrations and security best practices",
+    "url": "https://delinea.com/training/certification-program",
     "sponsored": false
   },
   {
     "provider": "Okta Developer",
-    "title": "Authorization implementation guides",
-    "level": "Intermediate",
-    "focus": "OAuth 2.0, OpenID Connect, authorization servers, grant types, scopes, consent and API access management",
-    "url": "https://developer.okta.com/docs/guides/authorization/",
+    "title": "Sign users in through your web app",
+    "level": "Beginner to intermediate",
+    "focus": "Customer authentication, Okta Identity Engine, sign-in flows, sessions, authentication policies and user management",
+    "url": "https://developer.okta.com/docs/journeys/OCI-web-sign-in/main/",
     "sponsored": false
   },
   {
-    "provider": "SailPoint",
-    "title": "Identity University role-based and product-based training paths",
-    "level": "Beginner to advanced",
-    "focus": "IGA, identity security administration, engineering, IdentityIQ, Identity Security Cloud and identity security leadership",
-    "url": "https://www.sailpoint.com/university",
+    "provider": "Okta Developer",
+    "title": "Manage user access with Terraform",
+    "level": "Intermediate",
+    "focus": "Infrastructure-as-code for identity, passwordless authentication, MFA, Okta policies and authorization controls",
+    "url": "https://developer.okta.com/docs/guides/terraform-manage-user-access/main/",
+    "sponsored": false
+  },
+  {
+    "provider": "OpenID Foundation",
+    "title": "How OpenID Connect Works",
+    "level": "Beginner to intermediate",
+    "focus": "OIDC, OAuth 2.0, identity tokens, access tokens, authorization servers, relying parties and federated authentication",
+    "url": "https://openid.net/developers/how-connect-works/",
+    "sponsored": false
+  },
+  {
+    "provider": "FIDO Alliance",
+    "title": "Enterprise Passkeys: What Works, What Doesn\u2019t, and How to Roll Them Out",
+    "level": "Intermediate",
+    "focus": "Enterprise passkey deployment, enrollment, recovery, legacy applications, audit requirements, rollout strategy and adoption",
+    "url": "https://fidoalliance.org/fido-webinar-enterprise-passkeys-what-works-what-doesnt-and-how-to-roll-them-out/",
+    "sponsored": false
+  },
+  {
+    "provider": "FIDO Alliance",
+    "title": "UX Guidelines for Passkey Creation and Sign-ins",
+    "level": "Beginner to intermediate",
+    "focus": "Passkey user experience, enrollment, sign-in, recovery, device-bound and synced credentials, and adoption design",
+    "url": "https://fidoalliance.org/wp-content/uploads/2023/05/FIDO-Alliance-UX-Guidelines-for-Passkey-Creation-and-Sign-ins.pdf",
     "sponsored": false
   }
 ]
