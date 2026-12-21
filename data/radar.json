@@ -139,21 +139,38 @@
     "score": 96
   },
   {
+    "firstSeenAt": "2026-12-20T23:11:03.790111-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "f8a0296c5907b2a0",
+    "date": "2026-12-18",
+    "source": "AWS Security Blog",
+    "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
+    "url": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+    "tags": [
+      "NHI",
+      "AI-agent-authorization",
+      "ITDR",
+      "AWS"
+    ],
+    "note": "Explains how agentic offensive frameworks abuse exposed IAM keys, IMDS credential theft and over-permissioned cloud resources, with concrete AWS hunting and containment guidance.",
+    "score": 96
+  },
+  {
     "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
     "publishedDate": "2026-12-18",
     "id": "fee59928ce3bfe13",
     "date": "2026-12-18",
-    "source": "IETF",
+    "source": "IETF OAuth Working Group",
     "title": "OAuth Actor Profile for Delegation",
     "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/",
     "tags": [
       "OAuth",
-      "AI agents",
-      "Authorization",
-      "NHI"
+      "AI-agent-authorization",
+      "NHI",
+      "Token-security"
     ],
-    "note": "New OAuth working-group draft standardizes explicit actor identity and delegation-chain handling so resource servers can authorize both the subject and the actor, rather than inferring delegation from client_id alone. (datatracker.ietf.org",
-    "score": 94
+    "note": "New working-group draft standardizes how OAuth tokens represent delegated actors and delegation chains, directly relevant to preventing confused-deputy and agent-authorization failures.",
+    "score": 95
   },
   {
     "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
@@ -191,6 +208,23 @@
     "score": 92
   },
   {
+    "firstSeenAt": "2026-12-20T23:11:03.790111-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "f533124d8035621c",
+    "date": "2026-12-18",
+    "source": "Auth0",
+    "title": "Add Human Approval to AI Agents with Auth0 CIBA",
+    "url": "https://auth0.com/blog/add-human-approval-ai-agents-ciba/",
+    "tags": [
+      "OAuth",
+      "AI-agent-authorization",
+      "CIAM",
+      "Authorization"
+    ],
+    "note": "Provides a practical CIBA pattern for binding human approval to destructive agent actions while highlighting scope, token lifetime, replay and approval-binding pitfalls.",
+    "score": 91
+  },
+  {
     "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
     "publishedDate": "2026-12-18",
     "id": "7df29f131ed70119",
@@ -206,6 +240,22 @@
     ],
     "note": "CrowdStrike demonstrates tracing suspicious AI-agent activity from user prompts through tools, skills, MCP servers, processes and credential-theft detections.",
     "score": 88
+  },
+  {
+    "firstSeenAt": "2026-12-20T23:11:03.790111-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "80944e86e4239b54",
+    "date": "2026-12-18",
+    "source": "BleepingComputer",
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "tags": [
+      "Secrets-management",
+      "Session-security",
+      "Browser-security"
+    ],
+    "note": "Research reporting shows how browser-extension autofill behavior could leak account identifiers and payment-card fragments from an unlocked password vault through a site-observable side channel.",
+    "score": 84
   },
   {
     "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
@@ -284,14 +334,30 @@
     "title": "November 2026 security incident: Root cause and remediation",
     "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
     "tags": [
-      "Incident",
-      "Compromised credentials",
-      "GitHub",
+      "Compromised-credentials",
+      "Secrets-management",
       "CI/CD",
-      "Secrets"
+      "NHI"
     ],
-    "note": "1Password\u2019s root-cause disclosure identifies a stolen GitHub CLI OAuth token, permissive release controls and inadequate endpoint isolation as contributors to malicious code reaching production and accessing customer metadata. (1password.com",
-    "score": 98
+    "note": "Primary incident disclosure traces a stolen GitHub token from a fraudulent interview through source access and malicious production deployment, exposing failures in endpoint, release and CI privilege controls.",
+    "score": 99
+  },
+  {
+    "firstSeenAt": "2026-12-20T14:53:10.218831-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "77d7a57c301e045c",
+    "date": "2026-12-17",
+    "source": "CVE Program",
+    "title": "CVE-2026-133146: Privilege Escalation through Self-Service Registration in PingAM and ForgeOps Platform deployments",
+    "url": "https://www.cve.org/CVERecord?id=CVE-2026-133146",
+    "tags": [
+      "Ping-Identity",
+      "IAM",
+      "Privilege-escalation",
+      "ITDR"
+    ],
+    "note": "Ping's CVE record describes active exploitation of exposed top-level self-registration that allows reserved-identity collisions and temporary elevated access in PingAM and ForgeOps deployments.",
+    "score": 99
   },
   {
     "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
@@ -363,22 +429,21 @@
     "score": 98
   },
   {
-    "firstSeenAt": "2026-12-20T14:53:10.218831-07:00",
+    "firstSeenAt": "2026-12-20T23:11:03.790111-07:00",
     "publishedDate": "2026-12-17",
-    "id": "77d7a57c301e045c",
+    "id": "f13a86b711441ca9",
     "date": "2026-12-17",
-    "source": "CVE.org",
-    "title": "CVE-2026-133146: Privilege Escalation through Self-Service Registration in PingAM and ForgeOps Platform deployments",
-    "url": "https://www.cve.org/CVERecord?id=CVE-2026-133146",
+    "source": "Octopus Deploy",
+    "title": "Security Advisory 2026-33",
+    "url": "https://advisories.octopus.com/post/2026/sa2026-33/",
     "tags": [
-      "Ping Identity",
-      "IAM",
-      "Privilege escalation",
-      "Authentication",
-      "CISA KEV"
+      "OIDC",
+      "Federation",
+      "Account-linking",
+      "Service-accounts"
     ],
-    "note": "A newly published and actively exploited PingAM flaw lets unauthenticated users register names colliding with reserved identities and obtain temporary unintended elevated access in exposed self-hosted deployments. (cve.org",
-    "score": 97
+    "note": "Discloses an OIDC account-takeover flaw where attacker-controlled claims could match unrelated users, including inactive users and service accounts, and inherit their permissions.",
+    "score": 98
   },
   {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
@@ -537,6 +602,23 @@
     "score": 90
   },
   {
+    "firstSeenAt": "2026-12-20T23:11:03.790111-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "b041aeca0c9b783f",
+    "date": "2026-12-17",
+    "source": "Palo Alto Networks",
+    "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+    "url": "https://www2.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise",
+    "tags": [
+      "NHI",
+      "AI-agent-authorization",
+      "ITDR",
+      "Market"
+    ],
+    "note": "Material platform move that combines agent discovery, identity lineage and non-human credential governance with Palo Alto Networks' Prisma AIRS and Idira strategy.",
+    "score": 88
+  },
+  {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
     "publishedDate": "2026-12-16",
     "id": "0dca4f8a1beea1a8",
@@ -599,14 +681,14 @@
     "title": "Agentic attacks target overprivileged clients, insecure OAuth grants",
     "url": "https://www.okta.com/blog/threat-intelligence/agentic-attacks-target/",
     "tags": [
+      "Okta",
       "Auth0",
       "OAuth",
-      "AI Agents",
-      "CIAM",
-      "Authorization"
+      "Token-security",
+      "AI-agent-authorization"
     ],
-    "note": "Okta details agentic reconnaissance and tenant compromise enabled by Auth0 Implicit Grant, client-credentials misuse, front-channel Management API access and overly broad scopes.",
-    "score": 98
+    "note": "Detailed threat research documents agent-assisted reconnaissance against Auth0 tenants, compromised client credentials, excessive Management API scopes and insecure OAuth configuration paths.",
+    "score": 97
   },
   {
     "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
@@ -815,6 +897,23 @@
     "score": 84
   },
   {
+    "firstSeenAt": "2026-12-18T22:40:06.672323-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "188683a13bbdffb1",
+    "date": "2026-12-15",
+    "source": "Red Hat",
+    "title": "CVE-2026-127227",
+    "url": "https://access.redhat.com/security/cve/cve-2026-127227",
+    "tags": [
+      "Keycloak",
+      "Federation",
+      "MFA-bypass",
+      "Authentication"
+    ],
+    "note": "Critical Keycloak identity-brokering flaw lets a valid brokered account manipulate session state and authenticate as arbitrary local users, including realm administrators, without the victim's password or MFA.",
+    "score": 100
+  },
+  {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
     "publishedDate": "2026-12-15",
     "id": "5ba57fb4012e04d1",
@@ -883,23 +982,6 @@
       "secrets"
     ],
     "note": "The HCP Terraform incident is a useful case study in CI compromise, exposed automation credentials and the residual trust risk of cloud roles accepting workload-identity tokens.",
-    "score": 97
-  },
-  {
-    "firstSeenAt": "2026-12-18T22:40:06.672323-07:00",
-    "publishedDate": "2026-12-15",
-    "id": "188683a13bbdffb1",
-    "date": "2026-12-15",
-    "source": "Red Hat",
-    "title": "CVE-2026-127227",
-    "url": "https://access.redhat.com/security/cve/cve-2026-127227",
-    "tags": [
-      "IAM",
-      "Federation",
-      "Authentication Bypass",
-      "Keycloak"
-    ],
-    "note": "Red Hat\u2019s primary advisory explains how reusable post-broker authentication state can enable account takeover and administrator impersonation in affected Keycloak deployments.",
     "score": 97
   },
   {
@@ -3386,94 +3468,5 @@
     ],
     "note": "Proofpoint\u2019s proof-of-concept shows how malicious Microsoft Entra agent blueprints and consent links could create persistent agent identities with inherited permissions; no in-the-wild activity was identified.",
     "score": 96
-  },
-  {
-    "firstSeenAt": "2026-10-27T06:37:04.645277-06:00",
-    "publishedDate": "2026-11-09",
-    "id": "191d36f8251c2863",
-    "date": "2026-11-09",
-    "source": "Huntress",
-    "title": "AI, Scripts, Operator: Inside the ConnectWise Attack",
-    "url": "https://www.huntress.com/blog/connectwise-attack-ai",
-    "tags": [
-      "M365",
-      "Entra",
-      "OAuth",
-      "NHI",
-      "ITDR",
-      "AI agents"
-    ],
-    "note": "Huntress adds independent telemetry to the ConnectWise downstream-tenant incident, showing scripted enumeration, privilege changes, credential additions, retry behavior, and why defenders should detect actions rather than presumed AI fingerprints. (huntress.com",
-    "score": 95
-  },
-  {
-    "firstSeenAt": "2026-11-10T12:58:02.200618-07:00",
-    "publishedDate": "2026-11-09",
-    "id": "2895b47e9d2f96a9",
-    "date": "2026-11-09",
-    "source": "NEAR AI",
-    "title": "Security Incident Report: SGLang Vulnerability",
-    "url": "https://near.ai/blog/security-incident-report-sglang-vulnerability",
-    "tags": [
-      "NHI",
-      "AI-Agent Authorization",
-      "Secrets",
-      "Session Security",
-      "Incident Response"
-    ],
-    "note": "An SGLang RCE reached internal systems, exposed two customer API keys and data from legacy agents, and prompted revocation of sessions, administrative credentials and agent tokens.",
-    "score": 93
-  },
-  {
-    "firstSeenAt": "2026-11-11T00:00:07.438931-07:00",
-    "publishedDate": "2026-11-09",
-    "id": "8d206c962ee8a1f7",
-    "date": "2026-11-09",
-    "source": "N-able / BleepingComputer",
-    "title": "N-able takes cloud platform offline after 30+ zero-days published",
-    "url": "https://www.bleepingcomputer.com/news/security/n-able-takes-cloud-platform-offline-after-30-plus-zero-days-published/",
-    "tags": [
-      "PAM",
-      "ITDR",
-      "Incident",
-      "Service Accounts"
-    ],
-    "note": "The disclosed N-central chains could create attacker-controlled administrator accounts, expose credentials and enable full management-server takeover.",
-    "score": 92
-  },
-  {
-    "firstSeenAt": "2026-11-10T12:58:02.200618-07:00",
-    "publishedDate": "2026-11-09",
-    "id": "d654e2a125c179fc",
-    "date": "2026-11-09",
-    "source": "Fireworks AI",
-    "title": "Update on October 2026 security incident",
-    "url": "https://fireworks.ai/security/bulletins/october-2026-security-incident-update",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "Supply Chain",
-      "AI",
-      "Incident"
-    ],
-    "note": "Fireworks expands its disclosure of an October cloud-provider compromise affecting stored secrets, customer datasets, model material, and LLM-jacking activity.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-12T00:38:51.756397-07:00",
-    "publishedDate": "2026-11-09",
-    "id": "b535061e31173c75",
-    "date": "2026-11-09",
-    "source": "The Register",
-    "title": "Portal breach at Germany's top university exposes every registered user's password",
-    "url": "https://www.theregister.com/cyber-crime/2026/11/09/portal-breach-at-germanys-top-university-exposes-every-registered-users-password/5308380",
-    "tags": [
-      "IAM",
-      "MFA",
-      "Credential Theft",
-      "Offboarding"
-    ],
-    "note": "Technical University of Munich reported stolen portal passwords, including an administrator credential used in a follow-on attack; accounts with MFA were protected.",
-    "score": 91
   }
 ]
