@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-12-21-morning-brief",
+    "date": "2026-12-21",
+    "coverageDate": "2026-12-20",
+    "edition": "MORNING EDITION // 2026.12.21",
+    "title": "Keycloak Account-Takeover Risk Emerges",
+    "dek": "Highlights from 2026-12-20. A critical Keycloak identity-brokering flaw was reported as potentially exploited, with public exploit code and high-impact account-hijacking consequences.",
+    "tags": [
+      "IAM",
+      "Authentication",
+      "SSO",
+      "ITDR"
+    ],
+    "readTime": "3 min",
+    "featured": true,
+    "generatedBy": "OpenAI gpt-5.6-luna + web search",
+    "disclosure": "AI-generated morning recap of articles published on 2026-12-20, verified against linked sources. Edition dated 2026-12-21; coverage uses America/Denver. Verify material details at the source.",
+    "stories": [
+      {
+        "kicker": "Threat",
+        "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+        "summary": "BleepingComputer reported on December 20 that CVE-2026-127227 can let an attacker with a valid brokered identity-provider account impersonate local Keycloak users\u2014including realm administrators\u2014without the victim\u2019s password or MFA. Public proof-of-concept code is available, while incident responders are investigating suspected attacks; logging limitations mean exploitation has not been conclusively established.",
+        "why": "Organizations using Keycloak external identity brokering should prioritize the vendor fixes, inventory affected versions and review broker-login and administrative activity. Treat the issue as an authentication-boundary failure, not merely an SSO bug: a compromised realm administrator could alter users, authentication settings and permissions across connected applications.",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+        "confidence": "Independent reporting",
+        "published_date": "2026-12-20",
+        "aiGenerated": true
+      }
+    ]
+  },
+  {
     "id": "2026-12-18-morning-brief",
     "date": "2026-12-18",
     "coverageDate": "2026-12-17",
@@ -14,7 +45,7 @@
       "AI-agent identity"
     ],
     "readTime": "5 min",
-    "featured": true,
+    "featured": false,
     "generatedBy": "OpenAI gpt-5.6-luna + web search",
     "disclosure": "AI-generated morning recap of articles published on 2026-12-17, verified against linked sources. Edition dated 2026-12-18; coverage uses America/Denver. Verify material details at the source.",
     "stories": [
