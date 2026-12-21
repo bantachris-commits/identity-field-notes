@@ -1,5 +1,23 @@
 [
   {
+    "firstSeenAt": "2026-12-21T09:04:12.732721-07:00",
+    "publishedDate": "2026-12-20",
+    "id": "922b219737d5c516",
+    "date": "2026-12-20",
+    "source": "BleepingComputer",
+    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "tags": [
+      "IAM",
+      "SSO",
+      "Authentication",
+      "MFA bypass",
+      "ITDR"
+    ],
+    "note": "CVE-2026-127227 enables account and realm-admin impersonation through external identity brokering without the victim\u2019s password or MFA, with public exploit code and suspected active attacks reported.",
+    "score": 98
+  },
+  {
     "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
     "publishedDate": "2026-12-19",
     "id": "618033dc33dbe8dc",
@@ -242,6 +260,23 @@
     "score": 88
   },
   {
+    "firstSeenAt": "2026-12-21T09:04:12.732721-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "60b46f7211f3f062",
+    "date": "2026-12-18",
+    "source": "California Attorney General filing / Coinbase",
+    "title": "Coinbase customer notification regarding Au10tix identity-verification incident",
+    "url": "https://oag.ca.gov/system/files/Cover%20Letter%20Attachment%20and%20U.S.%20Individual%20Notice%20Letter%20%28combined%29_0.pdf",
+    "tags": [
+      "Identity verification",
+      "Third-party risk",
+      "Vendor access",
+      "Account abuse"
+    ],
+    "note": "Primary breach notice identifies exploitation of a vulnerability in an identity-verification provider\u2019s systems and exposure of names, government-ID details, and links to ID and selfie images.",
+    "score": 88
+  },
+  {
     "firstSeenAt": "2026-12-20T23:11:03.790111-07:00",
     "publishedDate": "2026-12-18",
     "id": "80944e86e4239b54",
@@ -323,23 +358,6 @@
       "MFA-bypass"
     ],
     "note": "CVE-2026-127227 enables authentication bypass and impersonation of local users, including realm administrators, in affected Keycloak external-identity-broker deployments.",
-    "score": 99
-  },
-  {
-    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
-    "publishedDate": "2026-12-17",
-    "id": "b37218f7dddbfc57",
-    "date": "2026-12-17",
-    "source": "1Password",
-    "title": "November 2026 security incident: Root cause and remediation",
-    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
-    "tags": [
-      "Compromised-credentials",
-      "Secrets-management",
-      "CI/CD",
-      "NHI"
-    ],
-    "note": "Primary incident disclosure traces a stolen GitHub token from a fraudulent interview through source access and malicious production deployment, exposing failures in endpoint, release and CI privilege controls.",
     "score": 99
   },
   {
@@ -481,6 +499,24 @@
     "score": 96
   },
   {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "b37218f7dddbfc57",
+    "date": "2026-12-17",
+    "source": "1Password",
+    "title": "November 2026 security incident: Root cause and remediation",
+    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+    "tags": [
+      "NHI",
+      "OAuth",
+      "Secrets",
+      "CI/CD",
+      "Supply chain"
+    ],
+    "note": "A stolen GitHub CLI OAuth token enabled source-code access, secret exposure, malicious release tagging, and deployment of code that exfiltrated customer account records.",
+    "score": 95
+  },
+  {
     "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
     "publishedDate": "2026-12-17",
     "id": "e28e7562841f092c",
@@ -619,25 +655,6 @@
     "score": 88
   },
   {
-    "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
-    "publishedDate": "2026-12-16",
-    "id": "0dca4f8a1beea1a8",
-    "date": "2026-12-16",
-    "source": "Redis",
-    "title": "Security Incident: Update on Redis development systems and software releases",
-    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-    "tags": [
-      "Incident",
-      "NHI",
-      "Secrets",
-      "CI/CD",
-      "Cloud credentials",
-      "Supply chain"
-    ],
-    "note": "Redis reports that a compromised access key and GitHub tokens enabled secret-dumping workflows, exposure of CI credentials and retrieval of 8.4 MB from backups belonging to 26 entry-level databases. (redis.io",
-    "score": 99
-  },
-  {
     "firstSeenAt": "2026-12-20T14:53:10.218831-07:00",
     "publishedDate": "2026-12-16",
     "id": "dfdd22e584bcb5c4",
@@ -671,24 +688,6 @@
     ],
     "note": "Onapsis reports active exploitation of a critical unauthenticated SAML flaw that allows forged assertions and login as SAP superuser accounts such as SAP* and DDIC.",
     "score": 98
-  },
-  {
-    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
-    "publishedDate": "2026-12-16",
-    "id": "4638eb13de326db4",
-    "date": "2026-12-16",
-    "source": "Okta Threat Intelligence",
-    "title": "Agentic attacks target overprivileged clients, insecure OAuth grants",
-    "url": "https://www.okta.com/blog/threat-intelligence/agentic-attacks-target/",
-    "tags": [
-      "Okta",
-      "Auth0",
-      "OAuth",
-      "Token-security",
-      "AI-agent-authorization"
-    ],
-    "note": "Detailed threat research documents agent-assisted reconnaissance against Auth0 tenants, compromised client credentials, excessive Management API scopes and insecure OAuth configuration paths.",
-    "score": 97
   },
   {
     "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
@@ -743,6 +742,24 @@
     "score": 95
   },
   {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "4638eb13de326db4",
+    "date": "2026-12-16",
+    "source": "Okta Threat Intelligence",
+    "title": "Agentic attacks target overprivileged clients, insecure OAuth grants",
+    "url": "https://www.okta.com/blog/threat-intelligence/agentic-attacks-target/",
+    "tags": [
+      "OAuth",
+      "AI-agent authorization",
+      "Auth0",
+      "Excessive privilege",
+      "NHI"
+    ],
+    "note": "Analyzes reconnaissance and tenant compromise involving AI-agent-style automation, deprecated OAuth flows, client-credential misuse, and broadly scoped Management API access.",
+    "score": 94
+  },
+  {
     "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
     "publishedDate": "2026-12-16",
     "id": "d2c7303c64f6d5e0",
@@ -794,6 +811,24 @@
     ],
     "note": "This new Proposed Standard addresses cross-domain identity and authorization chaining through OAuth token exchange, with direct implications for delegated access and agent-to-service trust.",
     "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "0dca4f8a1beea1a8",
+    "date": "2026-12-16",
+    "source": "Redis",
+    "title": "Security Incident: Update on Redis development systems and software releases",
+    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "CI/CD",
+      "Machine identity",
+      "Supply chain"
+    ],
+    "note": "Compromised access keys and GitHub tokens let an attacker run credential-exposing workflows across Redis development systems, exposing limited credentials and customer backup data.",
+    "score": 93
   },
   {
     "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
@@ -1148,13 +1183,12 @@
     "tags": [
       "ITDR",
       "MFA bypass",
-      "AiTM",
       "Session theft",
       "Microsoft Entra",
       "OAuth"
     ],
-    "note": "Huntress documents more than 2,890 successful logins across 286 identities, with an adversary-in-the-middle kit relaying MFA and registering an attacker-controlled TOTP authenticator within about 18 seconds. (huntress.com",
-    "score": 100
+    "note": "Documents an AiTM kit that relays Microsoft authentication, bypasses conventional MFA, and automatically registers an attacker-controlled authenticator within seconds of takeover.",
+    "score": 96
   },
   {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
@@ -3431,42 +3465,5 @@
     ],
     "note": "A threat actor used compromised credentials from Qubole\u2019s AWS account to assume customer integration roles, access secrets and S3 data, and exploit stale vendor trust relationships.",
     "score": 99
-  },
-  {
-    "firstSeenAt": "2026-11-12T13:21:51.673117-07:00",
-    "publishedDate": "2026-11-09",
-    "id": "8d77c71f2d72a331",
-    "date": "2026-11-09",
-    "source": "Wiz / The Register",
-    "title": "Attackers backdoor trusted AWS integrations to steal secrets",
-    "url": "https://www.theregister.com/security/2026/11/09/attackers_backdoor_trusted_aws_integrations_to_steal_secrets/5308553",
-    "tags": [
-      "AWS IAM",
-      "NHI",
-      "Secrets",
-      "OAuth",
-      "Cloud IAM",
-      "Incident"
-    ],
-    "note": "This supply-chain campaign abused Qubole cross-account IAM trust to assume customer roles, harvest secrets, and pivot into Entra and Okta credentials and OAuth tokens.",
-    "score": 97
-  },
-  {
-    "firstSeenAt": "2026-11-10T00:40:53.061166-07:00",
-    "publishedDate": "2026-11-09",
-    "id": "0082aba371822002",
-    "date": "2026-11-09",
-    "source": "Proofpoint",
-    "title": "BluePhishing: Initial Access via Third-Party Agent Blueprint Consent",
-    "url": "https://www.proofpoint.com/us/blog/threat-insight/BluePhishing-Initial-Access-via-Third-Party-Agent-Blueprint-Consent",
-    "tags": [
-      "Entra",
-      "OAuth",
-      "AI Agents",
-      "Authorization",
-      "ITDR"
-    ],
-    "note": "Proofpoint\u2019s proof-of-concept shows how malicious Microsoft Entra agent blueprints and consent links could create persistent agent identities with inherited permissions; no in-the-wild activity was identified.",
-    "score": 96
   }
 ]
