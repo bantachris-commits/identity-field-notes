@@ -1,5 +1,42 @@
 [
   {
+    "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "dfc95b7439e7db3d",
+    "date": "2026-12-21",
+    "source": "The Hacker News",
+    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+    "tags": [
+      "IAM",
+      "NHI",
+      "Microsoft Entra",
+      "OAuth",
+      "service-accounts",
+      "incident-response"
+    ],
+    "note": "A material SaaS incident involved stolen integration credentials being used as Entra applications to authenticate without user passwords or MFA and query Microsoft Graph.",
+    "score": 99
+  },
+  {
+    "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "c8ae1a7c1845fea9",
+    "date": "2026-12-21",
+    "source": "Okta Threat Intelligence",
+    "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
+    "url": "https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/",
+    "tags": [
+      "ITDR",
+      "NHI",
+      "AI-agent-authorization",
+      "OAuth",
+      "PAM"
+    ],
+    "note": "Okta details an active threat cluster using agentic offensive frameworks, including ARTEX, to target organizations and identity-connected infrastructure at machine speed.",
+    "score": 94
+  },
+  {
     "firstSeenAt": "2026-12-21T09:04:12.732721-07:00",
     "publishedDate": "2026-12-20",
     "id": "922b219737d5c516",
@@ -10,11 +47,11 @@
     "tags": [
       "IAM",
       "SSO",
-      "Authentication",
-      "MFA bypass",
-      "ITDR"
+      "MFA-bypass",
+      "federation",
+      "account-takeover"
     ],
-    "note": "CVE-2026-127227 enables account and realm-admin impersonation through external identity brokering without the victim\u2019s password or MFA, with public exploit code and suspected active attacks reported.",
+    "note": "CVE-2026-127227 can let an attacker with a brokered account impersonate local users, including realm administrators, without the victim's password or MFA.",
     "score": 98
   },
   {
@@ -243,6 +280,24 @@
     "score": 91
   },
   {
+    "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "d29496329c0c89a1",
+    "date": "2026-12-18",
+    "source": "LastPass",
+    "title": "Spotted, Traced, Shut Down: Inside LastPass's Response to the LimoLane Phishing Campaign",
+    "url": "https://blog.lastpass.com/posts/limolane-phishing-campaign",
+    "tags": [
+      "MFA-bypass",
+      "passkeys",
+      "session-theft",
+      "phishing",
+      "credential-theft"
+    ],
+    "note": "LastPass documents a live adversary-in-the-middle campaign relaying master passwords and one-time codes in real time, while noting that FIDO2/WebAuthn resists this attack pattern.",
+    "score": 91
+  },
+  {
     "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
     "publishedDate": "2026-12-18",
     "id": "7df29f131ed70119",
@@ -325,6 +380,24 @@
     ],
     "note": "Google Cloud examines how autonomous security agents and MCP change SOC architecture, including where identity-drift, lateral-movement and cross-cloud authorization decisions should be enforced.",
     "score": 80
+  },
+  {
+    "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "21872495648c2be0",
+    "date": "2026-12-18",
+    "source": "Microsoft Entra Blog",
+    "title": "Holiday how-to, Part 1: Cut access sprawl by automating least privilege with Microsoft Entra Suite",
+    "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/holiday-how-to-part-1-cut-access-sprawl-by-automating-least-privilege-with-micro/4581978",
+    "tags": [
+      "IGA",
+      "Microsoft Entra",
+      "JIT",
+      "lifecycle-management",
+      "offboarding"
+    ],
+    "note": "The update shows Microsoft combining mover workflows, time-bound access packages, identity verification and recurring reviews to reduce stale and excessive access.",
+    "score": 78
   },
   {
     "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
@@ -430,23 +503,6 @@
     "score": 98
   },
   {
-    "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
-    "publishedDate": "2026-12-17",
-    "id": "84af5212a824d861",
-    "date": "2026-12-17",
-    "source": "CERT-EU",
-    "title": "Critical Vulnerability in Keycloak",
-    "url": "https://cert.europa.eu/publications/security-advisories/2026-029/",
-    "tags": [
-      "IAM",
-      "SSO",
-      "Federation",
-      "Authentication"
-    ],
-    "note": "CVE-2026-127227 enables an authenticated brokered user to impersonate local users, including realm administrators, through an external identity-brokering session flaw.",
-    "score": 98
-  },
-  {
     "firstSeenAt": "2026-12-20T23:11:03.790111-07:00",
     "publishedDate": "2026-12-17",
     "id": "f13a86b711441ca9",
@@ -462,6 +518,24 @@
     ],
     "note": "Discloses an OIDC account-takeover flaw where attacker-controlled claims could match unrelated users, including inactive users and service accounts, and inherit their permissions.",
     "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "f416f2a30c5e8635",
+    "date": "2026-12-17",
+    "source": "Ping Identity",
+    "title": "Privilege Escalation through Self-Service Registration in PingAM and ForgeOps Platform deployments",
+    "url": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments",
+    "tags": [
+      "IAM",
+      "authorization-failure",
+      "account-takeover",
+      "PingAM",
+      "KEV"
+    ],
+    "note": "This advisory addresses a CISA-listed actively exploited flaw allowing unauthenticated attackers in specific configurations to register reserved identities and gain elevated access.",
+    "score": 97
   },
   {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
@@ -497,6 +571,24 @@
     ],
     "note": "AWS CODA introduces customer-approved, expiring cross-account delegation with short-lived credentials, permissions boundaries and operator attribution in CloudTrail.",
     "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "cbd04cbdec8b71bb",
+    "date": "2026-12-17",
+    "source": "CERT-EU",
+    "title": "Security Advisory 2026-029: Critical Vulnerability in Keycloak",
+    "url": "https://cert.europa.eu/publications/security-advisories/2026-029",
+    "tags": [
+      "IAM",
+      "federation",
+      "authentication-bypass",
+      "MFA-bypass",
+      "Keycloak"
+    ],
+    "note": "CERT-EU provides authoritative technical and affected-version guidance for the Keycloak identity-brokering flaw and recommends immediate updating.",
+    "score": 95
   },
   {
     "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
@@ -1225,23 +1317,6 @@
     "score": 93
   },
   {
-    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
-    "publishedDate": "2026-12-14",
-    "id": "65627b1c58685ac6",
-    "date": "2026-12-14",
-    "source": "FIDO Alliance",
-    "title": "Why Passkeys Remain Essential as Cryptography Evolves",
-    "url": "https://fidoalliance.org/why-passkeys-remain-essential-as-cryptography-evolves/",
-    "tags": [
-      "FIDO",
-      "Passkeys",
-      "Cryptographic agility",
-      "Authentication"
-    ],
-    "note": "The FIDO Alliance addresses renewed concern about P-256 and explains why passkey deployments remain sound while recommending algorithm agility and migration planning.",
-    "score": 84
-  },
-  {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
     "publishedDate": "2026-12-14",
     "id": "d654e45c83dd432b",
@@ -1274,6 +1349,23 @@
     ],
     "note": "AWS changed refresh behavior for temporary credentials across major SDKs and tools, which affects failure modes, cached credential use and operational assumptions around workload identity.",
     "score": 82
+  },
+  {
+    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
+    "publishedDate": "2026-12-14",
+    "id": "65627b1c58685ac6",
+    "date": "2026-12-14",
+    "source": "FIDO Alliance",
+    "title": "Why Passkeys Remain Essential as Cryptography Evolves",
+    "url": "https://fidoalliance.org/why-passkeys-remain-essential-as-cryptography-evolves/",
+    "tags": [
+      "passkeys",
+      "FIDO",
+      "cryptographic-agility",
+      "phishing-resistant-MFA"
+    ],
+    "note": "FIDO explains why current passkey deployments are not considered compromised by recent cryptographic concerns and highlights algorithm agility as a design property.",
+    "score": 81
   },
   {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
@@ -3379,91 +3471,5 @@
     ],
     "note": "Proofpoint researchers describe a social-engineering path in which attackers create a malicious agent blueprint and induce victims to approve it through a genuine Microsoft authorization flow.",
     "score": 88
-  },
-  {
-    "firstSeenAt": "2026-11-14T11:26:51.675721-07:00",
-    "publishedDate": "2026-11-10",
-    "id": "7250a1de982ba451",
-    "date": "2026-11-10",
-    "source": "Uber Technologies",
-    "title": "Notice of Security Incident",
-    "url": "https://www.iowaattorneygeneral.gov/media/cms/11102026_Uber_Technologies_Inc_089721E61CBAB.pdf",
-    "tags": [
-      "IAM",
-      "credential abuse",
-      "third-party risk",
-      "cloud IAM",
-      "ITDR"
-    ],
-    "note": "Uber\u2019s regulatory notice identifies a service provider\u2019s compromised internal credentials as the access path to Uber data and notes that valid-credential use bypassed existing alerting.",
-    "score": 86
-  },
-  {
-    "firstSeenAt": "2026-11-11T12:49:38.039217-07:00",
-    "publishedDate": "2026-11-10",
-    "id": "a20959749278512a",
-    "date": "2026-11-10",
-    "source": "Salesforce Help",
-    "title": "Security Change: Direct Login Blocked for SSO Users Who Haven't Registered MFA",
-    "url": "https://help.salesforce.com/s/articleView?id=005465526&language=en_US&type=1",
-    "tags": [
-      "IAM",
-      "MFA",
-      "Federation",
-      "Authentication"
-    ],
-    "note": "Salesforce documents a new control that blocks direct login for users previously authenticated through SSO until they register a Salesforce MFA method, including the operational implications during IdP outages.",
-    "score": 84
-  },
-  {
-    "firstSeenAt": "2026-11-11T12:49:38.039217-07:00",
-    "publishedDate": "2026-11-10",
-    "id": "1aeabc6dc90beaf1",
-    "date": "2026-11-10",
-    "source": "Obsidian Security",
-    "title": "Obsidian Security Announces Industry\u2019s First Context-Aware Runtime Decision Engine to Enforce AI Agent Actions, Across Coding Tools, Gateways and Third-Party Applications",
-    "url": "https://obsidiansecurity.webflow.io/news/context-aware-runtime-decision-engine",
-    "tags": [
-      "AI agents",
-      "Authorization",
-      "ITDR",
-      "Runtime policy"
-    ],
-    "note": "The announcement is a meaningful market move toward centralized, context-aware allow, deny and human-approval decisions for agent actions across applications and coding tools.",
-    "score": 82
-  },
-  {
-    "firstSeenAt": "2026-11-11T00:00:07.438931-07:00",
-    "publishedDate": "2026-11-10",
-    "id": "50eb1dccf495275b",
-    "date": "2026-11-10",
-    "source": "BleepingComputer",
-    "title": "Microsoft November 2026 Patch Tuesday fixes 1,235 flaws, Outlook zero-day",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-2026-patch-tuesday-fixes-1-235-flaws-outlook-zero-day/",
-    "tags": [
-      "Microsoft Entra",
-      "ITDR",
-      "Vulnerability"
-    ],
-    "note": "The release includes a critical Microsoft Entra Device Registration elevation-of-privilege vulnerability, making this month's identity-related patch review especially important.",
-    "score": 78
-  },
-  {
-    "firstSeenAt": "2026-11-10T12:58:02.200618-07:00",
-    "publishedDate": "2026-11-09",
-    "id": "f3f3d2a78cd5b234",
-    "date": "2026-11-09",
-    "source": "Wiz",
-    "title": "Trusted by Default: Qubole Cross-Account Access Abused in the Wild",
-    "url": "https://www.wiz.io/blog/qubole-cross-account-access-abused-in-the-wild",
-    "tags": [
-      "IAM",
-      "AWS",
-      "PAM",
-      "NHI",
-      "Third-Party Risk"
-    ],
-    "note": "A threat actor used compromised credentials from Qubole\u2019s AWS account to assume customer integration roles, access secrets and S3 data, and exploit stale vendor trust relationships.",
-    "score": 99
   }
 ]
