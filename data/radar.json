@@ -19,6 +19,24 @@
     "score": 99
   },
   {
+    "firstSeenAt": "2026-12-22T07:31:25.419042-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "58779bbaf7ae3142",
+    "date": "2026-12-21",
+    "source": "Okta Threat Intelligence / BleepingComputer",
+    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+    "tags": [
+      "ITDR",
+      "OAuth",
+      "MFA",
+      "NHI",
+      "AI-agent-authorization"
+    ],
+    "note": "Okta-linked reporting describes AI-assisted intrusions using privileged credentials, MFA-policy gaps, stolen API/session tokens, new-account persistence, OAuth misconfigurations and MFA-factor resets.",
+    "score": 98
+  },
+  {
     "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
     "publishedDate": "2026-12-21",
     "id": "c8ae1a7c1845fea9",
@@ -37,6 +55,22 @@
     "score": 94
   },
   {
+    "firstSeenAt": "2026-12-22T07:31:25.419042-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "7bc36d9fc6b69f95",
+    "date": "2026-12-21",
+    "source": "BleepingComputer",
+    "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+    "tags": [
+      "Identity-proofing",
+      "Third-party-risk",
+      "Account-takeover"
+    ],
+    "note": "Au10tix disclosed unauthorized access to customer identity-verification records, illustrating the downstream phishing and impersonation risk created by compromise of an identity-data provider.",
+    "score": 72
+  },
+  {
     "firstSeenAt": "2026-12-21T09:04:12.732721-07:00",
     "publishedDate": "2026-12-20",
     "id": "922b219737d5c516",
@@ -46,13 +80,13 @@
     "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
     "tags": [
       "IAM",
-      "SSO",
+      "Federation",
+      "Account-linking",
       "MFA-bypass",
-      "federation",
-      "account-takeover"
+      "SSO"
     ],
-    "note": "CVE-2026-127227 can let an attacker with a brokered account impersonate local users, including realm administrators, without the victim's password or MFA.",
-    "score": 98
+    "note": "CVE-2026-127227 can let an attacker authenticate with their own federated account and be logged in as another user, potentially including administrators, without the victim\u2019s password or MFA.",
+    "score": 99
   },
   {
     "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
@@ -103,24 +137,6 @@
       "Ping Identity"
     ],
     "note": "CVE-2026-133146 is reportedly being exploited to obtain elevated PingAM access by registering usernames that collide with reserved identities in exposed self-service registration.",
-    "score": 99
-  },
-  {
-    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
-    "publishedDate": "2026-12-18",
-    "id": "d188e5713effe4b4",
-    "date": "2026-12-18",
-    "source": "BleepingComputer",
-    "title": "1Password links November security breach to fake job interview",
-    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-    "tags": [
-      "OAuth",
-      "Secrets",
-      "CI/CD",
-      "NHI",
-      "Incident"
-    ],
-    "note": "The root-cause disclosure traces the compromise from malware on a personal device to an SSH pivot, theft of a GitHub CLI OAuth token, CI/CD secrets and GitHub App keys, followed by production deployment.",
     "score": 99
   },
   {
@@ -175,6 +191,24 @@
     ],
     "note": "A stolen GitHub CLI OAuth token, hard-coded AWS service-account key, GitHub App keys and CI/CD permissions enabled source-code tampering and customer-data theft.",
     "score": 97
+  },
+  {
+    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "d188e5713effe4b4",
+    "date": "2026-12-18",
+    "source": "BleepingComputer",
+    "title": "1Password links November security breach to fake job interview",
+    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "tags": [
+      "OAuth",
+      "Secrets",
+      "CI/CD",
+      "Session-token-theft",
+      "NHI"
+    ],
+    "note": "The root-cause analysis traces compromise from malware on a developer\u2019s personal device to an established SSH connection, a stolen GitHub OAuth token, CI/CD secrets, GitHub App keys and production deployment.",
+    "score": 96
   },
   {
     "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
@@ -643,6 +677,24 @@
     "score": 94
   },
   {
+    "firstSeenAt": "2026-12-22T07:31:25.419042-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "2dd4c3192c332eab",
+    "date": "2026-12-17",
+    "source": "BleepingComputer",
+    "title": "Redis suffers security breach exposing customer database backups",
+    "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "tags": [
+      "NHI",
+      "Service-accounts",
+      "Secrets",
+      "Supply-chain",
+      "Cloud-identity"
+    ],
+    "note": "Compromised engineering accounts and GitHub tokens enabled malicious workflows that exposed credentials, accessed customer backups and reached environments containing package-signing material.",
+    "score": 94
+  },
+  {
     "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
     "publishedDate": "2026-12-17",
     "id": "2942773a9b971e14",
@@ -799,6 +851,24 @@
     "score": 96
   },
   {
+    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "cb344490af4fba4b",
+    "date": "2026-12-16",
+    "source": "Okta",
+    "title": "Agentic attacks target overprivileged clients, insecure OAuth grants",
+    "url": "https://www.okta.com/en-nl/blog/threat-intelligence/agentic-attacks-target/",
+    "tags": [
+      "OAuth",
+      "Auth0",
+      "AI-agent-authorization",
+      "Excessive-privilege",
+      "Account-linking"
+    ],
+    "note": "Okta details AI-agent-led reconnaissance and compromise paths involving OAuth Implicit Grant, overbroad Management API scopes, exposed client credentials and unsafe account-management flows.",
+    "score": 96
+  },
+  {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
     "publishedDate": "2026-12-16",
     "id": "8389e07f6de0b05e",
@@ -813,24 +883,6 @@
       "federation"
     ],
     "note": "This proposed standard defines how identity and authorization context can be preserved across multiple OAuth trust domains using token exchange and JWT authorization grants.",
-    "score": 95
-  },
-  {
-    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
-    "publishedDate": "2026-12-16",
-    "id": "cb344490af4fba4b",
-    "date": "2026-12-16",
-    "source": "Okta Threat Intelligence",
-    "title": "Agentic attacks target overprivileged clients, insecure OAuth grants",
-    "url": "https://www.okta.com/en-nl/blog/threat-intelligence/agentic-attacks-target/",
-    "tags": [
-      "Okta",
-      "Auth0",
-      "OAuth",
-      "AI-agent authorization",
-      "Excessive privilege"
-    ],
-    "note": "Okta describes observed Auth0 tenant attacks that combined account registration, implicit grants, client-credentials misuse and broadly scoped Management API access.",
     "score": 95
   },
   {
@@ -1022,6 +1074,24 @@
     ],
     "note": "The Lightning connector brings Active Directory and Entra identity attack paths, Tier 0 classification and over-privileged account findings into Tenable exposure workflows.",
     "score": 84
+  },
+  {
+    "firstSeenAt": "2026-12-22T07:31:25.419042-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "ff5652fa560ccc36",
+    "date": "2026-12-16",
+    "source": "Okta",
+    "title": "Preparing for post-quantum cryptography: Okta\u2019s readiness roadmap",
+    "url": "https://www.okta.com/blog/identity-security/post-quantum-cryptography-readiness/",
+    "tags": [
+      "IAM",
+      "Passkeys",
+      "OAuth",
+      "Tokens",
+      "Cryptography"
+    ],
+    "note": "Okta lays out a 2027 migration plan covering post-quantum key exchange, certificates, passkey-related authentication connections and signatures on OIDC and access tokens.",
+    "score": 78
   },
   {
     "firstSeenAt": "2026-12-18T22:40:06.672323-07:00",
@@ -3403,73 +3473,5 @@
     ],
     "note": "Railway\u2019s detailed postmortem traces customer-secret exposure through filesystem-isolation escape, an overtrusted internal credential, an erroneous OIDC binding and long-lived credentials on an orchestration host.",
     "score": 94
-  },
-  {
-    "firstSeenAt": "2026-11-13T00:09:37.101303-07:00",
-    "publishedDate": "2026-11-10",
-    "id": "4a9230aea75f4a0d",
-    "date": "2026-11-10",
-    "source": "The Record from Recorded Future News",
-    "title": "AI company Fireworks says hackers stole data, billing info during October breaches",
-    "url": "https://therecord.media/ai-company-fireworks-says-hackers-stole-data-in-oct-attacks",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "Cloud IAM",
-      "Incident"
-    ],
-    "note": "Fireworks disclosed breaches involving stolen secrets, compromised credentials, third-party cloud access, development-machine compromise, and unauthorized workloads targeting AI resources.",
-    "score": 93
-  },
-  {
-    "firstSeenAt": "2026-11-13T23:57:00.380507-07:00",
-    "publishedDate": "2026-11-10",
-    "id": "fd37184bf6af8654",
-    "date": "2026-11-10",
-    "source": "SecurityWeek",
-    "title": "Fireworks AI says hackers stole data, billing info during October breaches",
-    "url": "https://www.securityweek.com/fireworks-ai-says-hackers-stole-data-billing-info-during-october-breaches/",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "Cloud IAM",
-      "AI Security"
-    ],
-    "note": "Fireworks\u2019 disclosure describes compromised credentials and a second cloud-provider intrusion that exposed account data, secrets, development systems, and AI-related customer information.",
-    "score": 93
-  },
-  {
-    "firstSeenAt": "2026-11-13T23:57:00.380507-07:00",
-    "publishedDate": "2026-11-10",
-    "id": "3e9d09ac136c2218",
-    "date": "2026-11-10",
-    "source": "Linux Foundation",
-    "title": "Linux Foundation Welcomes Agent Name Service to Bring Verifiable Identity and Discovery to AI Agents",
-    "url": "https://www.linuxfoundation.org/press/linux-foundation-welcomes-agent-name-service-to-bring-verifiable-identity-and-discovery-to-ai-agents",
-    "tags": [
-      "NHI",
-      "AI-Agent Authorization",
-      "Machine Identity",
-      "Standards"
-    ],
-    "note": "Agent Name Service launches as an open, DNS-anchored approach for registering, verifying, versioning, and discovering AI-agent identities across organizational boundaries.",
-    "score": 90
-  },
-  {
-    "firstSeenAt": "2026-11-13T12:58:40.269320-07:00",
-    "publishedDate": "2026-11-10",
-    "id": "71fceeec39fa228b",
-    "date": "2026-11-10",
-    "source": "TechRadar Pro",
-    "title": "New 'BluePhishing' scam sees criminals spoof AI agents to get access to corporate environments",
-    "url": "https://www.techradar.com/pro/security/new-bluephishing-scam-sees-criminals-spoof-ai-agents-to-get-access-to-corporate-environments",
-    "tags": [
-      "AI Agents",
-      "Entra",
-      "Phishing",
-      "Authorization"
-    ],
-    "note": "Proofpoint researchers describe a social-engineering path in which attackers create a malicious agent blueprint and induce victims to approve it through a genuine Microsoft authorization flow.",
-    "score": 88
   }
 ]
