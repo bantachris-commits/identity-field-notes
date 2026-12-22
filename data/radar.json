@@ -19,6 +19,24 @@
     "score": 99
   },
   {
+    "firstSeenAt": "2026-12-22T16:29:47.013016-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "426df9549d682704",
+    "date": "2026-12-21",
+    "source": "CERT-EU",
+    "title": "Critical Vulnerability in Keycloak",
+    "url": "https://www.cert.europa.eu/publications/security-advisories/2026-029",
+    "tags": [
+      "IAM",
+      "authentication bypass",
+      "federation",
+      "account linking",
+      "MFA bypass"
+    ],
+    "note": "CVE-2026-127227 enables attackers with a brokered account to impersonate local Keycloak users, including realm administrators, without the victim\u2019s password or MFA.",
+    "score": 99
+  },
+  {
     "firstSeenAt": "2026-12-22T07:31:25.419042-07:00",
     "publishedDate": "2026-12-21",
     "id": "58779bbaf7ae3142",
@@ -55,6 +73,42 @@
     "score": 94
   },
   {
+    "firstSeenAt": "2026-12-22T16:29:47.013016-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "faeaa0b166e784a1",
+    "date": "2026-12-21",
+    "source": "OpenID Foundation",
+    "title": "Call for participants: next MCP interop event with Gartner",
+    "url": "https://openid.net/call-for-participants-next-mcp-interop-event-with-gartner/",
+    "tags": [
+      "AI-agent authorization",
+      "OAuth",
+      "OpenID",
+      "MCP",
+      "NHI"
+    ],
+    "note": "The next interoperability event will test MCP authorization, Client ID Metadata, Enterprise-Managed Authorization and SPIFFE-based agent identity across implementations.",
+    "score": 91
+  },
+  {
+    "firstSeenAt": "2026-12-22T16:29:47.013016-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "626e19218a682851",
+    "date": "2026-12-21",
+    "source": "Google Cloud",
+    "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+    "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026",
+    "tags": [
+      "NHI",
+      "machine identity",
+      "passkeys",
+      "ITDR",
+      "AI-agent authorization"
+    ],
+    "note": "Google\u2019s CISO distills 2026 incident lessons into identity-focused priorities including phishing-resistant MFA, least privilege, short-lived credentials and governed agent access.",
+    "score": 88
+  },
+  {
     "firstSeenAt": "2026-12-22T07:31:25.419042-07:00",
     "publishedDate": "2026-12-21",
     "id": "7bc36d9fc6b69f95",
@@ -80,13 +134,13 @@
     "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
     "tags": [
       "IAM",
-      "Federation",
-      "Account-linking",
-      "MFA-bypass",
-      "SSO"
+      "ITDR",
+      "authentication bypass",
+      "federation",
+      "account takeover"
     ],
-    "note": "CVE-2026-127227 can let an attacker authenticate with their own federated account and be logged in as another user, potentially including administrators, without the victim\u2019s password or MFA.",
-    "score": 99
+    "note": "Independent reporting adds suspected real-world attack investigations and highlights the visibility limitations complicating confirmation of exploitation.",
+    "score": 96
   },
   {
     "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
@@ -554,6 +608,24 @@
     "score": 98
   },
   {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "b37218f7dddbfc57",
+    "date": "2026-12-17",
+    "source": "1Password",
+    "title": "November 2026 security incident: Root cause and remediation",
+    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+    "tags": [
+      "OAuth",
+      "secrets",
+      "CI/CD",
+      "NHI",
+      "privilege abuse"
+    ],
+    "note": "The vendor\u2019s root-cause disclosure traces a fake-interview compromise to a stolen GitHub CLI OAuth token, unreviewed release tagging, repository secrets and production data access.",
+    "score": 98
+  },
+  {
     "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
     "publishedDate": "2026-12-17",
     "id": "f416f2a30c5e8635",
@@ -625,24 +697,6 @@
     "score": 95
   },
   {
-    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
-    "publishedDate": "2026-12-17",
-    "id": "b37218f7dddbfc57",
-    "date": "2026-12-17",
-    "source": "1Password",
-    "title": "November 2026 security incident: Root cause and remediation",
-    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
-    "tags": [
-      "NHI",
-      "OAuth",
-      "Secrets",
-      "CI/CD",
-      "Supply chain"
-    ],
-    "note": "A stolen GitHub CLI OAuth token enabled source-code access, secret exposure, malicious release tagging, and deployment of code that exfiltrated customer account records.",
-    "score": 95
-  },
-  {
     "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
     "publishedDate": "2026-12-17",
     "id": "e28e7562841f092c",
@@ -693,6 +747,24 @@
     ],
     "note": "Compromised engineering accounts and GitHub tokens enabled malicious workflows that exposed credentials, accessed customer backups and reached environments containing package-signing material.",
     "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "8812c4600810e6a6",
+    "date": "2026-12-17",
+    "source": "HashiCorp",
+    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844",
+    "tags": [
+      "secrets",
+      "CI/CD",
+      "machine identity",
+      "service-account abuse",
+      "supply chain"
+    ],
+    "note": "HashiCorp\u2019s update covers malicious CI activity, exposed automation credentials, potential customer API-token misuse and the controls applied before HCP Terraform restoration.",
+    "score": 93
   },
   {
     "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
@@ -1216,22 +1288,6 @@
     "score": 95
   },
   {
-    "firstSeenAt": "2026-12-16T14:20:57.271187-07:00",
-    "publishedDate": "2026-12-15",
-    "id": "15f252ad828f9b0c",
-    "date": "2026-12-15",
-    "source": "Trend Micro",
-    "title": "\u91cd\u8981 \u304a\u5ba2\u3055\u307e\u60c5\u5831\u306e\u6f0f\u6d29\u306b\u95a2\u3059\u308b\u304a\u77e5\u3089\u305b",
-    "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
-    "tags": [
-      "Incident",
-      "Credentials",
-      "Secrets"
-    ],
-    "note": "Trend Micro disclosed that exploitation of the NemesIIS IIS vulnerability exposed partner-portal names, usernames and login passwords from an affected server, with passwords reset by the company.",
-    "score": 91
-  },
-  {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
     "publishedDate": "2026-12-15",
     "id": "af19ba0e8c96608c",
@@ -1247,6 +1303,23 @@
     ],
     "note": "Attackers exploiting the NemesIIS IIS flaw accessed a Trend Micro Japan resource server and stole partner-portal usernames and passwords, prompting resets and password-reuse warnings.",
     "score": 91
+  },
+  {
+    "firstSeenAt": "2026-12-16T14:20:57.271187-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "15f252ad828f9b0c",
+    "date": "2026-12-15",
+    "source": "Trend Micro",
+    "title": "\u6cd5\u4eba\u5411\u3051\u30d1\u30fc\u30c8\u30ca\u30fc\u30dd\u30fc\u30bf\u30eb\u767b\u9332\u8005\u60c5\u5831\u306e\u6f0f\u6d29\u306b\u95a2\u3059\u308b\u304a\u77e5\u3089\u305b",
+    "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
+    "tags": [
+      "credentials",
+      "secrets",
+      "IIS",
+      "incident response"
+    ],
+    "note": "Trend Micro confirms that exploitation of the NemesIIS IIS vulnerability led to leakage of some partner-portal registrant information, including account credentials.",
+    "score": 90
   },
   {
     "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
@@ -2312,23 +2385,6 @@
       "Account Takeover"
     ],
     "note": "Affected MaxKey images contain a reusable private key that lets unauthenticated attackers forge JWTs and impersonate enabled users, including administrators.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "8812c4600810e6a6",
-    "date": "2026-12-07",
-    "source": "HashiCorp",
-    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
-    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844",
-    "tags": [
-      "NHI",
-      "secrets",
-      "OAuth",
-      "cloud IAM"
-    ],
-    "note": "HashiCorp\u2019s latest update confirms exposure of internal automation credentials and potential malicious use of customer API tokens, making this a useful case study in CI identity containment and token response.",
     "score": 96
   },
   {
@@ -3418,60 +3474,5 @@
     ],
     "note": "Wiz, Sentra and Mandiant traced a supply-chain intrusion through Qubole\u2019s cross-account AWS IAM roles, exposing customer data and harvesting AWS, Entra service-principal and Okta OAuth credentials.",
     "score": 98
-  },
-  {
-    "firstSeenAt": "2026-11-13T00:09:37.101303-07:00",
-    "publishedDate": "2026-11-10",
-    "id": "e7a8a4d2bbbe8652",
-    "date": "2026-11-10",
-    "source": "SecurityWeek",
-    "title": "Over a Dozen Organizations Hit in Qubole Supply Chain Attack",
-    "url": "https://www.securityweek.com/over-a-dozen-organizations-hit-in-qubole-supply-chain-attack/",
-    "tags": [
-      "AWS",
-      "IAM",
-      "NHI",
-      "Secrets",
-      "Incident"
-    ],
-    "note": "Compromised Qubole IAM credentials were used through stale cross-account trust relationships to assume customer roles, harvest secrets, and exfiltrate S3 data.",
-    "score": 98
-  },
-  {
-    "firstSeenAt": "2026-11-12T00:38:51.756397-07:00",
-    "publishedDate": "2026-11-10",
-    "id": "16367edd00b63500",
-    "date": "2026-11-10",
-    "source": "BleepingComputer",
-    "title": "Railway breach leads to $740,000 in fraudulent AI charges",
-    "url": "https://www.bleepingcomputer.com/news/apple/railway-breach-leads-to-740-000-in-fraudulent-ai-charges/",
-    "tags": [
-      "Incident",
-      "Secrets",
-      "OAuth",
-      "Cloud IAM",
-      "AI Security"
-    ],
-    "note": "Railway reported that exploited infrastructure and trust relationships exposed decrypted customer environment variables, linked-account tokens, GitHub OAuth tokens, and AI credentials later used for fraudulent usage.",
-    "score": 95
-  },
-  {
-    "firstSeenAt": "2026-11-10T12:58:02.200618-07:00",
-    "publishedDate": "2026-11-10",
-    "id": "2de8f7597bd112f7",
-    "date": "2026-11-10",
-    "source": "Railway",
-    "title": "Incident Report: October 21st Security Attack",
-    "url": "https://blog.railway.com/p/incident-report-october-security-incident",
-    "tags": [
-      "NHI",
-      "workload identity",
-      "OAuth",
-      "secrets",
-      "token abuse",
-      "cloud IAM"
-    ],
-    "note": "Railway\u2019s detailed postmortem traces customer-secret exposure through filesystem-isolation escape, an overtrusted internal credential, an erroneous OIDC binding and long-lived credentials on an orchestration host.",
-    "score": 94
   }
 ]
