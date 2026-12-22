@@ -1,5 +1,59 @@
 [
   {
+    "id": "2026-12-22-morning-brief",
+    "date": "2026-12-22",
+    "coverageDate": "2026-12-21",
+    "edition": "MORNING EDITION // 2026.12.22",
+    "title": "Identity Recap: Stolen Integrations, Agentic Attacks and KYC Exposure",
+    "dek": "Highlights from 2026-12-21. Yesterday\u2019s strongest identity stories centered on non-human credential abuse, AI-assisted intrusion workflows and the downstream risk of compromised identity-proofing data.",
+    "tags": [
+      "IAM",
+      "PAM",
+      "Machine IAM",
+      "Identity Threat",
+      "Authentication"
+    ],
+    "readTime": "5 min",
+    "featured": true,
+    "generatedBy": "OpenAI gpt-5.6-luna + web search",
+    "disclosure": "AI-generated morning recap of articles published on 2026-12-21, verified against linked sources. Edition dated 2026-12-22; coverage uses America/Denver. Verify material details at the source.",
+    "stories": [
+      {
+        "kicker": "Incident",
+        "title": "Ivanti takes cloud ITSM offline after attackers misuse customer integration credentials",
+        "summary": "Ivanti suspended its hosted ITSM service after attackers accessed credentials that customers had shared for integrations. The stolen application credentials were reportedly used against Microsoft Entra applications and Microsoft Graph, authenticating without user passwords or MFA; Ivanti said the scope of data access remained under investigation. ([thehackernews.com](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html?hl=en_US&utm_source=openai))",
+        "why": "Treat SaaS-held integration secrets as production identity assets, not configuration details. Inventory and rotate application credentials, review Entra service-principal permissions, and hunt for anomalous Graph activity whenever a connected service is compromised.",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+        "confidence": "Multiple sources",
+        "published_date": "2026-12-21",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Threat",
+        "title": "Okta tracks AI-assisted ARTEX attacks against chipmakers, agencies and media organizations",
+        "summary": "Okta Threat Intelligence described an active cluster using agentic offensive frameworks, including ARTEX, against semiconductor, government and media targets. Reported activity included use of privileged credentials and API or session tokens, MFA-policy gaps, OAuth misconfigurations, new-account persistence, and resets of privileged users\u2019 passwords or MFA factors; Okta said attribution to China-aligned interests was not high confidence. ([bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/?utm_source=openai))",
+        "why": "Identity defenses need to assume high-speed, semi-autonomous abuse. Enforce phishing-resistant MFA for privileged access, remove policy exceptions, constrain OAuth grants and service accounts, and alert on rapid account creation, factor resets, token use and privilege changes.",
+        "source": "BleepingComputer; Okta Threat Intelligence",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+        "confidence": "Multiple sources",
+        "published_date": "2026-12-21",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Breach",
+        "title": "Coinbase says vendor breach exposed customer KYC verification records",
+        "summary": "Coinbase disclosed that attackers exploited a vulnerability in identity-verification provider Au10tix and accessed records associated with Coinbase customers. The exposed material reportedly included names, government-ID details, dates of birth, ID-image links and submitted photos; Coinbase said its own systems were not breached and found no evidence that passwords or financial-account credentials were exposed. ([bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/?utm_source=openai))",
+        "why": "Identity-proofing providers are high-value third parties even when they do not hold login credentials. Reduce retained identity data, require strong vendor controls and incident reporting, and prepare targeted anti-impersonation measures for customers whose verification records are exposed.",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+        "confidence": "Independent reporting",
+        "published_date": "2026-12-21",
+        "aiGenerated": true
+      }
+    ]
+  },
+  {
     "id": "2026-12-21-morning-brief",
     "date": "2026-12-21",
     "coverageDate": "2026-12-20",
@@ -13,7 +67,7 @@
       "ITDR"
     ],
     "readTime": "3 min",
-    "featured": true,
+    "featured": false,
     "generatedBy": "OpenAI gpt-5.6-luna + web search",
     "disclosure": "AI-generated morning recap of articles published on 2026-12-20, verified against linked sources. Edition dated 2026-12-21; coverage uses America/Denver. Verify material details at the source.",
     "stories": [
