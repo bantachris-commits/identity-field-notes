@@ -1,21 +1,75 @@
 [
   {
+    "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "a14e1fc9787ae87b",
+    "date": "2026-12-23",
+    "source": "Okta Security",
+    "title": "Shrinking your attack surface for the agentic era",
+    "url": "https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/",
+    "tags": [
+      "IAM",
+      "OAuth",
+      "NHI",
+      "AI-agent authorization",
+      "ITDR"
+    ],
+    "note": "Okta details attack-surface changes driven by observed agentic attacks, including disabling legacy authentication endpoints, hiding OIDC client secrets, and moving integrations away from long-lived SSWS tokens.",
+    "score": 95
+  },
+  {
+    "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "a6dd26e2925d3123",
+    "date": "2026-12-23",
+    "source": "Microsoft Security Blog",
+    "title": "Behind the prompts: What agentic attackers\u2019 own conversations reveal",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+    "tags": [
+      "AI-agent authorization",
+      "ITDR",
+      "threat intelligence",
+      "identity security"
+    ],
+    "note": "Microsoft\u2019s newly published analysis provides practitioner-relevant insight into how agentic offensive frameworks operationalize stolen credentials, reconnaissance, and attack-path decisions at machine speed.",
+    "score": 87
+  },
+  {
     "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
     "publishedDate": "2026-12-22",
     "id": "9a35b8d8d09e3bea",
     "date": "2026-12-22",
-    "source": "Microsoft Security",
+    "source": "Microsoft Security Blog",
     "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
     "tags": [
-      "IAM",
       "Microsoft Entra",
       "NHI",
       "OAuth",
+      "service principals",
+      "credential theft",
+      "AI-agent authorization"
+    ],
+    "note": "A detailed primary account of attackers using stolen Ivanti-held application secrets to authenticate as Entra service principals, add persistence, access Azure credentials, and search Microsoft 365 mailboxes without user MFA.",
+    "score": 100
+  },
+  {
+    "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "a38ffed360e1feb9",
+    "date": "2026-12-22",
+    "source": "BleepingComputer",
+    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/amp/",
+    "tags": [
+      "PAM",
+      "Microsoft Entra",
+      "MFA bypass",
+      "delegated administration",
       "ITDR"
     ],
-    "note": "Primary threat research details abuse of Ivanti-linked Entra application credentials, app-only tokens, added secrets and mailbox access across customer tenants.",
-    "score": 100
+    "note": "Dicker Data reported stolen credentials and Temporary Access Pass abuse that bypassed MFA and enabled delegated administrators to create accounts, assign privileges, and reset passwords across partner tenants.",
+    "score": 99
   },
   {
     "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
@@ -54,6 +108,23 @@
     "score": 96
   },
   {
+    "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "984e03cfdf11150f",
+    "date": "2026-12-22",
+    "source": "TechRadar Pro",
+    "title": "LastPass warns users a dangerous new phishing attack is now targeting master passwords",
+    "url": "https://www.techradar.com/pro/security/lastpass-warns-users-a-dangerous-new-phishing-attack-is-now-targeting-master-passwords",
+    "tags": [
+      "MFA bypass",
+      "passkeys",
+      "credential theft",
+      "session theft"
+    ],
+    "note": "The LimoLane campaign relays LastPass master passwords and MFA codes through convincing feature-themed phishing pages, reinforcing the operational value of phishing-resistant FIDO authentication.",
+    "score": 91
+  },
+  {
     "firstSeenAt": "2026-12-23T07:14:21.668222-07:00",
     "publishedDate": "2026-12-22",
     "id": "8f586e49341d874e",
@@ -68,6 +139,40 @@
     ],
     "note": "The breach involved an API key embedded in a legacy cloud application, a publicly reachable server and theft of an encryption key.",
     "score": 88
+  },
+  {
+    "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "4cc8deea8bee8b47",
+    "date": "2026-12-22",
+    "source": "Agentic AI Foundation",
+    "title": "Evaluating ANS and the Trust Index against NIST's ten agent identity tenets",
+    "url": "https://aaif.io/blog/evaluating-ans-and-the-trust-index-against-nist-s-ten-agent-identity-tenets",
+    "tags": [
+      "NHI",
+      "AI-agent authorization",
+      "identity governance",
+      "authorization"
+    ],
+    "note": "A concrete technical assessment of an agent identity stack against NIST\u2019s tenets, highlighting gaps in least privilege, human-in-the-loop controls, monitoring, and immutable evidence.",
+    "score": 88
+  },
+  {
+    "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "10fc35ef02bbaebd",
+    "date": "2026-12-22",
+    "source": "IETF",
+    "title": "AgIS: An Agent Identity System for DNS-Backed Verification of AI and Software Agents",
+    "url": "https://datatracker.ietf.org/doc/draft-ayoub-agis-agent-identity-system/01/",
+    "tags": [
+      "NHI",
+      "AI-agent authorization",
+      "standards",
+      "workload identity"
+    ],
+    "note": "A newly revised Internet-Draft proposes DNS-backed agent identifiers, signed request verification, delegation chains, status and revocation documents, and replay protection for software agents.",
+    "score": 86
   },
   {
     "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
@@ -176,6 +281,24 @@
       "Incident"
     ],
     "note": "The advisory documents stolen application secrets obtaining Dataverse, Azure Resource Manager and Graph tokens without interactive MFA, including persistence through newly added secrets.",
+    "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "b41c2e4ea164c39e",
+    "date": "2026-12-21",
+    "source": "CERT-EU",
+    "title": "Critical Vulnerability in Keycloak",
+    "url": "https://www.cert.europa.eu/publications/security-advisories/2026-029?trk=public_post_comment-text",
+    "tags": [
+      "IAM",
+      "authentication bypass",
+      "federation",
+      "account linking",
+      "ITDR"
+    ],
+    "note": "CERT-EU warns that CVE-2026-127227 can let a valid brokered account impersonate local Keycloak users, including realm administrators, without the victim\u2019s password or MFA.",
     "score": 98
   },
   {
@@ -3354,130 +3477,5 @@
     ],
     "note": "The scenario demonstrates how delegated OAuth, personal API keys, shared service accounts, untracked agents, and absent delegation evidence can turn a prompt-injected workflow into an untraceable authorized action.",
     "score": 78
-  },
-  {
-    "firstSeenAt": "2026-11-13T12:58:40.269320-07:00",
-    "publishedDate": "2026-11-12",
-    "id": "8a587b4d6329e768",
-    "date": "2026-11-12",
-    "source": "Aikido Security",
-    "title": "wfx-loot campaign pushes CI secret stealer to tens of thousands of repositories",
-    "url": "https://www.aikido.dev/blog/compromised-github-accounts-push-ci-secret-stealer-to-tens-of-thousands-of-repositories",
-    "tags": [
-      "NHI",
-      "IAM",
-      "Cloud IAM",
-      "OAuth",
-      "Secrets",
-      "Supply Chain"
-    ],
-    "note": "A large active campaign used stolen GitHub credentials to inject workflows that exfiltrated CI, cloud and AI-provider secrets, exchanged OIDC tokens for cloud sessions, and planted AWS trust-policy and Entra federated-credential persistence that survives rotation.",
-    "score": 99
-  },
-  {
-    "firstSeenAt": "2026-11-13T23:57:00.380507-07:00",
-    "publishedDate": "2026-11-12",
-    "id": "c86dbbe1d85f7827",
-    "date": "2026-11-12",
-    "source": "Cloud Security Alliance",
-    "title": "The wfx Campaign: Hijacked GitHub Accounts Harvest CI Secrets",
-    "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-wfx-github-ci-secret-stealer-20261112-csa/",
-    "tags": [
-      "NHI",
-      "Cloud IAM",
-      "Secrets",
-      "CI/CD",
-      "Entra",
-      "AWS"
-    ],
-    "note": "This technical analysis details how stolen GitHub credentials enabled CI secret theft, cloud-role chaining, AWS trust-policy changes, and persistent Entra federated credentials across thousands of repositories.",
-    "score": 99
-  },
-  {
-    "firstSeenAt": "2026-11-14T15:42:20.660246-07:00",
-    "publishedDate": "2026-11-12",
-    "id": "674c4b85088a00ce",
-    "date": "2026-11-12",
-    "source": "BleepingComputer",
-    "title": "Hackers compromise 4,800 GitHub accounts to steal cloud credentials",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-4-800-github-accounts-to-steal-cloud-credentials/",
-    "tags": [
-      "NHI",
-      "Machine Identity",
-      "Secrets",
-      "Cloud IAM",
-      "OAuth"
-    ],
-    "note": "The wfx-loot campaign used stolen GitHub credentials to probe 61,764 repositories, exfiltrate CI and cloud secrets, exchange OIDC tokens for cloud sessions, and create persistent identities where permissions allowed.",
-    "score": 98
-  },
-  {
-    "firstSeenAt": "2026-11-13T00:09:37.101303-07:00",
-    "publishedDate": "2026-11-12",
-    "id": "5a8fd33cd11f1d85",
-    "date": "2026-11-12",
-    "source": "Unit 42",
-    "title": "Attackers Use Autonomous AI to Target Semiconductor, Defense and Civil Society Sectors",
-    "url": "https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/",
-    "tags": [
-      "AI-agent authorization",
-      "NHI",
-      "PAM",
-      "Incident"
-    ],
-    "note": "Unit 42 describes autonomous AI operations that obtained valid credentials, created persistent administrator accounts, and retrieved sensitive identities and data.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-11-13T00:09:37.101303-07:00",
-    "publishedDate": "2026-11-12",
-    "id": "7968b43f44c2e8e1",
-    "date": "2026-11-12",
-    "source": "The Record from Recorded Future News",
-    "title": "ConnectWise investigates ScreenConnect breaches after reports of incidents at nearly 50 organizations",
-    "url": "https://therecord.media/connectwise-screenconnect-breaches-third-party-tool",
-    "tags": [
-      "PAM",
-      "Session security",
-      "Remote access",
-      "Incident"
-    ],
-    "note": "Researchers say the campaign combined exploitation with authenticated-operator-session hijacking and abuse of legitimate remote-management functions to push code.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-11-13T00:09:37.101303-07:00",
-    "publishedDate": "2026-11-12",
-    "id": "7927f7b9de97b7ad",
-    "date": "2026-11-12",
-    "source": "BleepingComputer",
-    "title": "Apify rotates API tokens, prompts 2FA resets after breach",
-    "url": "https://www.bleepingcomputer.com/news/security/apify-rotates-api-tokens-prompts-2fa-resets-after-breach/",
-    "tags": [
-      "Incident",
-      "Token Security",
-      "OAuth",
-      "Secrets",
-      "MFA"
-    ],
-    "note": "Apify\u2019s November 9\u201310 compromise led to internal credential invalidation, API-token rotation, session resets, OAuth-connection revocation, and customer 2FA resets after possible exposure of authentication data.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-11-13T23:57:00.380507-07:00",
-    "publishedDate": "2026-11-12",
-    "id": "0fd5862fb594858b",
-    "date": "2026-11-12",
-    "source": "SecurityWeek",
-    "title": "Notion Customer Data Compromised in Fireworks AI Hack",
-    "url": "https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "Cloud IAM",
-      "AI Security"
-    ],
-    "note": "The incident traces downstream exposure to compromised Fireworks credentials and a breached cloud provider, illustrating how stolen secrets and machine access can propagate into AI workloads and customer data.",
-    "score": 91
   }
 ]
