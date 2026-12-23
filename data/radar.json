@@ -1,5 +1,59 @@
 [
   {
+    "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "9a35b8d8d09e3bea",
+    "date": "2026-12-22",
+    "source": "Microsoft Security Blog",
+    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+    "tags": [
+      "IAM",
+      "NHI",
+      "OAuth",
+      "ITDR",
+      "Microsoft Entra"
+    ],
+    "note": "Primary Microsoft analysis links an AI-assisted campaign to stolen Ivanti integration credentials, service-principal abuse, Graph reconnaissance, mailbox searches, and persistence in customer Entra tenants.",
+    "score": 100
+  },
+  {
+    "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "42169fa881ffab7e",
+    "date": "2026-12-22",
+    "source": "The Hacker News",
+    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "tags": [
+      "NHI",
+      "Microsoft Entra",
+      "OAuth",
+      "Secrets",
+      "Service Accounts"
+    ],
+    "note": "Huntress observed stolen Click application secrets being used to obtain Dataverse, Azure Resource Manager, and Graph tokens, including persistence through newly added application secrets.",
+    "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "4e3d83064b283916",
+    "date": "2026-12-22",
+    "source": "The Hacker News",
+    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+    "tags": [
+      "MFA",
+      "Session Theft",
+      "Microsoft Entra",
+      "Passkeys",
+      "ITDR"
+    ],
+    "note": "ZeroBEC's analysis describes a new adversary-in-the-middle kit that captures Microsoft 365 sessions and defeats conventional MFA through token and cookie theft.",
+    "score": 96
+  },
+  {
     "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
     "publishedDate": "2026-12-21",
     "id": "dfc95b7439e7db3d",
@@ -34,6 +88,24 @@
       "MFA bypass"
     ],
     "note": "CVE-2026-127227 enables attackers with a brokered account to impersonate local Keycloak users, including realm administrators, without the victim\u2019s password or MFA.",
+    "score": 99
+  },
+  {
+    "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "4fca99e235e8fe9e",
+    "date": "2026-12-21",
+    "source": "Dicker Data",
+    "title": "Cyber Security Incident Update",
+    "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+    "tags": [
+      "IAM",
+      "Microsoft Entra",
+      "MFA",
+      "PAM",
+      "Incident Response"
+    ],
+    "note": "Dicker Data says stolen credentials and Temporary Access Passes bypassed MFA, enabling delegated administration across 57 Microsoft customer tenancies and creation of rogue privileged accounts and applications.",
     "score": 99
   },
   {
@@ -81,13 +153,13 @@
     "title": "Call for participants: next MCP interop event with Gartner",
     "url": "https://openid.net/call-for-participants-next-mcp-interop-event-with-gartner/",
     "tags": [
-      "AI-agent authorization",
+      "AI Agents",
       "OAuth",
-      "OpenID",
-      "MCP",
-      "NHI"
+      "Authorization",
+      "NHI",
+      "OpenID"
     ],
-    "note": "The next interoperability event will test MCP authorization, Client ID Metadata, Enterprise-Managed Authorization and SPIFFE-based agent identity across implementations.",
+    "note": "The OpenID Foundation is expanding interoperability testing for MCP authorization, Client ID Metadata, Enterprise-Managed Authorization, ID-JAG, and SPIFFE-based agent identity.",
     "score": 91
   },
   {
@@ -767,6 +839,24 @@
     "score": 93
   },
   {
+    "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "d9f5fa95017a5d7a",
+    "date": "2026-12-17",
+    "source": "CERT-EU",
+    "title": "Security Advisory 2026-029: Critical Vulnerability in Keycloak",
+    "url": "https://cert.europa.eu/publications/security-advisories/2026-029/pdf",
+    "tags": [
+      "IAM",
+      "SSO",
+      "Federation",
+      "Incident Response",
+      "Keycloak"
+    ],
+    "note": "CERT-EU provides operational guidance and impact analysis for the Keycloak brokered-login authentication bypass, including potential realm-administrator takeover and post-exploitation review priorities.",
+    "score": 93
+  },
+  {
     "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
     "publishedDate": "2026-12-17",
     "id": "2942773a9b971e14",
@@ -1174,13 +1264,14 @@
     "title": "CVE-2026-127227",
     "url": "https://access.redhat.com/security/cve/cve-2026-127227",
     "tags": [
-      "Keycloak",
+      "IAM",
+      "SSO",
       "Federation",
-      "MFA-bypass",
-      "Authentication"
+      "MFA Bypass",
+      "Keycloak"
     ],
-    "note": "Critical Keycloak identity-brokering flaw lets a valid brokered account manipulate session state and authenticate as arbitrary local users, including realm administrators, without the victim's password or MFA.",
-    "score": 100
+    "note": "A critical Keycloak identity-broker flaw can let a valid external-IdP user impersonate arbitrary local users, including realm administrators, without the victim's password or MFA.",
+    "score": 99
   },
   {
     "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
@@ -1882,6 +1973,23 @@
       "incident"
     ],
     "note": "The follow-up reports unauthorized access to HCP Terraform and service suspension, while distinguishing the cloud incident from the earlier CI bot compromise.",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
+    "publishedDate": "2026-12-09",
+    "id": "770ff4cd3f6860d6",
+    "date": "2026-12-09",
+    "source": "Palo Alto Networks",
+    "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability",
+    "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+    "tags": [
+      "SAML",
+      "Federation",
+      "Palo Alto Networks",
+      "Identity Security"
+    ],
+    "note": "An actively exploited PAN-OS SAML signature-validation flaw allows unauthenticated denial of service or unauthorized requests from affected firewalls to internal services.",
     "score": 94
   },
   {
@@ -3370,109 +3478,5 @@
     ],
     "note": "Arctic Wolf observed agentic attack infrastructure using valid AWS IAM users and assumed EC2 roles for credential validation, discovery and secret harvesting.",
     "score": 94
-  },
-  {
-    "firstSeenAt": "2026-11-12T13:21:51.673117-07:00",
-    "publishedDate": "2026-11-11",
-    "id": "a9b26ac86b88ab5b",
-    "date": "2026-11-11",
-    "source": "OpenID Foundation",
-    "title": "AAuth Working Group - Overview",
-    "url": "https://openid.net/wg/aauth/",
-    "tags": [
-      "AI Agents",
-      "OAuth",
-      "Authorization",
-      "Standards"
-    ],
-    "note": "The new Agent Auth working group is being formed to standardize how agents prove their identity, represent the party they act for, and obtain delegated authorization across trust domains.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-12T13:21:51.673117-07:00",
-    "publishedDate": "2026-11-11",
-    "id": "34f63dbdf4168e23",
-    "date": "2026-11-11",
-    "source": "SecurityWeek",
-    "title": "Recently Patched Barracuda Vulnerabilities Exploited in Attacks",
-    "url": "https://www.securityweek.com/recently-patched-barracuda-vulnerabilities-exploited-in-attacks/",
-    "tags": [
-      "Authentication",
-      "Authorization",
-      "PAM",
-      "Incident"
-    ],
-    "note": "Active exploitation chained a pre-authentication authorization bypass with command injection to obtain root access on exposed Barracuda administrative interfaces.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-11-12T00:38:51.756397-07:00",
-    "publishedDate": "2026-11-11",
-    "id": "4555dea146472ff7",
-    "date": "2026-11-11",
-    "source": "BleepingComputer",
-    "title": "Notion says Fireworks breach exposed customer AI chat transcripts",
-    "url": "https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts/",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "Third-Party Risk",
-      "AI Security"
-    ],
-    "note": "A breach at Notion\u2019s AI infrastructure provider exposed some AI chat transcripts and followed an earlier incident involving API keys and tokens stored as provider secrets.",
-    "score": 87
-  },
-  {
-    "firstSeenAt": "2026-11-13T12:58:40.269320-07:00",
-    "publishedDate": "2026-11-11",
-    "id": "8dd0eaa2f9b214d0",
-    "date": "2026-11-11",
-    "source": "Amazon Web Services",
-    "title": "Ease of use and secure defaults in the new AWS experience",
-    "url": "https://aws.amazon.com/blogs/security/ease-of-use-and-secure-defaults-in-the-new-aws-experience/",
-    "tags": [
-      "AWS",
-      "IAM",
-      "Cloud IAM",
-      "Least Privilege"
-    ],
-    "note": "AWS describes a broad set of newly rolled-out secure defaults and identity-related onboarding changes that practitioners should assess against account-bootstrap and privilege-escalation risks.",
-    "score": 82
-  },
-  {
-    "firstSeenAt": "2026-11-14T15:42:20.660246-07:00",
-    "publishedDate": "2026-11-10",
-    "id": "09de80ae0aa44cee",
-    "date": "2026-11-10",
-    "source": "BleepingComputer",
-    "title": "Hackers exploit trusted AWS access to breach multiple cloud environments",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-trusted-aws-access-to-breach-multiple-cloud-environments/",
-    "tags": [
-      "AWS",
-      "Cloud IAM",
-      "Third-Party Risk",
-      "Secrets",
-      "Cross-Account Access"
-    ],
-    "note": "Attackers used compromised Qubole IAM users to assume customer roles through existing cross-account trust, retrieve secrets, validate Entra and Okta credentials, and exfiltrate S3 data.",
-    "score": 99
-  },
-  {
-    "firstSeenAt": "2026-11-11T12:49:38.039217-07:00",
-    "publishedDate": "2026-11-10",
-    "id": "d4ec26522f88377f",
-    "date": "2026-11-10",
-    "source": "Qubole / CSO Online",
-    "title": "Qubole supply chain attack exposed AWS, Entra ID, and Okta credentials",
-    "url": "https://www.csoonline.com/article/4246780/qubole-supply-chain-attack-exposed-aws-entra-id-and-okta-credentials.html",
-    "tags": [
-      "IAM",
-      "NHI",
-      "Cloud IAM",
-      "Secrets",
-      "Incident"
-    ],
-    "note": "Wiz, Sentra and Mandiant traced a supply-chain intrusion through Qubole\u2019s cross-account AWS IAM roles, exposing customer data and harvesting AWS, Entra service-principal and Okta OAuth credentials.",
-    "score": 98
   }
 ]
