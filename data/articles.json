@@ -1,5 +1,69 @@
 [
   {
+    "id": "2026-12-23-morning-brief",
+    "date": "2026-12-23",
+    "coverageDate": "2026-12-22",
+    "edition": "MORNING EDITION // 2026.12.23",
+    "title": "Identity Field Notes: Machine Credentials Under Attack",
+    "dek": "Highlights from 2026-12-22. Yesterday\u2019s strongest identity stories centered on abused application secrets, token theft, MFA-resistant phishing, and legacy machine-identity exposure.",
+    "tags": [
+      "IAM",
+      "NHI",
+      "Authentication",
+      "ITDR"
+    ],
+    "readTime": "6 min",
+    "featured": true,
+    "generatedBy": "OpenAI gpt-5.6-luna + web search",
+    "disclosure": "AI-generated morning recap of articles published on 2026-12-22, verified against linked sources. Edition dated 2026-12-23; coverage uses America/Denver. Verify material details at the source.",
+    "stories": [
+      {
+        "kicker": "Threat",
+        "title": "Storm-3429 abused Ivanti-linked Entra application credentials across customer tenants",
+        "summary": "Microsoft says the Storm-3429 campaign used credentials stored by Ivanti ITSM integrations to sign in to customer Microsoft Entra tenants as service principals, without interactive authentication or MFA. The actor enumerated users, roles, applications, devices and Azure resources, searched mailboxes for secrets, and added new client secrets and certificates for persistence.",
+        "why": "This is a practical warning that application permissions and client secrets can bypass user-centric MFA controls. Organizations using Ivanti integrations should inventory the affected app registrations, rotate credentials independently in their own tenants, and investigate anomalous Graph, Azure and mailbox activity.",
+        "source": "Microsoft Security",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+        "confidence": "Primary source",
+        "published_date": "2026-12-22",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Incident",
+        "title": "ClickDimensions taken offline after application-secret abuse across 18 tenants",
+        "summary": "Click took its platform offline after Huntress identified unauthorized use of customer application secrets across 18 Microsoft 365 or Google Workspace tenants. The stolen secrets were used to obtain Dataverse, Azure Resource Manager and Microsoft Graph tokens; in one case, attackers also compromised an app owner identity and added six new secrets across three applications.",
+        "why": "The incident reinforces that SaaS integrations are machine identities with whatever delegated reach their app registrations possess. Customers should revoke and replace integration secrets, review service-principal sign-ins and permission changes, and secure the human identities that own application registrations.",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+        "confidence": "Independent reporting",
+        "published_date": "2026-12-22",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Threat",
+        "title": "Demon Cookies phishing kit steals Microsoft 365 sessions despite MFA",
+        "summary": "ZeroBEC disclosed Demon Cookies, an adversary-in-the-middle phishing kit designed to capture Microsoft 365 credentials and session material after luring victims through fake Adobe Sign workflows. The campaign demonstrates how token or cookie theft can enable account takeover even when conventional MFA is successfully completed.",
+        "why": "MFA status alone is no longer a sufficient signal for session trust. Risk reduction requires phishing-resistant authentication such as passkeys, token-protection controls where available, conditional-access policies, and detection for impossible or anomalous post-authentication activity.",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+        "confidence": "Research",
+        "published_date": "2026-12-22",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Breach",
+        "title": "Guitar Center says legacy API key exposure led to theft of 4.3 million payment records",
+        "summary": "Guitar Center disclosed that attackers used an API key embedded in a legacy cloud application to reach an internal search component, then exploited a publicly reachable legacy server and accessed its e-commerce transaction database. The stolen data included payment card numbers and customer contact details; the company said attackers also obtained an encryption key that unlocked the card data.",
+        "why": "The incident illustrates the compounding risk of unmanaged machine credentials, internet-exposed legacy systems and keys stored without effective lifecycle controls. Identity programs should extend secret discovery and rotation into older applications, development environments, proxies and data-processing components\u2014not just modern production workloads.",
+        "source": "Recorded Future News",
+        "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+        "confidence": "Independent reporting",
+        "published_date": "2026-12-22",
+        "aiGenerated": true
+      }
+    ]
+  },
+  {
     "id": "2026-12-22-morning-brief",
     "date": "2026-12-22",
     "coverageDate": "2026-12-21",
@@ -14,7 +78,7 @@
       "Authentication"
     ],
     "readTime": "5 min",
-    "featured": true,
+    "featured": false,
     "generatedBy": "OpenAI gpt-5.6-luna + web search",
     "disclosure": "AI-generated morning recap of articles published on 2026-12-21, verified against linked sources. Edition dated 2026-12-22; coverage uses America/Denver. Verify material details at the source.",
     "stories": [
