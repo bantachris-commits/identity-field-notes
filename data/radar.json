@@ -1,5 +1,22 @@
 [
   {
+    "firstSeenAt": "2026-12-24T11:57:29.307144-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "c14f20ea4642d6a0",
+    "date": "2026-12-23",
+    "source": "BleepingComputer",
+    "title": "W3C resets all account passwords after hackers breach its systems",
+    "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+    "tags": [
+      "IAM",
+      "Secrets",
+      "Token-theft",
+      "Incident-response"
+    ],
+    "note": "The W3C breach combined exploitation of a public-facing service with compromised SSH keys, account passwords, and an unauthorized access token for lateral movement across infrastructure. (bleepingcomputer.com",
+    "score": 96
+  },
+  {
     "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
     "publishedDate": "2026-12-23",
     "id": "a14e1fc9787ae87b",
@@ -35,25 +52,6 @@
     "score": 87
   },
   {
-    "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
-    "publishedDate": "2026-12-22",
-    "id": "9a35b8d8d09e3bea",
-    "date": "2026-12-22",
-    "source": "Microsoft Security Blog",
-    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-    "tags": [
-      "Microsoft Entra",
-      "NHI",
-      "OAuth",
-      "service principals",
-      "credential theft",
-      "AI-agent authorization"
-    ],
-    "note": "A detailed primary account of attackers using stolen Ivanti-held application secrets to authenticate as Entra service principals, add persistence, access Azure credentials, and search Microsoft 365 mailboxes without user MFA.",
-    "score": 100
-  },
-  {
     "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
     "publishedDate": "2026-12-22",
     "id": "abccb1d5f0ad87de",
@@ -71,6 +69,25 @@
     ],
     "note": "Microsoft says attackers abused Ivanti application credentials and service principals to access Graph, search mailboxes and establish persistence without interactive user sign-ins.",
     "score": 100
+  },
+  {
+    "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "9a35b8d8d09e3bea",
+    "date": "2026-12-22",
+    "source": "Microsoft Security",
+    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+    "tags": [
+      "IAM",
+      "Entra",
+      "NHI",
+      "OAuth",
+      "AI-agents",
+      "ITDR"
+    ],
+    "note": "Microsoft details an agentic attack campaign that abused exposed Ivanti integration secrets to obtain Entra app-only tokens, enumerate tenants, search mailboxes, and retrieve additional cloud credentials. (microsoft.com",
+    "score": 99
   },
   {
     "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
@@ -99,14 +116,14 @@
     "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
     "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
     "tags": [
-      "Entra ID",
-      "MFA bypass",
       "PAM",
-      "Delegated administration",
+      "Entra",
+      "MFA-bypass",
+      "Delegated-admin",
       "ITDR"
     ],
-    "note": "Attackers reportedly used stolen credentials and Temporary Access Passes to bypass MFA, create accounts, assign administrator privileges and reset passwords across partner-managed tenants.",
-    "score": 99
+    "note": "Attackers used stolen credentials and Temporary Access Passes to bypass enforced MFA, abuse delegated administration, create accounts, assign privileges, and reset passwords across customer tenants. (bleepingcomputer.com",
+    "score": 98
   },
   {
     "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
@@ -390,6 +407,23 @@
     ],
     "note": "Okta details an active threat cluster using agentic offensive frameworks, including ARTEX, to target organizations and identity-connected infrastructure at machine speed.",
     "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-24T11:57:29.307144-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "1467247adfd34a93",
+    "date": "2026-12-21",
+    "source": "BleepingComputer",
+    "title": "LastPass warns of new phishing attacks targeting master passwords",
+    "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+    "tags": [
+      "MFA",
+      "Passkeys",
+      "Credential-theft",
+      "Session-security"
+    ],
+    "note": "The LimoLane campaign relays LastPass master passwords and one-time MFA codes in real time, reinforcing the value of phishing-resistant FIDO2 credentials and passkeys. (bleepingcomputer.com",
+    "score": 91
   },
   {
     "firstSeenAt": "2026-12-22T16:29:47.013016-07:00",
@@ -999,6 +1033,24 @@
     "score": 97
   },
   {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "b37218f7dddbfc57",
+    "date": "2026-12-17",
+    "source": "1Password",
+    "title": "November 2026 security incident: Root cause and remediation",
+    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+    "tags": [
+      "Secrets",
+      "OAuth",
+      "PAM",
+      "CI-CD",
+      "Supply-chain"
+    ],
+    "note": "1Password\u2019s root-cause disclosure traces the incident to a stolen GitHub CLI OAuth token, weak separation between personal and corporate devices, unreviewed deployment paths, and repository secrets accessible to unreviewed code. (1password.com",
+    "score": 97
+  },
+  {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
     "publishedDate": "2026-12-17",
     "id": "79161ddd7077c821",
@@ -1050,24 +1102,6 @@
     ],
     "note": "The release fixes multiple identity-control issues, including account takeover, token exposure, client-session detachment, privilege escalation and authentication bypasses.",
     "score": 96
-  },
-  {
-    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
-    "publishedDate": "2026-12-17",
-    "id": "b37218f7dddbfc57",
-    "date": "2026-12-17",
-    "source": "1Password",
-    "title": "November 2026 security incident: Root cause and remediation",
-    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
-    "tags": [
-      "Secrets",
-      "OAuth",
-      "PAM",
-      "CI/CD",
-      "Credential security"
-    ],
-    "note": "1Password's post details theft of a GitHub CLI OAuth token, hard-coded AWS service-account credentials, repository secrets and release privileges that enabled malicious production deployment.",
-    "score": 95
   },
   {
     "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
@@ -1315,6 +1349,25 @@
     "score": 98
   },
   {
+    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "cb344490af4fba4b",
+    "date": "2026-12-16",
+    "source": "Okta Threat Intelligence",
+    "title": "Agentic attacks target overprivileged clients, insecure OAuth grants",
+    "url": "https://www.okta.com/en-nl/blog/threat-intelligence/agentic-attacks-target/",
+    "tags": [
+      "Okta",
+      "Auth0",
+      "OAuth",
+      "AI-agents",
+      "Authorization",
+      "Passkeys"
+    ],
+    "note": "Okta describes agent-assisted reconnaissance and tenant compromise enabled by OAuth Implicit Grant, client-credential misuse, broad Management API scopes, weak account-linking controls, and permissive front-channel access. (okta.com",
+    "score": 98
+  },
+  {
     "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
     "publishedDate": "2026-12-16",
     "id": "358afb00df00b022",
@@ -1329,24 +1382,6 @@
       "ITDR"
     ],
     "note": "A regulator found that valid credentials for an account lacking proper remote-access restrictions, weak passwords, absent MFA and excessive permissions contributed to a major breach.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
-    "publishedDate": "2026-12-16",
-    "id": "cb344490af4fba4b",
-    "date": "2026-12-16",
-    "source": "Okta",
-    "title": "Agentic attacks target overprivileged clients, insecure OAuth grants",
-    "url": "https://www.okta.com/en-nl/blog/threat-intelligence/agentic-attacks-target/",
-    "tags": [
-      "OAuth",
-      "Auth0",
-      "AI-agent-authorization",
-      "Excessive-privilege",
-      "Account-linking"
-    ],
-    "note": "Okta details AI-agent-led reconnaissance and compromise paths involving OAuth Implicit Grant, overbroad Management API scopes, exposed client credentials and unsafe account-management flows.",
     "score": 96
   },
   {
@@ -3042,6 +3077,23 @@
     "score": 88
   },
   {
+    "firstSeenAt": "2026-12-24T11:57:29.307144-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "76766895d8bdf6d1",
+    "date": "2026-12-07",
+    "source": "Microsoft Learn",
+    "title": "Prepare for SMS and voice retirement",
+    "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december",
+    "tags": [
+      "Entra",
+      "Passkeys",
+      "MFA",
+      "Authentication"
+    ],
+    "note": "Microsoft\u2019s Entra transition guidance sets February 1, 2027 as the start of Microsoft-provided SMS and voice authentication retirement and directs organizations toward passkeys or other stronger methods. (learn.microsoft.com",
+    "score": 88
+  },
+  {
     "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
     "publishedDate": "2026-12-07",
     "id": "fe27cc484df86f6e",
@@ -3392,6 +3444,25 @@
     "score": 92
   },
   {
+    "firstSeenAt": "2026-12-24T11:57:29.307144-07:00",
+    "publishedDate": "2026-11-15",
+    "id": "d012f92cabb9d4b1",
+    "date": "2026-11-15",
+    "source": "IETF",
+    "title": "Agent Authenticator: Hardware-Bound, Origin-Bound Authentication for AI Agents",
+    "url": "https://datatracker.ietf.org/doc/html/draft-ganesan-agent-authenticator-00",
+    "tags": [
+      "FIDO",
+      "Passkeys",
+      "NHI",
+      "AI-agents",
+      "OAuth",
+      "Authorization"
+    ],
+    "note": "This Internet-Draft proposes passkey-like, hardware-bound agent credentials with origin binding, attestation, human-approved mandates, OAuth token exchange, MCP authorization, and signed action records. (datatracker.ietf.org",
+    "score": 94
+  },
+  {
     "firstSeenAt": "2026-11-14T11:26:51.675721-07:00",
     "publishedDate": "2026-11-13",
     "id": "d0e66135c4d8bd8b",
@@ -3409,74 +3480,5 @@
     ],
     "note": "The FBI details how ARTEX accelerated multi-target intrusions to privileged access in under three hours, including campaigns involving ConnectWise Cloud Backup and more than 2,250 downstream Microsoft 365 tenants.",
     "score": 98
-  },
-  {
-    "firstSeenAt": "2026-11-15T00:05:19.264267-07:00",
-    "publishedDate": "2026-11-13",
-    "id": "26a46cce7cf42b66",
-    "date": "2026-11-13",
-    "source": "Cursor",
-    "title": "An update on our recent security incident",
-    "url": "https://cursor.com/blog/security-incident-update",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "Supply Chain",
-      "AI-Agent Authorization"
-    ],
-    "note": "Cursor attributes the incident to an exposed Fireworks access key, unredacted agent traces, credential reuse across SaaS tools, and a malicious extension distributed through its marketplace cache.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-11-15T00:05:19.264267-07:00",
-    "publishedDate": "2026-11-13",
-    "id": "4084f96e5a59e128",
-    "date": "2026-11-13",
-    "source": "SecurityWeek",
-    "title": "Apify Confirms Customer Data Accessed in Cyberattack",
-    "url": "https://www.securityweek.com/apify-confirms-customer-data-accessed-in-cyberattack/",
-    "tags": [
-      "IAM",
-      "MFA",
-      "OAuth",
-      "Secrets",
-      "Incident"
-    ],
-    "note": "Apify says a compromised credential enabled access to additional credentials and customer accounts, with reported exposure including 2FA recovery codes and Google/GitHub authentication tokens.",
-    "score": 95
-  },
-  {
-    "firstSeenAt": "2026-11-15T00:05:19.264267-07:00",
-    "publishedDate": "2026-11-13",
-    "id": "bdcf0a81792f69ab",
-    "date": "2026-11-13",
-    "source": "FIDO Alliance",
-    "title": "Attackers Can\u2019t Steal Passkeys, So They\u2019re Enrolling Their Own",
-    "url": "https://fidoalliance.org/security-boulevard-attackers-cant-steal-passkeys-so-theyre-enrolling-their-own/",
-    "tags": [
-      "Passkeys",
-      "MFA",
-      "Account Takeover",
-      "Entra"
-    ],
-    "note": "The analysis highlights a shift from stealing passkeys to socially engineering users into enrolling attacker-controlled authenticators, making enrollment, recovery, and change-of-authenticator controls central defenses.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-11-14T11:26:51.675721-07:00",
-    "publishedDate": "2026-11-13",
-    "id": "2fbef573b5bb19f3",
-    "date": "2026-11-13",
-    "source": "Okta",
-    "title": "Okta for AI Agents now works out-of-the-box with multiple third-party identity providers",
-    "url": "https://www.okta.com/en-in/newsroom/press-releases/okta-for-ai-agents-now-works-out-of-the-box-with-multiple-third-party-identity-providers/",
-    "tags": [
-      "IAM",
-      "AI-Agent Authorization",
-      "OAuth",
-      "Federation"
-    ],
-    "note": "Okta added generally available support for agents and users from third-party IdPs including Ping and Descope, with scoped short-lived tokens, unified auditing, and an agent-access kill switch.",
-    "score": 91
   }
 ]

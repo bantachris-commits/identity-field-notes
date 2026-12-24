@@ -1,5 +1,59 @@
 [
   {
+    "id": "2026-12-24-morning-brief",
+    "date": "2026-12-24",
+    "coverageDate": "2026-12-23",
+    "edition": "MORNING EDITION // 2026.12.24",
+    "title": "Identity Field Notes: Credentials, Agents and the New Attack Surface",
+    "dek": "Highlights from 2026-12-23. Yesterday\u2019s verified coverage centered on a W3C breach involving credentials and tokens, Okta\u2019s agentic-era attack-surface changes, and Microsoft research into machine-speed offensive operations.",
+    "tags": [
+      "IAM",
+      "Machine IAM",
+      "Identity Threat",
+      "Authentication",
+      "Authorization"
+    ],
+    "readTime": "6 min",
+    "featured": true,
+    "generatedBy": "OpenAI gpt-5.6-luna + web search",
+    "disclosure": "AI-generated morning recap of articles published on 2026-12-23, verified against linked sources. Edition dated 2026-12-24; coverage uses America/Denver. Verify material details at the source.",
+    "stories": [
+      {
+        "kicker": "Breach",
+        "title": "W3C resets credentials after attackers move laterally with keys, passwords and a token",
+        "summary": "W3C disclosed an intrusion that began with remote code execution in its Nu HTML Checker service. According to the reported account, the attacker then used compromised SSH keys, account passwords and an unauthorized access token to reach backup and configuration systems; potentially exposed data includes password hashes, member records, email, documents and source code. W3C says it reset account passwords, revoked keys, tokens and sessions, while the number of affected individuals and the attacker\u2019s identity remain unknown.",
+        "why": "The incident is a practical reminder that machine and human credentials must be treated as one attack surface. Public-facing services need tightly scoped identities, credential rotation paths and lateral-movement controls\u2014not merely perimeter patching.",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+        "confidence": "Independent reporting",
+        "published_date": "2026-12-23",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Machine IAM",
+        "title": "Okta moves to reduce legacy authentication and long-lived token exposure",
+        "summary": "Okta Threat Intelligence described changes it is making in response to observed agentic offensive activity. The measures include gradually disabling the Classic authentication endpoint for Identity Engine organizations, preventing retrieval of OIDC client secrets after creation, recommending migration from long-lived SSWS tokens to OAuth service applications, and promoting DPoP and IP restrictions for token use. Okta says scoped SSWS tokens are planned for the second quarter of 2027.",
+        "why": "The strategic shift is from detecting abuse after valid credentials are used to reducing the value and replayability of those credentials in the first place. IAM teams should inventory legacy endpoints, eliminate secret read paths, constrain token audiences and origins, and make phishing-resistant authentication the default for privileged access.",
+        "source": "Okta Security",
+        "url": "https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/",
+        "confidence": "Vendor claim",
+        "published_date": "2026-12-23",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Research",
+        "title": "Microsoft finds agentic attackers delegating privilege escalation and data theft to AI teams",
+        "summary": "Microsoft analyzed exposed attacker-controlled servers, work files and AI-agent conversations, finding coordinated groups of agents conducting reconnaissance, attempting privilege escalation and making operational decisions with limited human intervention. The research describes attacks targeting financial institutions at an estimated inference cost of about $30 over five days, alongside reported theft and exposure of large volumes of customer and identity-verification data. Microsoft emphasizes that a compromised application can retain its legitimate identity and permissions while pursuing an attacker\u2019s objective.",
+        "why": "Traditional identity monitoring that asks whether an application is authorized may miss abuse conducted through valid permissions. Detection programs should baseline machine identities and application behavior, monitor unusual data access and privilege paths, and pair automated response with explicit approval controls for high-impact actions.",
+        "source": "Microsoft Security Blog",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+        "confidence": "Research",
+        "published_date": "2026-12-23",
+        "aiGenerated": true
+      }
+    ]
+  },
+  {
     "id": "2026-12-23-morning-brief",
     "date": "2026-12-23",
     "coverageDate": "2026-12-22",
@@ -13,7 +67,7 @@
       "ITDR"
     ],
     "readTime": "6 min",
-    "featured": true,
+    "featured": false,
     "generatedBy": "OpenAI gpt-5.6-luna + web search",
     "disclosure": "AI-generated morning recap of articles published on 2026-12-22, verified against linked sources. Edition dated 2026-12-23; coverage uses America/Denver. Verify material details at the source.",
     "stories": [
