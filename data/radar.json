@@ -54,6 +54,25 @@
     "score": 100
   },
   {
+    "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "abccb1d5f0ad87de",
+    "date": "2026-12-22",
+    "source": "The Hacker News",
+    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "tags": [
+      "IAM",
+      "Entra ID",
+      "NHI",
+      "OAuth",
+      "ITDR",
+      "AI-agent authorization"
+    ],
+    "note": "Microsoft says attackers abused Ivanti application credentials and service principals to access Graph, search mailboxes and establish persistence without interactive user sign-ins.",
+    "score": 100
+  },
+  {
     "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
     "publishedDate": "2026-12-22",
     "id": "a38ffed360e1feb9",
@@ -72,6 +91,24 @@
     "score": 99
   },
   {
+    "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "084bd074643d6dae",
+    "date": "2026-12-22",
+    "source": "BleepingComputer",
+    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+    "tags": [
+      "Entra ID",
+      "MFA bypass",
+      "PAM",
+      "Delegated administration",
+      "ITDR"
+    ],
+    "note": "Attackers reportedly used stolen credentials and Temporary Access Passes to bypass MFA, create accounts, assign administrator privileges and reset passwords across partner-managed tenants.",
+    "score": 99
+  },
+  {
     "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
     "publishedDate": "2026-12-22",
     "id": "42169fa881ffab7e",
@@ -80,13 +117,13 @@
     "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
     "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
     "tags": [
+      "Entra ID",
       "NHI",
-      "Microsoft Entra",
       "OAuth",
       "Secrets",
-      "Service Accounts"
+      "Service accounts"
     ],
-    "note": "Huntress observed stolen Click application secrets being used to obtain Dataverse, Azure Resource Manager, and Graph tokens, including persistence through newly added application secrets.",
+    "note": "A useful case study in how stolen application secrets enabled service-principal authentication, token acquisition and access to Dataverse, Azure Resource Manager and Microsoft Graph.",
     "score": 98
   },
   {
@@ -106,6 +143,24 @@
     ],
     "note": "ZeroBEC's analysis describes a new adversary-in-the-middle kit that captures Microsoft 365 sessions and defeats conventional MFA through token and cookie theft.",
     "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "7f4d6905c4ebd09b",
+    "date": "2026-12-22",
+    "source": "CVE Program",
+    "title": "CVE-2026-157933: Hanko OAuth/OIDC account takeover via improper account linking",
+    "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/157xxx/CVE-2026-157933.json",
+    "tags": [
+      "IAM",
+      "OAuth",
+      "OIDC",
+      "Account linking",
+      "Authentication"
+    ],
+    "note": "The vulnerability allows an unauthenticated attacker to link an unverified third-party identity to a victim account when email matching is used.",
+    "score": 94
   },
   {
     "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
@@ -302,6 +357,23 @@
     "score": 98
   },
   {
+    "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "779f51aef3cbaa9f",
+    "date": "2026-12-21",
+    "source": "IBM",
+    "title": "Security Bulletin: Security vulnerabilities have been found in IBM Verify Identity Access and IBM Security Verify Access",
+    "url": "https://www.ibm.com/support/pages/node/7301977",
+    "tags": [
+      "IAM",
+      "Authentication bypass",
+      "Token security",
+      "RCE"
+    ],
+    "note": "IBM disclosed multiple critical access-management flaws, including authentication bypass, user impersonation, token forgery and unauthenticated command execution, with no workaround listed.",
+    "score": 96
+  },
+  {
     "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
     "publishedDate": "2026-12-21",
     "id": "c8ae1a7c1845fea9",
@@ -322,24 +394,6 @@
   {
     "firstSeenAt": "2026-12-22T16:29:47.013016-07:00",
     "publishedDate": "2026-12-21",
-    "id": "626e19218a682851",
-    "date": "2026-12-21",
-    "source": "Google Cloud",
-    "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-    "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026",
-    "tags": [
-      "NHI",
-      "machine identity",
-      "passkeys",
-      "ITDR",
-      "AI-agent authorization"
-    ],
-    "note": "Google\u2019s CISO distills 2026 incident lessons into identity-focused priorities including phishing-resistant MFA, least privilege, short-lived credentials and governed agent access.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-12-22T16:29:47.013016-07:00",
-    "publishedDate": "2026-12-21",
     "id": "faeaa0b166e784a1",
     "date": "2026-12-21",
     "source": "OpenID Foundation",
@@ -354,6 +408,24 @@
     ],
     "note": "The planned interoperability event highlights practical testing of MCP authorization, Client ID Metadata, Enterprise-Managed Authorization and SPIFFE-based agent identity.",
     "score": 86
+  },
+  {
+    "firstSeenAt": "2026-12-22T16:29:47.013016-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "626e19218a682851",
+    "date": "2026-12-21",
+    "source": "Google Cloud",
+    "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+    "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026",
+    "tags": [
+      "ITDR",
+      "Passkeys",
+      "NHI",
+      "Service accounts",
+      "Least privilege"
+    ],
+    "note": "Google Cloud's CISO distills incident lessons into concrete identity actions: phishing-resistant MFA, short-lived credentials, reduced standing privilege and stronger controls for non-human and agent identities.",
+    "score": 79
   },
   {
     "firstSeenAt": "2026-12-22T07:31:25.419042-07:00",
@@ -634,6 +706,23 @@
     "score": 91
   },
   {
+    "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "ef63d99a90b052ce",
+    "date": "2026-12-18",
+    "source": "IETF",
+    "title": "OAuth Authorization Server Metadata Parameter for Requiring DPoP",
+    "url": "https://datatracker.ietf.org/doc/html/draft-ietf-oauth-as-metadata-dpop-required-00",
+    "tags": [
+      "OAuth",
+      "Token security",
+      "DPoP",
+      "Session security"
+    ],
+    "note": "A new OAuth draft defines metadata that lets authorization servers advertise that DPoP-bound tokens are mandatory, reducing ambiguity around sender-constrained token deployment.",
+    "score": 90
+  },
+  {
     "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
     "publishedDate": "2026-12-18",
     "id": "7df29f131ed70119",
@@ -666,6 +755,24 @@
     ],
     "note": "Primary breach notice identifies exploitation of a vulnerability in an identity-verification provider\u2019s systems and exposure of names, government-ID details, and links to ID and selfie images.",
     "score": 88
+  },
+  {
+    "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "6dc8a35aa1122391",
+    "date": "2026-12-18",
+    "source": "Okta",
+    "title": "What's New in Okta for AI Agents",
+    "url": "https://support.okta.com/help/s/article/what-s-new-in-okta-for-ai-agents",
+    "tags": [
+      "AI-agent authorization",
+      "NHI",
+      "SPIFFE",
+      "MCP",
+      "Session security"
+    ],
+    "note": "Okta documents new agent controls including SPIFFE JWT-SVID authentication, agent metadata in access tokens, endpoint discovery, customer-identity governance and granular session revocation.",
+    "score": 86
   },
   {
     "firstSeenAt": "2026-12-20T23:11:03.790111-07:00",
@@ -874,24 +981,6 @@
     "score": 98
   },
   {
-    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
-    "publishedDate": "2026-12-17",
-    "id": "b37218f7dddbfc57",
-    "date": "2026-12-17",
-    "source": "1Password",
-    "title": "November 2026 security incident: Root cause and remediation",
-    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
-    "tags": [
-      "OAuth",
-      "secrets",
-      "CI/CD",
-      "NHI",
-      "privilege abuse"
-    ],
-    "note": "The vendor\u2019s root-cause disclosure traces a fake-interview compromise to a stolen GitHub CLI OAuth token, unreviewed release tagging, repository secrets and production data access.",
-    "score": 98
-  },
-  {
     "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
     "publishedDate": "2026-12-17",
     "id": "f416f2a30c5e8635",
@@ -961,6 +1050,24 @@
     ],
     "note": "The release fixes multiple identity-control issues, including account takeover, token exposure, client-session detachment, privilege escalation and authentication bypasses.",
     "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "b37218f7dddbfc57",
+    "date": "2026-12-17",
+    "source": "1Password",
+    "title": "November 2026 security incident: Root cause and remediation",
+    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+    "tags": [
+      "Secrets",
+      "OAuth",
+      "PAM",
+      "CI/CD",
+      "Credential security"
+    ],
+    "note": "1Password's post details theft of a GitHub CLI OAuth token, hard-coded AWS service-account credentials, repository secrets and release privileges that enabled malicious production deployment.",
+    "score": 95
   },
   {
     "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
@@ -1554,6 +1661,24 @@
       "secrets"
     ],
     "note": "The HCP Terraform incident is a useful case study in CI compromise, exposed automation credentials and the residual trust risk of cloud roles accepting workload-identity tokens.",
+    "score": 97
+  },
+  {
+    "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "e0d4affb16b32082",
+    "date": "2026-12-15",
+    "source": "Red Hat",
+    "title": "RHSA-2026:115616: Keycloak security update for CVE-2026-127227",
+    "url": "https://access.redhat.com/errata/RHSA-2026:115616",
+    "tags": [
+      "IAM",
+      "SSO",
+      "Federation",
+      "Account takeover",
+      "MFA"
+    ],
+    "note": "The Keycloak fix addresses a critical identity-broker authentication flaw that can let an attacker become another user, including an administrator, without the victim's password or MFA.",
     "score": 97
   },
   {
@@ -3353,129 +3478,5 @@
     ],
     "note": "Okta added generally available support for agents and users from third-party IdPs including Ping and Descope, with scoped short-lived tokens, unified auditing, and an agent-access kill switch.",
     "score": 91
-  },
-  {
-    "firstSeenAt": "2026-11-14T15:42:20.660246-07:00",
-    "publishedDate": "2026-11-13",
-    "id": "1d7028614418b0de",
-    "date": "2026-11-13",
-    "source": "FIDO Alliance",
-    "title": "Attackers Can\u2019t Steal Passkeys, So They\u2019re Enrolling Their Own",
-    "url": "https://fidoalliance.org/security-boulevard-attackers-cant-steal-passkeys-so-theyre-enrolling-their-own/?query-cdbd12d0-page=344",
-    "tags": [
-      "Passkeys",
-      "FIDO",
-      "MFA",
-      "Account Takeover",
-      "Enrollment"
-    ],
-    "note": "The piece highlights a shift from stealing passkeys to socially engineering users into registering attacker-controlled passkeys, making enrollment, recovery, and administrative policy controls central to passkey security.",
-    "score": 90
-  },
-  {
-    "firstSeenAt": "2026-11-15T00:05:19.264267-07:00",
-    "publishedDate": "2026-11-13",
-    "id": "7e5a49e13dd965f9",
-    "date": "2026-11-13",
-    "source": "SailPoint",
-    "title": "Production release notes - November 13, 2026",
-    "url": "https://developer.sailpoint.com/discuss/t/production-release-notes-november-13-2026/230794",
-    "tags": [
-      "IGA",
-      "NHI",
-      "Machine Identity",
-      "ITDR",
-      "Secrets"
-    ],
-    "note": "SailPoint expanded Agentic Fabric with machine-account lifecycle operations, exposed and vaulted credential inventories, agent approvals and blocking, endpoint AI-agent governance, and NHI deactivation workflows.",
-    "score": 90
-  },
-  {
-    "firstSeenAt": "2026-11-14T11:26:51.675721-07:00",
-    "publishedDate": "2026-11-13",
-    "id": "02eedf01eb356097",
-    "date": "2026-11-13",
-    "source": "Notion",
-    "title": "Fireworks AI incident",
-    "url": "https://www.notion.com/en-gb/security/advisories/security-incident-involving-a-third-party-ai-vendor",
-    "tags": [
-      "NHI",
-      "secrets",
-      "API keys",
-      "OAuth",
-      "third-party risk"
-    ],
-    "note": "Notion\u2019s advisory says affected AI-chat data could contain credentials, that exposed Notion API keys were revoked and that third-party API keys found in messages were reported to their issuers.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-11-15T00:05:19.264267-07:00",
-    "publishedDate": "2026-11-13",
-    "id": "0c33fe8f48fde0fe",
-    "date": "2026-11-13",
-    "source": "AWS",
-    "title": "Amazon Bedrock AgentCore Identity now supports OAuth 2.0 discovery URLs",
-    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-agentcore-oauth2-discovery/",
-    "tags": [
-      "AWS",
-      "OAuth",
-      "AI-Agent Authorization",
-      "Workload Identity"
-    ],
-    "note": "AgentCore Identity can now consume OAuth 2.0 authorization-server metadata directly, extending agent authentication and credential-provider interoperability beyond OIDC-only deployments.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-11-15T00:05:19.264267-07:00",
-    "publishedDate": "2026-11-13",
-    "id": "3f297ec6d22329c8",
-    "date": "2026-11-13",
-    "source": "UCHealth",
-    "title": "UCHealth Notifies Individuals of Data Security Incident",
-    "url": "https://www.uchealth.org/notifications/uchealth-notifies-individuals-of-data-security-incident/",
-    "tags": [
-      "IAM",
-      "Entra",
-      "Compromised Credentials",
-      "Incident"
-    ],
-    "note": "UCHealth reports that an unauthorized party accessed two employee accounts in its Microsoft cloud environment and potentially acquired files affecting approximately 129,000 individuals.",
-    "score": 86
-  },
-  {
-    "firstSeenAt": "2026-11-14T11:26:51.675721-07:00",
-    "publishedDate": "2026-11-13",
-    "id": "1118476b50e9ba57",
-    "date": "2026-11-13",
-    "source": "Google Cloud",
-    "title": "Enterprise AI agent observability with BigQuery and Looker",
-    "url": "https://cloud.google.com/blog/products/data-analytics/enterprise-ai-agent-observability-with-bigquery-and-looker/",
-    "tags": [
-      "AI-agent authorization",
-      "NHI",
-      "ITDR",
-      "cloud IAM",
-      "audit"
-    ],
-    "note": "Google Cloud introduced unified telemetry and evaluation capabilities for first- and third-party agents, giving teams a durable record of agent activity, data access, spend and behavior for governance and response.",
-    "score": 84
-  },
-  {
-    "firstSeenAt": "2026-11-14T15:42:20.660246-07:00",
-    "publishedDate": "2026-11-13",
-    "id": "db3fd3a5adb8fb92",
-    "date": "2026-11-13",
-    "source": "BleepingComputer",
-    "title": "How one AI agent exposed five critical enterprise security gaps",
-    "url": "https://www.bleepingcomputer.com/news/security/how-one-ai-agent-exposed-five-critical-enterprise-security-gaps/",
-    "tags": [
-      "AI Agents",
-      "Authorization",
-      "OAuth",
-      "Service Accounts",
-      "IGA"
-    ],
-    "note": "The scenario demonstrates how delegated OAuth, personal API keys, shared service accounts, untracked agents, and absent delegation evidence can turn a prompt-injected workflow into an untraceable authorized action.",
-    "score": 78
   }
 ]
