@@ -69,6 +69,23 @@
     "score": 88
   },
   {
+    "firstSeenAt": "2026-12-25T11:56:54.830594-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "11f1f4a838f151b9",
+    "date": "2026-12-23",
+    "source": "New York State Department of Financial Services",
+    "title": "Consent Order to MoneyGram Payment Services, Inc.",
+    "url": "https://www.dfs.ny.gov/system/files/documents/2026/12/12-23-26-Moneygram-Consent-Order.pdf",
+    "tags": [
+      "MFA",
+      "PAM",
+      "Help desk security",
+      "Incident response"
+    ],
+    "note": "Regulatory findings on a 2024 breach where weak help-desk MFA-reset verification let impersonators reset credentials, compromise administrative accounts, and access consumer data.",
+    "score": 88
+  },
+  {
     "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
     "publishedDate": "2026-12-23",
     "id": "a6dd26e2925d3123",
@@ -104,6 +121,23 @@
     "score": 86
   },
   {
+    "firstSeenAt": "2026-12-25T11:56:54.830594-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "33f13052456926b5",
+    "date": "2026-12-23",
+    "source": "Descope",
+    "title": "Migrate From Azure AD B2C to Descope With an Agent Skill",
+    "url": "https://www.descope.com/blog/post/azure-ad-b2c-migration-skill",
+    "tags": [
+      "CIAM",
+      "IAM",
+      "AI agents",
+      "Federation"
+    ],
+    "note": "A newly relevant platform-shift item for B2C operators: Descope describes an agent-assisted migration path covering custom policies, SSO routing, tenants, user IDs, secrets, and re-enrollment implications.",
+    "score": 68
+  },
+  {
     "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
     "publishedDate": "2026-12-22",
     "id": "abccb1d5f0ad87de",
@@ -132,13 +166,13 @@
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
     "tags": [
       "IAM",
-      "Entra",
+      "Microsoft Entra",
       "NHI",
       "OAuth",
-      "AI-agent authorization",
-      "ITDR"
+      "ITDR",
+      "AI agents"
     ],
-    "note": "Primary Microsoft research details how stolen Ivanti-held client secrets enabled app-only Entra sign-ins, Graph reconnaissance, mailbox searches, persistence through added app credentials, and Azure credential access without interactive MFA.",
+    "note": "A high-value incident analysis showing how stolen Ivanti-held application secrets enabled app-only Entra access, mailbox credential hunting, added persistence credentials, and Azure credential theft without user MFA.",
     "score": 100
   },
   {
@@ -196,6 +230,24 @@
     "score": 98
   },
   {
+    "firstSeenAt": "2026-12-25T11:50:53.566233-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "57d57e320a686d5c",
+    "date": "2026-12-22",
+    "source": "ASX / Dicker Data",
+    "title": "Cyber Security Incident",
+    "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf",
+    "tags": [
+      "Microsoft Entra",
+      "MFA",
+      "PAM",
+      "ITDR",
+      "Third-party risk"
+    ],
+    "note": "Primary disclosure of compromised application credentials and delegated CSP administration being used to access 57 Microsoft tenancies across 48 partners, with persistent-access risk in downstream tenants.",
+    "score": 98
+  },
+  {
     "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
     "publishedDate": "2026-12-22",
     "id": "4e3d83064b283916",
@@ -231,24 +283,6 @@
     ],
     "note": "Useful incident-response perspective on the Ivanti cloud compromise, including affected application credentials, Graph activity, service-principal behavior, and practical hunting indicators.",
     "score": 96
-  },
-  {
-    "firstSeenAt": "2026-12-25T11:50:53.566233-07:00",
-    "publishedDate": "2026-12-22",
-    "id": "57d57e320a686d5c",
-    "date": "2026-12-22",
-    "source": "Dicker Data / ASX",
-    "title": "Cyber Security Incident Update - 22 December 2026 - Final",
-    "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf",
-    "tags": [
-      "PAM",
-      "Entra",
-      "MFA",
-      "Delegated administration",
-      "Incident"
-    ],
-    "note": "Primary filing confirms unauthorized access to Microsoft CSP management environments and customer Microsoft tenancies, with delegated administrative permissions and subsequent privilege-control changes under review.",
-    "score": 95
   },
   {
     "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
@@ -548,6 +582,24 @@
       "PAM"
     ],
     "note": "Okta details an active threat cluster using agentic offensive frameworks, including ARTEX, to target organizations and identity-connected infrastructure at machine speed.",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-25T11:56:54.830594-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "d286b57abdb22617",
+    "date": "2026-12-21",
+    "source": "Keycloak",
+    "title": "Keycloak 26.8.4 released",
+    "url": "https://www.keycloak.org/2026/12/keycloak-2684-released",
+    "tags": [
+      "IAM",
+      "OAuth",
+      "OIDC",
+      "MFA",
+      "Authorization"
+    ],
+    "note": "A dense identity-security fix release covering PKCE and MFA-flow bypasses, token issuance after disablement, revoked-token/UMA issues, redirect weaknesses, and authentication-assurance problems.",
     "score": 94
   },
   {
@@ -917,6 +969,23 @@
     "score": 91
   },
   {
+    "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "d29496329c0c89a1",
+    "date": "2026-12-18",
+    "source": "LastPass",
+    "title": "Spotted, Traced, Shut Down: Inside LastPass's Response to the LimoLane Phishing Campaign",
+    "url": "https://blog.lastpass.com/posts/limolane-phishing-campaign",
+    "tags": [
+      "MFA",
+      "Passkeys",
+      "Session security",
+      "Phishing"
+    ],
+    "note": "Primary technical analysis of an active credential-relay campaign that harvests master passwords and one-time codes through cloned login pages and real-time MFA interception.",
+    "score": 91
+  },
+  {
     "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
     "publishedDate": "2026-12-18",
     "id": "ef63d99a90b052ce",
@@ -932,24 +1001,6 @@
     ],
     "note": "A new OAuth draft defines metadata that lets authorization servers advertise that DPoP-bound tokens are mandatory, reducing ambiguity around sender-constrained token deployment.",
     "score": 90
-  },
-  {
-    "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
-    "publishedDate": "2026-12-18",
-    "id": "d29496329c0c89a1",
-    "date": "2026-12-18",
-    "source": "LastPass",
-    "title": "Spotted, Traced, Shut Down: Inside LastPass's Response to the LimoLane Phishing Campaign",
-    "url": "https://blog.lastpass.com/posts/limolane-phishing-campaign",
-    "tags": [
-      "MFA",
-      "Passkeys",
-      "Session security",
-      "Phishing",
-      "Incident"
-    ],
-    "note": "Primary disclosure describes a campaign relaying LastPass master passwords and one-time codes in real time through convincing account-security lures and cloned login flows.",
-    "score": 88
   },
   {
     "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
@@ -1052,6 +1103,24 @@
       "Prompt Injection"
     ],
     "note": "This Internet-Draft proposes signing and runtime verification for agent directives, task specifications, approvals, handoffs and tool allowlists before they reach the model.",
+    "score": 84
+  },
+  {
+    "firstSeenAt": "2026-12-25T11:56:54.830594-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "70b855c925674806",
+    "date": "2026-12-18",
+    "source": "SailPoint",
+    "title": "Production release notes - December 18, 2026",
+    "url": "https://developer.sailpoint.com/discuss/t/production-release-notes-december-18-2026/236585",
+    "tags": [
+      "IGA",
+      "ITDR",
+      "NHI",
+      "AI agents",
+      "MCP"
+    ],
+    "note": "Meaningful governance move adding agent deactivation and response actions, agent intelligence through APIs and MCP, and identity context for non-human identities in security operations workflows.",
     "score": 84
   },
   {
@@ -1262,24 +1331,6 @@
     "score": 97
   },
   {
-    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
-    "publishedDate": "2026-12-17",
-    "id": "b37218f7dddbfc57",
-    "date": "2026-12-17",
-    "source": "1Password",
-    "title": "November 2026 security incident: Root cause and remediation",
-    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
-    "tags": [
-      "Secrets",
-      "OAuth",
-      "PAM",
-      "CI-CD",
-      "Supply-chain"
-    ],
-    "note": "1Password\u2019s root-cause disclosure traces the incident to a stolen GitHub CLI OAuth token, weak separation between personal and corporate devices, unreviewed deployment paths, and repository secrets accessible to unreviewed code. (1password.com",
-    "score": 97
-  },
-  {
     "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
     "publishedDate": "2026-12-17",
     "id": "79161ddd7077c821",
@@ -1439,6 +1490,23 @@
     "score": 93
   },
   {
+    "firstSeenAt": "2026-12-25T11:56:54.830594-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "cf41b3e228490b9c",
+    "date": "2026-12-17",
+    "source": "CERT-EU",
+    "title": "Security Advisory 2026-029: Critical Vulnerability in Keycloak",
+    "url": "https://www.cert.europa.eu/publications/security-advisories/2026-029/pdf",
+    "tags": [
+      "IAM",
+      "Federation",
+      "Authentication bypass",
+      "Account takeover"
+    ],
+    "note": "Government CERT coverage of CVE-2026-127227, an identity-broker flow flaw that can let a valid external identity impersonate local users, including realm administrators, without the victim's password or MFA.",
+    "score": 93
+  },
+  {
     "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
     "publishedDate": "2026-12-17",
     "id": "2942773a9b971e14",
@@ -1507,6 +1575,24 @@
     ],
     "note": "Woori Bank says attackers bypassed existing two-factor authentication on an externally connected partner-service application system and exposed 14,175 employee and applicant records. (asiae.co.kr",
     "score": 91
+  },
+  {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "b37218f7dddbfc57",
+    "date": "2026-12-17",
+    "source": "1Password",
+    "title": "November 2026 security incident: Root cause and remediation",
+    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "OAuth",
+      "CI/CD",
+      "Supply chain"
+    ],
+    "note": "Affected-party disclosure tracing source-code and production compromise to a stolen GitHub CLI OAuth token, broad CI roles, release automation, and exposed recovery-related data.",
+    "score": 90
   },
   {
     "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
@@ -3390,93 +3476,5 @@
     ],
     "note": "Describes an agentic SecOps beta that uses time-limited IAM delegation and requires analyst approval for disruptive actions such as disabling access keys or isolating instances.",
     "score": 74
-  },
-  {
-    "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
-    "publishedDate": "2026-12-06",
-    "id": "9518c8e998b8b649",
-    "date": "2026-12-06",
-    "source": "IETF Datatracker",
-    "title": "Session-Scoped Authorization for AI Agents: A Per-Tool-Call Authorization Profile Building on WIMSE and OAuth",
-    "url": "https://datatracker.ietf.org/doc/draft-pandey-agent-identity/",
-    "tags": [
-      "AI Agents",
-      "OAuth",
-      "Authorization",
-      "NHI",
-      "Token Security"
-    ],
-    "note": "This draft proposes first-class agent principals, sponsor-bound delegation, short-lived sender-constrained session credentials, per-tool-call authorization, attenuation, revocation, and tamper-evident audit receipts.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
-    "publishedDate": "2026-12-06",
-    "id": "32cab4419153e0ab",
-    "date": "2026-12-06",
-    "source": "OpenID Foundation",
-    "title": "AAuth Protocol 1.0 \u2013 draft 00",
-    "url": "https://openid.net/specs/aauth-protocol_1_0.html",
-    "tags": [
-      "OpenID",
-      "OAuth",
-      "AI-agent authorization",
-      "delegation"
-    ],
-    "note": "The new AAuth draft defines agent identity, person identity, missions, resource tokens and federated authorization patterns for agents acting across organizational boundaries.",
-    "score": 95
-  },
-  {
-    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
-    "publishedDate": "2026-12-06",
-    "id": "2225223471f96629",
-    "date": "2026-12-06",
-    "source": "OpenID Foundation",
-    "title": "AAuth Rich Resource Requests (R3 1.0 \u2013 draft 00",
-    "url": "https://openid.net/specs/aauth-r3-1_0-00.html",
-    "tags": [
-      "AI agents",
-      "Authorization",
-      "OAuth",
-      "OpenID"
-    ],
-    "note": "This new draft proposes structured, vocabulary-based authorization for agents, with operation-level grants, human-readable consent context and content-addressed audit provenance in tokens.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
-    "publishedDate": "2026-12-05",
-    "id": "16645d43d704bef3",
-    "date": "2026-12-05",
-    "source": "Internet Crime Complaint Center",
-    "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector",
-    "url": "https://www.ic3.gov/PSA/2026/PSA261205",
-    "tags": [
-      "ITDR",
-      "OAuth",
-      "Cloud IAM",
-      "NHI",
-      "Incident response"
-    ],
-    "note": "The FBI documents machine-speed attacks using ARTEX and related frameworks, including automated credential discovery, OAuth application changes, SSH-key additions, account creation, and cloud-resource abuse.",
-    "score": 98
-  },
-  {
-    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
-    "publishedDate": "2026-12-04",
-    "id": "8c373b3e1c3d4fb1",
-    "date": "2026-12-04",
-    "source": "Mixpanel",
-    "title": "Security Update",
-    "url": "https://trust.mixpanel.com/updates",
-    "tags": [
-      "Incident",
-      "OAuth",
-      "Service Accounts",
-      "Secrets",
-      "Session Security"
-    ],
-    "note": "Mixpanel attributes the incident to vulnerable third-party open-source software and revoked API secrets, service-account credentials, OAuth access, and user sessions.",
-    "score": 93
   }
 ]
