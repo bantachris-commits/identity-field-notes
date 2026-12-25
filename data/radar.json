@@ -1,23 +1,5 @@
 [
   {
-    "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
-    "publishedDate": "2026-12-23",
-    "id": "a14e1fc9787ae87b",
-    "date": "2026-12-23",
-    "source": "Okta Threat Intelligence",
-    "title": "Shrinking your attack surface for the agentic era",
-    "url": "https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/",
-    "tags": [
-      "IAM",
-      "ITDR",
-      "OAuth",
-      "NHI",
-      "AI-agent authorization"
-    ],
-    "note": "Okta reports agentic offensive frameworks exploiting legacy authentication endpoints, readable client secrets, and unrestricted SSWS tokens, with concrete hardening changes for administrators.",
-    "score": 97
-  },
-  {
     "firstSeenAt": "2026-12-24T11:57:29.307144-07:00",
     "publishedDate": "2026-12-23",
     "id": "c14f20ea4642d6a0",
@@ -33,6 +15,76 @@
     ],
     "note": "The W3C breach combined exploitation of a public-facing service with compromised SSH keys, account passwords, and an unauthorized access token for lateral movement across infrastructure. (bleepingcomputer.com",
     "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-24T23:52:58.756657-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "2837f1c33f17fe7b",
+    "date": "2026-12-23",
+    "source": "New York Department of Financial Services via Bloomberg Law",
+    "title": "MoneyGram to Pay New York $5 Million Over 2024 Data Breach",
+    "url": "https://news.bloomberglaw.com/privacy-and-data-security/moneygram-to-pay-new-york-5-million-over-2024-data-breach",
+    "tags": [
+      "MFA",
+      "help-desk security",
+      "account recovery",
+      "ITDR"
+    ],
+    "note": "The regulatory settlement identifies an outsourced help-desk reset process based on easily known facts as the identity-control failure that enabled password and MFA resets, including for privileged accounts.",
+    "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "a14e1fc9787ae87b",
+    "date": "2026-12-23",
+    "source": "Okta Security",
+    "title": "Shrinking your attack surface for the agentic era",
+    "url": "https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/",
+    "tags": [
+      "IAM",
+      "ITDR",
+      "OAuth",
+      "AI-agent authorization",
+      "NHI"
+    ],
+    "note": "Okta details product and defensive changes driven by agentic offensive frameworks, including legacy authentication-endpoint retirement, token constraints, secret management and detection of automated identity abuse.",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-24T23:52:58.756657-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "d960990561b8e099",
+    "date": "2026-12-23",
+    "source": "IETF",
+    "title": "Interoperability Profile for Cross-Runtime Agentic Delegation and Execution Provenance",
+    "url": "https://datatracker.ietf.org/doc/html/draft-ezell-wimse-delegation-interop-profile-01",
+    "tags": [
+      "NHI",
+      "AI-agent authorization",
+      "WIMSE",
+      "OAuth",
+      "DPoP"
+    ],
+    "note": "The profile specifies fail-closed delegation-chain validation, proof-of-possession, replay protection, idempotency and audit correlation across agent runtimes and MCP services.",
+    "score": 93
+  },
+  {
+    "firstSeenAt": "2026-12-24T23:52:58.756657-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "c6d6540a36e87a42",
+    "date": "2026-12-23",
+    "source": "IETF",
+    "title": "Grant Identity for OAuth Delegated Grants",
+    "url": "https://datatracker.ietf.org/doc/html/draft-garg-oauth-grant-identifier-00",
+    "tags": [
+      "OAuth",
+      "token security",
+      "delegation",
+      "revocation"
+    ],
+    "note": "This new draft defines a stable identity for continuing OAuth grants, a useful foundation for delegated-agent authorization, grant lifecycle management and reliable revocation propagation.",
+    "score": 88
   },
   {
     "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
@@ -79,13 +131,14 @@
     "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
     "tags": [
-      "Entra",
       "NHI",
+      "Entra",
       "OAuth",
-      "Service-account abuse",
-      "AI-agent authorization"
+      "service principals",
+      "secrets",
+      "ITDR"
     ],
-    "note": "Microsoft details abuse of Ivanti-connected application secrets to obtain app-only Graph tokens, add persistent credentials to applications, and access mailboxes, storage keys, and AKS credentials.",
+    "note": "Microsoft documents attackers using stolen Ivanti-held application secrets to obtain app-only tokens, access Graph and mailboxes, and operate without interactive sign-ins or MFA.",
     "score": 100
   },
   {
@@ -140,6 +193,24 @@
       "Service accounts"
     ],
     "note": "A useful case study in how stolen application secrets enabled service-principal authentication, token acquisition and access to Dataverse, Azure Resource Manager and Microsoft Graph.",
+    "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-24T23:52:58.756657-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "e447db391a416c14",
+    "date": "2026-12-22",
+    "source": "Dicker Data",
+    "title": "Cyber Security Incident Update",
+    "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf#page=1",
+    "tags": [
+      "PAM",
+      "Entra",
+      "delegated administration",
+      "MFA bypass",
+      "CSP"
+    ],
+    "note": "Dicker Data\u2019s exchange filing confirms compromised application credentials were used through delegated CSP administration to reach 57 Microsoft tenants belonging to 48 partners and customers.",
     "score": 98
   },
   {
@@ -244,6 +315,23 @@
     ],
     "note": "A newly revised Internet-Draft proposes DNS-backed agent identifiers, signed request verification, delegation chains, status and revocation documents, and replay protection for software agents.",
     "score": 86
+  },
+  {
+    "firstSeenAt": "2026-12-24T23:52:58.756657-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "49f483cd529da1b5",
+    "date": "2026-12-22",
+    "source": "Auth0",
+    "title": "ConnectID for Auth0, Powered by Persona",
+    "url": "https://auth0.com/blog/connectid-for-auth0-powered-by-persona/",
+    "tags": [
+      "CIAM",
+      "authentication",
+      "account recovery",
+      "authorization"
+    ],
+    "note": "The implementation is a useful reference for server-side verification, privacy-minimized assurance claims, separate resource audiences and fail-closed step-up access decisions.",
+    "score": 73
   },
   {
     "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
@@ -388,6 +476,24 @@
     ],
     "note": "IBM disclosed multiple critical access-management flaws, including authentication bypass, user impersonation, token forgery and unauthenticated command execution, with no workaround listed.",
     "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-24T23:52:58.756657-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "fc15d7d45033f71f",
+    "date": "2026-12-21",
+    "source": "Okta Threat Intelligence",
+    "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
+    "url": "https://www.okta.com/en-nl/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/",
+    "tags": [
+      "ITDR",
+      "IAM",
+      "MFA",
+      "access control",
+      "AI-agent authorization"
+    ],
+    "note": "Okta\u2019s threat report ties observed compromises to unintended MFA bypass conditions and broken application access control while describing automated reconnaissance of identity providers and federation paths.",
+    "score": 95
   },
   {
     "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
@@ -3371,110 +3477,5 @@
     ],
     "note": "Microsoft confirmed an exploited unauthenticated authorization flaw in Azure API Management Classic that enabled administrative operations and access to stored secrets, requiring credential rotation and activity review.",
     "score": 97
-  },
-  {
-    "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
-    "publishedDate": "2026-12-03",
-    "id": "27a546e2b2c58991",
-    "date": "2026-12-03",
-    "source": "Microsoft Entra Blog",
-    "title": "What's new in Microsoft Entra: December 2026",
-    "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459",
-    "tags": [
-      "Microsoft Entra",
-      "ITDR",
-      "IGA",
-      "PAM",
-      "AI Agents",
-      "Passkeys"
-    ],
-    "note": "Microsoft's monthly Entra update includes the Identity Risk Reduction Agent, recovery and governance improvements, reduced standing privilege, and controls extending identity and access governance to AI agents.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
-    "publishedDate": "2026-12-03",
-    "id": "20de2a25569ed98f",
-    "date": "2026-12-03",
-    "source": "OpenID Foundation",
-    "title": "OpenID for Identity Assurance published as an ISO/IEC standard",
-    "url": "https://openid.net/openid-for-identity-assurance-published-as-an-iso-iec-standard/",
-    "tags": [
-      "OpenID",
-      "Identity assurance",
-      "Standards",
-      "Federation"
-    ],
-    "note": "Covers ISO/IEC publication of OpenID for Identity Assurance 1.0, an important standards milestone for portable, auditable identity-verification claims.",
-    "score": 78
-  },
-  {
-    "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
-    "publishedDate": "2026-12-02",
-    "id": "5467141c4d318066",
-    "date": "2026-12-02",
-    "source": "Google Cloud",
-    "title": "How Confidential Agents can help you achieve continuous compliance",
-    "url": "https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance",
-    "tags": [
-      "AI-agent authorization",
-      "NHI",
-      "cloud IAM"
-    ],
-    "note": "Google Cloud's piece examines hardware-rooted protection and continuous compliance for confidential AI agents, relevant to workload identity and high-risk agent execution.",
-    "score": 78
-  },
-  {
-    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
-    "publishedDate": "2026-12-01",
-    "id": "b8eacd3b2048e100",
-    "date": "2026-12-01",
-    "source": "Salt Labs",
-    "title": "Registered Is Not Trusted: One-Click Account Takeovers Through MCP OAuth",
-    "url": "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
-    "tags": [
-      "OAuth",
-      "AI-agent authorization",
-      "MCP",
-      "Session/token abuse"
-    ],
-    "note": "Shows how open dynamic client registration combined with redirect validation, CSRF, or consent-binding failures enabled one-click account takeover paths in three major MCP integrations.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
-    "publishedDate": "2026-12-01",
-    "id": "0ae14aaf747e87c3",
-    "date": "2026-12-01",
-    "source": "AWS",
-    "title": "AWS Identity and Access Management announces support for agent and workload identity (preview",
-    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
-    "tags": [
-      "AWS",
-      "NHI",
-      "Workload identity",
-      "AI-agent authorization",
-      "SPIFFE"
-    ],
-    "note": "AWS introduces verifiable SPIFFE-compliant agent and workload identities, short-lived credentials, an IAM credential broker, and enterprise-managed authorization for AWS MCP access.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
-    "publishedDate": "2026-11-24",
-    "id": "db7022cd61020f17",
-    "date": "2026-11-24",
-    "source": "Acquia",
-    "title": "Customer and Partner actions: November 2026 security incident",
-    "url": "https://docs.acquia.com/resources/help/102016-customer-actions-november-2026-security-incident",
-    "tags": [
-      "Secrets",
-      "Federation",
-      "SAML",
-      "NHI",
-      "Incident Response"
-    ],
-    "note": "Acquia\u2019s updated response guidance says customer environments may have exposed credentials, API tokens, SSH keys, certificates, database secrets, and SAML private keys, requiring deletion and reissuance rather than simple disabling. (docs.acquia.com",
-    "score": 92
   }
 ]
