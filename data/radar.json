@@ -34,24 +34,6 @@
     "score": 96
   },
   {
-    "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
-    "publishedDate": "2026-12-23",
-    "id": "a14e1fc9787ae87b",
-    "date": "2026-12-23",
-    "source": "Okta Security",
-    "title": "Shrinking your attack surface for the agentic era",
-    "url": "https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/",
-    "tags": [
-      "IAM",
-      "ITDR",
-      "OAuth",
-      "AI-agent authorization",
-      "NHI"
-    ],
-    "note": "Okta details product and defensive changes driven by agentic offensive frameworks, including legacy authentication-endpoint retirement, token constraints, secret management and detection of automated identity abuse.",
-    "score": 94
-  },
-  {
     "firstSeenAt": "2026-12-24T23:52:58.756657-07:00",
     "publishedDate": "2026-12-23",
     "id": "d960990561b8e099",
@@ -104,6 +86,24 @@
     "score": 87
   },
   {
+    "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "a14e1fc9787ae87b",
+    "date": "2026-12-23",
+    "source": "Okta Security",
+    "title": "Shrinking your attack surface for the agentic era",
+    "url": "https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/",
+    "tags": [
+      "ITDR",
+      "AI-agent authorization",
+      "OAuth",
+      "Session security",
+      "IAM"
+    ],
+    "note": "Okta Threat Intelligence describes agentic attacks abusing compromised privileged credentials, MFA gaps, legacy authentication endpoints, open redirects, and overly broad OAuth token permissions.",
+    "score": 86
+  },
+  {
     "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
     "publishedDate": "2026-12-22",
     "id": "abccb1d5f0ad87de",
@@ -131,14 +131,14 @@
     "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
     "tags": [
-      "NHI",
+      "IAM",
       "Entra",
+      "NHI",
       "OAuth",
-      "service principals",
-      "secrets",
+      "AI-agent authorization",
       "ITDR"
     ],
-    "note": "Microsoft documents attackers using stolen Ivanti-held application secrets to obtain app-only tokens, access Graph and mailboxes, and operate without interactive sign-ins or MFA.",
+    "note": "Primary Microsoft research details how stolen Ivanti-held client secrets enabled app-only Entra sign-ins, Graph reconnaissance, mailbox searches, persistence through added app credentials, and Azure credential access without interactive MFA.",
     "score": 100
   },
   {
@@ -158,24 +158,6 @@
     ],
     "note": "Dicker Data reported stolen credentials and Temporary Access Pass abuse that bypassed MFA and enabled delegated administrators to create accounts, assign privileges, and reset passwords across partner tenants.",
     "score": 99
-  },
-  {
-    "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
-    "publishedDate": "2026-12-22",
-    "id": "084bd074643d6dae",
-    "date": "2026-12-22",
-    "source": "BleepingComputer",
-    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-    "tags": [
-      "PAM",
-      "Entra",
-      "MFA-bypass",
-      "Delegated-admin",
-      "ITDR"
-    ],
-    "note": "Attackers used stolen credentials and Temporary Access Passes to bypass enforced MFA, abuse delegated administration, create accounts, assign privileges, and reset passwords across customer tenants. (bleepingcomputer.com",
-    "score": 98
   },
   {
     "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
@@ -232,6 +214,43 @@
     "score": 96
   },
   {
+    "firstSeenAt": "2026-12-25T11:50:53.566233-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "0b54a57352783af0",
+    "date": "2026-12-22",
+    "source": "Expel",
+    "title": "Ivanti ITSM incident: Stolen secrets, Entra access, and IOCs",
+    "url": "https://expel.com/blog/ivanti-itsm-incident-entra-app-access/",
+    "tags": [
+      "IAM",
+      "Entra",
+      "NHI",
+      "OAuth",
+      "Secrets",
+      "Incident"
+    ],
+    "note": "Useful incident-response perspective on the Ivanti cloud compromise, including affected application credentials, Graph activity, service-principal behavior, and practical hunting indicators.",
+    "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-25T11:50:53.566233-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "57d57e320a686d5c",
+    "date": "2026-12-22",
+    "source": "Dicker Data / ASX",
+    "title": "Cyber Security Incident Update - 22 December 2026 - Final",
+    "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf",
+    "tags": [
+      "PAM",
+      "Entra",
+      "MFA",
+      "Delegated administration",
+      "Incident"
+    ],
+    "note": "Primary filing confirms unauthorized access to Microsoft CSP management environments and customer Microsoft tenancies, with delegated administrative permissions and subsequent privilege-control changes under review.",
+    "score": 95
+  },
+  {
     "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
     "publishedDate": "2026-12-22",
     "id": "7f4d6905c4ebd09b",
@@ -248,6 +267,24 @@
     ],
     "note": "The vulnerability allows an unauthenticated attacker to link an unverified third-party identity to a victim account when email matching is used.",
     "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "084bd074643d6dae",
+    "date": "2026-12-22",
+    "source": "BleepingComputer",
+    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+    "tags": [
+      "PAM",
+      "Entra",
+      "MFA",
+      "GDAP",
+      "Incident"
+    ],
+    "note": "Independent reporting adds operational detail on the Dicker Data compromise and warns that rogue accounts or app registrations may have provided persistence in affected Microsoft tenants.",
+    "score": 92
   },
   {
     "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
@@ -567,6 +604,23 @@
     "score": 86
   },
   {
+    "firstSeenAt": "2026-12-25T11:50:53.566233-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "c68c5189a296da02",
+    "date": "2026-12-21",
+    "source": "European Commission",
+    "title": "European Digital Identity (EUDI Regulation",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation",
+    "tags": [
+      "Digital identity",
+      "Federation",
+      "Authentication",
+      "Standards"
+    ],
+    "note": "The Commission's latest update is a useful implementation checkpoint as Member States approach the end-2026 obligation to provide interoperable EU Digital Identity Wallets and relying parties prepare for verified-attribute flows.",
+    "score": 74
+  },
+  {
     "firstSeenAt": "2026-12-22T07:31:25.419042-07:00",
     "publishedDate": "2026-12-21",
     "id": "7bc36d9fc6b69f95",
@@ -593,11 +647,12 @@
     "tags": [
       "IAM",
       "Federation",
+      "Account linking",
       "Authentication",
-      "Account takeover"
+      "Incident"
     ],
-    "note": "A critical Keycloak identity-brokering flaw can let an attacker authenticate with their own external account and be logged in as another user, potentially including administrators, without the victim\u2019s password or MFA.",
-    "score": 99
+    "note": "The flaw is especially relevant to federated IAM teams because exploitation can enable account takeover through identity brokering and account-linking workflow weaknesses without the victim's password or MFA device.",
+    "score": 91
   },
   {
     "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
@@ -632,6 +687,23 @@
     ],
     "note": "Fake AI-agent-themed iOS apps captured genuine Facebook sessions after users completed authentication, demonstrating why password changes and MFA alone may not evict session theft.",
     "score": 91
+  },
+  {
+    "firstSeenAt": "2026-12-25T11:50:53.566233-07:00",
+    "publishedDate": "2026-12-19",
+    "id": "3c7481e0b9dd9a5c",
+    "date": "2026-12-19",
+    "source": "Google Cloud",
+    "title": "Prepare for upcoming authorization changes",
+    "url": "https://docs.cloud.google.com/application-integration/docs/prepare-for-authorization-changes",
+    "tags": [
+      "IAM",
+      "NHI",
+      "Service accounts",
+      "Authorization"
+    ],
+    "note": "Google Cloud is changing how Application Integration runs scheduled, event-driven, and asynchronous workloads, requiring explicit run-as service-account configuration and Service Account User permissions before January 15, 2027.",
+    "score": 82
   },
   {
     "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
@@ -793,24 +865,6 @@
     "score": 95
   },
   {
-    "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
-    "publishedDate": "2026-12-18",
-    "id": "d29496329c0c89a1",
-    "date": "2026-12-18",
-    "source": "LastPass",
-    "title": "Spotted, Traced, Shut Down: Inside LastPass's Response to the LimoLane Phishing Campaign",
-    "url": "https://blog.lastpass.com/posts/limolane-phishing-campaign",
-    "tags": [
-      "MFA",
-      "Phishing",
-      "Session Theft",
-      "Passkeys",
-      "Incident"
-    ],
-    "note": "LastPass describes a real-time phishing relay targeting master passwords and one-time codes while noting that passkeys and security keys resist this attack path.",
-    "score": 93
-  },
-  {
     "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
     "publishedDate": "2026-12-18",
     "id": "3ae866dfddc080fb",
@@ -878,6 +932,24 @@
     ],
     "note": "A new OAuth draft defines metadata that lets authorization servers advertise that DPoP-bound tokens are mandatory, reducing ambiguity around sender-constrained token deployment.",
     "score": 90
+  },
+  {
+    "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "d29496329c0c89a1",
+    "date": "2026-12-18",
+    "source": "LastPass",
+    "title": "Spotted, Traced, Shut Down: Inside LastPass's Response to the LimoLane Phishing Campaign",
+    "url": "https://blog.lastpass.com/posts/limolane-phishing-campaign",
+    "tags": [
+      "MFA",
+      "Passkeys",
+      "Session security",
+      "Phishing",
+      "Incident"
+    ],
+    "note": "Primary disclosure describes a campaign relaying LastPass master passwords and one-time codes in real time through convincing account-security lures and cloned login flows.",
+    "score": 88
   },
   {
     "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
@@ -1032,6 +1104,23 @@
       "offboarding"
     ],
     "note": "The update shows Microsoft combining mover workflows, time-bound access packages, identity verification and recurring reviews to reduce stale and excessive access.",
+    "score": 78
+  },
+  {
+    "firstSeenAt": "2026-12-25T11:50:53.566233-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "e28d324a3e657bb0",
+    "date": "2026-12-18",
+    "source": "Microsoft 365 Developer Blog",
+    "title": "Upcoming security change to Microsoft Graph PowerShell interactive sign-in",
+    "url": "https://devblogs.microsoft.com/microsoft365dev/upcoming-security-change-to-microsoft-graph-powershell-interactive-sign-in/",
+    "tags": [
+      "OAuth",
+      "Authentication",
+      "Developer identity",
+      "Session security"
+    ],
+    "note": "Microsoft will require a secure browser authorization response for Graph PowerShell interactive sign-in beginning February 23, 2027, affecting older versions that return authorization codes through localhost query strings.",
     "score": 78
   },
   {
@@ -3389,93 +3478,5 @@
     ],
     "note": "Mixpanel attributes the incident to vulnerable third-party open-source software and revoked API secrets, service-account credentials, OAuth access, and user sessions.",
     "score": 93
-  },
-  {
-    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
-    "publishedDate": "2026-12-04",
-    "id": "b1d7b1a3125117a0",
-    "date": "2026-12-04",
-    "source": "Okta",
-    "title": "Secure AI Agents in Okta From Any Cross App Access-Supported IdP",
-    "url": "https://www.okta.com/en-sg/blog/product-innovation/secure-ai-agents-okta-xaa/",
-    "tags": [
-      "AI-Agent Authorization",
-      "OAuth",
-      "Federation",
-      "NHI",
-      "Machine Identity"
-    ],
-    "note": "This product move makes third-party agent identity assertions and Cross App Access generally available, with centralized policy, auditability, and revocation controls.",
-    "score": 90
-  },
-  {
-    "firstSeenAt": "2026-12-17T06:41:27.834914-07:00",
-    "publishedDate": "2026-12-04",
-    "id": "da2a3b917ab90d71",
-    "date": "2026-12-04",
-    "source": "Okta",
-    "title": "What's New in Okta for AI Agents \u2014 December 2026",
-    "url": "https://support.okta.com/help/s/article/what-s-new-in-okta-for-ai-agents?language=en_US",
-    "tags": [
-      "AI-agent authorization",
-      "NHI",
-      "OAuth",
-      "ITDR"
-    ],
-    "note": "Okta documents a runtime kill switch that stops gateway requests from deactivated agents, plus token metadata and lifecycle controls relevant to agent containment and authorization telemetry.",
-    "score": 84
-  },
-  {
-    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
-    "publishedDate": "2026-12-03",
-    "id": "aee3105fdb0ad521",
-    "date": "2026-12-03",
-    "source": "BleepingComputer",
-    "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-    "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-    "tags": [
-      "Microsoft Entra",
-      "ITDR",
-      "OAuth",
-      "Token theft",
-      "MFA bypass"
-    ],
-    "note": "Huntress identified 468 rogue Entra device registrations across 305 organizations, with stolen device-flow tokens and Primary Refresh Tokens preserving access after password resets.",
-    "score": 99
-  },
-  {
-    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
-    "publishedDate": "2026-12-03",
-    "id": "cf144f2d937640ea",
-    "date": "2026-12-03",
-    "source": "Huntress",
-    "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
-    "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations?trk=public_post_comment-text",
-    "tags": [
-      "Microsoft Entra",
-      "OAuth",
-      "Token abuse",
-      "MFA bypass",
-      "ITDR"
-    ],
-    "note": "Huntress observed 468 rogue device registrations across 305 organizations after device-code phishing stole tokens, showing why password resets alone do not remove persistent Entra access.",
-    "score": 99
-  },
-  {
-    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
-    "publishedDate": "2026-12-03",
-    "id": "c8ca8c0f987abc61",
-    "date": "2026-12-03",
-    "source": "Microsoft Security Response Center",
-    "title": "CVE-2026-139934 - Azure API Management Elevation of Privilege Vulnerability",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1",
-    "tags": [
-      "Microsoft Entra",
-      "Authorization",
-      "Secrets",
-      "Cloud IAM"
-    ],
-    "note": "Microsoft confirmed an exploited unauthenticated authorization flaw in Azure API Management Classic that enabled administrative operations and access to stored secrets, requiring credential rotation and activity review.",
-    "score": 97
   }
 ]
