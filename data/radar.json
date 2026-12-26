@@ -63,11 +63,28 @@
       "IAM",
       "ITDR",
       "OAuth",
-      "AI-agents",
-      "NHI"
+      "NHI",
+      "AI-agent authorization"
     ],
-    "note": "Okta details how agentic offensive frameworks are exploiting legacy authentication endpoints, exposed client secrets and long-lived API tokens, alongside defensive changes to Okta Identity Engine.",
+    "note": "Explains how agentic offensive frameworks are exploiting legacy authentication, readable client secrets, long-lived SSWS tokens and replayable OAuth tokens, and documents concrete Okta control changes and detections.",
     "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-26T06:40:16.044885-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "bbafc4e6bd923696",
+    "date": "2026-12-23",
+    "source": "The Record by Recorded Future News",
+    "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+    "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+    "tags": [
+      "MFA",
+      "Help desk abuse",
+      "Account recovery",
+      "Offboarding"
+    ],
+    "note": "New York regulators found attackers impersonated employees and persuaded the IT help desk to reset credentials while required MFA-reset safeguards and third-party help-desk controls were ineffective.",
+    "score": 94
   },
   {
     "firstSeenAt": "2026-12-24T23:52:58.756657-07:00",
@@ -183,15 +200,33 @@
     "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
     "tags": [
-      "IAM",
       "Microsoft Entra",
       "NHI",
       "OAuth",
+      "Service accounts",
       "ITDR",
-      "AI agents"
+      "AI-agent authorization"
     ],
-    "note": "A high-value incident analysis showing how stolen Ivanti-held application secrets enabled app-only Entra access, mailbox credential hunting, added persistence credentials, and Azure credential theft without user MFA.",
+    "note": "Primary research details how stolen Ivanti integration secrets enabled app-only Entra access, tenant reconnaissance, mailbox searches, persistence through added app credentials and Azure credential theft without MFA.",
     "score": 100
+  },
+  {
+    "firstSeenAt": "2026-12-25T11:50:53.566233-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "57d57e320a686d5c",
+    "date": "2026-12-22",
+    "source": "Dicker Data / ASX",
+    "title": "Cyber Security Incident Update \u2014 22 December 2026",
+    "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf",
+    "tags": [
+      "Microsoft Entra",
+      "PAM",
+      "MFA bypass",
+      "Delegated administration",
+      "Cross-tenant access"
+    ],
+    "note": "The distributor reports compromised application credentials were used to reach 57 Microsoft tenants across 48 partners through delegated administration, making this a significant CSP/GDAP blast-radius case.",
+    "score": 99
   },
   {
     "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
@@ -202,14 +237,14 @@
     "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
     "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/amp/",
     "tags": [
-      "PAM",
       "Microsoft Entra",
       "MFA bypass",
-      "delegated administration",
-      "ITDR"
+      "PAM",
+      "GDAP",
+      "Offboarding"
     ],
-    "note": "Dicker Data reported stolen credentials and Temporary Access Pass abuse that bypassed MFA and enabled delegated administrators to create accounts, assign privileges, and reset passwords across partner tenants.",
-    "score": 99
+    "note": "Adds operational detail to the Dicker Data disclosure, including Temporary Access Pass abuse, rogue account creation, privilege assignment and password resets in downstream customer tenants.",
+    "score": 98
   },
   {
     "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
@@ -245,24 +280,6 @@
       "CSP"
     ],
     "note": "Dicker Data\u2019s exchange filing confirms compromised application credentials were used through delegated CSP administration to reach 57 Microsoft tenants belonging to 48 partners and customers.",
-    "score": 98
-  },
-  {
-    "firstSeenAt": "2026-12-25T11:50:53.566233-07:00",
-    "publishedDate": "2026-12-22",
-    "id": "57d57e320a686d5c",
-    "date": "2026-12-22",
-    "source": "ASX / Dicker Data",
-    "title": "Cyber Security Incident",
-    "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf",
-    "tags": [
-      "Microsoft Entra",
-      "MFA",
-      "PAM",
-      "ITDR",
-      "Third-party risk"
-    ],
-    "note": "Primary disclosure of compromised application credentials and delegated CSP administration being used to access 57 Microsoft tenancies across 48 partners, with persistent-access risk in downstream tenants.",
     "score": 98
   },
   {
@@ -640,6 +657,23 @@
     "score": 91
   },
   {
+    "firstSeenAt": "2026-12-26T06:40:16.044885-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "1b8616b74f41660e",
+    "date": "2026-12-21",
+    "source": "W3C",
+    "title": "Security incident of 19\u201320 December 2026",
+    "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+    "tags": [
+      "Secrets",
+      "Session theft",
+      "Credential rotation",
+      "Federation"
+    ],
+    "note": "W3C\u2019s incident disclosure describes exploitation of a public service followed by 32 hours of internal access, exposure of account data and communications credentials, and broad SSH-key, token and session revocation.",
+    "score": 91
+  },
+  {
     "firstSeenAt": "2026-12-24T11:57:29.307144-07:00",
     "publishedDate": "2026-12-21",
     "id": "1467247adfd34a93",
@@ -648,13 +682,30 @@
     "title": "LastPass warns of new phishing attacks targeting master passwords",
     "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
     "tags": [
-      "MFA",
-      "Passkeys",
+      "MFA bypass",
       "Phishing",
-      "Credential-theft"
+      "Session theft",
+      "Passkeys"
     ],
-    "note": "LastPass details the LimoLane campaign\u2019s real-time relay of master passwords and MFA codes and recommends phishing-resistant FIDO2 keys or passkeys.",
-    "score": 91
+    "note": "Covers the LimoLane campaign\u2019s real-time relay of LastPass master passwords and MFA codes, with lures abusing account-recovery and authenticator-management workflows.",
+    "score": 88
+  },
+  {
+    "firstSeenAt": "2026-12-26T06:40:16.044885-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "d98fb7b1696184fb",
+    "date": "2026-12-21",
+    "source": "BleepingComputer",
+    "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+    "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+    "tags": [
+      "NHI",
+      "Session theft",
+      "Secrets",
+      "Credential exposure"
+    ],
+    "note": "Uses the DEUTZ SerDia supply-chain incident and credential-exposure data to show why password resets alone are insufficient when browser cookies, SSH keys, VPN credentials and cloud tokens may also be stolen.",
+    "score": 87
   },
   {
     "firstSeenAt": "2026-12-22T16:29:47.013016-07:00",
@@ -717,13 +768,12 @@
     "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
     "tags": [
       "IAM",
-      "Federation",
-      "Authentication",
-      "Account-takeover",
-      "Incident"
+      "Authentication bypass",
+      "MFA bypass",
+      "Federation"
     ],
-    "note": "The report covers CVE-2026-127227, an identity-brokering flaw that can let attackers impersonate other users, including administrators, without their passwords or MFA devices.",
-    "score": 97
+    "note": "Reports active exploitation of a Keycloak authentication-bypass flaw capable of taking over ordinary and administrator accounts without passwords or MFA completion.",
+    "score": 95
   },
   {
     "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
@@ -3184,24 +3234,6 @@
     "score": 98
   },
   {
-    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "a7f7d3ce218ca63d",
-    "date": "2026-12-07",
-    "source": "CrowdStrike",
-    "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
-    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
-    "tags": [
-      "IAM",
-      "SSO",
-      "MFA Bypass",
-      "NHI",
-      "Incident"
-    ],
-    "note": "Three intrusions into Apereo CAS exposed LDAP data, SSO tickets, TOTP seeds, Kerberos keytabs, SAML signing keys and OAuth/JWT signing material, illustrating the downstream impact of compromising an identity broker.",
-    "score": 97
-  },
-  {
     "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
     "publishedDate": "2026-12-07",
     "id": "2cc54c591107b35f",
@@ -3324,6 +3356,24 @@
     "score": 94
   },
   {
+    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
+    "publishedDate": "2026-12-07",
+    "id": "a7f7d3ce218ca63d",
+    "date": "2026-12-07",
+    "source": "CrowdStrike",
+    "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+    "tags": [
+      "IAM",
+      "SSO",
+      "Service accounts",
+      "Secrets",
+      "AI-agent authorization"
+    ],
+    "note": "Primary technical research on three compromises of Apereo CAS shows attackers harvesting TOTP seeds, Kerberos material, SAML/OAuth signing secrets, service-account credentials and LAPS passwords at machine speed.",
+    "score": 93
+  },
+  {
     "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
     "publishedDate": "2026-12-07",
     "id": "960f0393c5d1f585",
@@ -3428,55 +3478,5 @@
     ],
     "note": "New beta capabilities discover agents across more than 30 platforms, map their tokens, API keys and service principals, and identify ownership, privilege and sensitive-data exposure gaps.",
     "score": 88
-  },
-  {
-    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "76e9c022504ca51b",
-    "date": "2026-12-07",
-    "source": "Saviynt",
-    "title": "Saviynt Launches Agent Identity Authority, an Identity Provider for Agents and Non-Human Identities",
-    "url": "https://saviynt.com/press-release/zuma-ai-agent-identity-security?hsLang=en",
-    "tags": [
-      "IGA",
-      "NHI",
-      "AI-agent authorization"
-    ],
-    "note": "Saviynt made generally available an agent identity provider that binds delegated authority to verifiable agent identities across multi-agent workflows.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-12-24T11:57:29.307144-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "76766895d8bdf6d1",
-    "date": "2026-12-07",
-    "source": "Microsoft Learn",
-    "title": "Prepare for SMS and voice retirement",
-    "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december",
-    "tags": [
-      "Entra",
-      "Passkeys",
-      "MFA",
-      "Authentication"
-    ],
-    "note": "Microsoft\u2019s Entra transition guidance sets February 1, 2027 as the start of Microsoft-provided SMS and voice authentication retirement and directs organizations toward passkeys or other stronger methods. (learn.microsoft.com",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "fe27cc484df86f6e",
-    "date": "2026-12-07",
-    "source": "Microsoft Learn",
-    "title": "Prepare for SMS and voice retirement in Microsoft Entra ID",
-    "url": "https://learn.microsoft.com/partner-center/announcements/2026-december",
-    "tags": [
-      "Microsoft Entra",
-      "Passkeys",
-      "MFA",
-      "Authentication"
-    ],
-    "note": "Microsoft sets a February 1, 2027 start date for retiring Microsoft-provided SMS and voice authentication, increasing the urgency of passkey and phishing-resistant MFA migration.",
-    "score": 85
   }
 ]
