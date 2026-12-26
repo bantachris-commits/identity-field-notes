@@ -1,5 +1,23 @@
 [
   {
+    "firstSeenAt": "2026-12-25T23:32:51.906909-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "128d61a4d77e406e",
+    "date": "2026-12-23",
+    "source": "Cloud Security Alliance AI Safety Initiative",
+    "title": "Rotated but Still Resident: Storm-3429\u2019s Self-Issued Entra App Secrets",
+    "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-storm3429-ivanti-itsm-entra-app-secret-per/",
+    "tags": [
+      "Microsoft Entra",
+      "NHI",
+      "OAuth",
+      "ITDR",
+      "Incident"
+    ],
+    "note": "A technically detailed analysis of the Ivanti ITSM compromise showing how attackers added their own Entra application secrets and certificates, leaving persistence after customers rotated the vendor-held secret.",
+    "score": 99
+  },
+  {
     "firstSeenAt": "2026-12-24T11:57:29.307144-07:00",
     "publishedDate": "2026-12-23",
     "id": "c14f20ea4642d6a0",
@@ -31,6 +49,24 @@
       "ITDR"
     ],
     "note": "The regulatory settlement identifies an outsourced help-desk reset process based on easily known facts as the identity-control failure that enabled password and MFA resets, including for privileged accounts.",
+    "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "a14e1fc9787ae87b",
+    "date": "2026-12-23",
+    "source": "Okta Threat Intelligence",
+    "title": "Shrinking your attack surface for the agentic era",
+    "url": "https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/",
+    "tags": [
+      "IAM",
+      "ITDR",
+      "OAuth",
+      "AI-agents",
+      "NHI"
+    ],
+    "note": "Okta details how agentic offensive frameworks are exploiting legacy authentication endpoints, exposed client secrets and long-lived API tokens, alongside defensive changes to Okta Identity Engine.",
     "score": 96
   },
   {
@@ -101,24 +137,6 @@
     ],
     "note": "Microsoft\u2019s newly published analysis provides practitioner-relevant insight into how agentic offensive frameworks operationalize stolen credentials, reconnaissance, and attack-path decisions at machine speed.",
     "score": 87
-  },
-  {
-    "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
-    "publishedDate": "2026-12-23",
-    "id": "a14e1fc9787ae87b",
-    "date": "2026-12-23",
-    "source": "Okta Security",
-    "title": "Shrinking your attack surface for the agentic era",
-    "url": "https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/",
-    "tags": [
-      "ITDR",
-      "AI-agent authorization",
-      "OAuth",
-      "Session security",
-      "IAM"
-    ],
-    "note": "Okta Threat Intelligence describes agentic attacks abusing compromised privileged credentials, MFA gaps, legacy authentication endpoints, open redirects, and overly broad OAuth token permissions.",
-    "score": 86
   },
   {
     "firstSeenAt": "2026-12-25T11:56:54.830594-07:00",
@@ -442,24 +460,6 @@
     "score": 99
   },
   {
-    "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
-    "publishedDate": "2026-12-21",
-    "id": "4fca99e235e8fe9e",
-    "date": "2026-12-21",
-    "source": "Dicker Data",
-    "title": "Cyber Security Incident Update",
-    "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
-    "tags": [
-      "IAM",
-      "Microsoft Entra",
-      "MFA",
-      "PAM",
-      "Incident Response"
-    ],
-    "note": "Dicker Data says stolen credentials and Temporary Access Passes bypassed MFA, enabling delegated administration across 57 Microsoft customer tenancies and creation of rogue privileged accounts and applications.",
-    "score": 99
-  },
-  {
     "firstSeenAt": "2026-12-23T07:14:21.668222-07:00",
     "publishedDate": "2026-12-21",
     "id": "b0940befd3deec2f",
@@ -476,6 +476,24 @@
     ],
     "note": "Ivanti\u2019s primary disclosure says attackers abused legitimate functionality, harvested integration credentials and used them against a limited number of customer environments.",
     "score": 99
+  },
+  {
+    "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "4fca99e235e8fe9e",
+    "date": "2026-12-21",
+    "source": "Dicker Data",
+    "title": "Cyber Security Incident Update",
+    "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+    "tags": [
+      "Microsoft Entra",
+      "PAM",
+      "MFA",
+      "GDAP",
+      "Incident"
+    ],
+    "note": "Dicker Data\u2019s primary disclosure describes unauthorized access through compromised application credentials into Microsoft CSP management environments and downstream customer Microsoft tenants.",
+    "score": 98
   },
   {
     "firstSeenAt": "2026-12-22T07:31:25.419042-07:00",
@@ -536,17 +554,18 @@
     "publishedDate": "2026-12-21",
     "id": "779f51aef3cbaa9f",
     "date": "2026-12-21",
-    "source": "IBM",
+    "source": "IBM Support",
     "title": "Security Bulletin: Security vulnerabilities have been found in IBM Verify Identity Access and IBM Security Verify Access",
     "url": "https://www.ibm.com/support/pages/node/7301977",
     "tags": [
       "IAM",
-      "Authentication bypass",
-      "Token security",
-      "RCE"
+      "Federation",
+      "Authentication",
+      "Token-security",
+      "Vulnerability"
     ],
-    "note": "IBM disclosed multiple critical access-management flaws, including authentication bypass, user impersonation, token forgery and unauthenticated command execution, with no workaround listed.",
-    "score": 96
+    "note": "IBM discloses critical authentication-bypass, token-validation and token-forgery vulnerabilities in its identity access products, including CVE-2026-19495 and CVE-2026-17205.",
+    "score": 98
   },
   {
     "firstSeenAt": "2026-12-24T23:52:58.756657-07:00",
@@ -629,13 +648,13 @@
     "title": "LastPass warns of new phishing attacks targeting master passwords",
     "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
     "tags": [
-      "PAM",
+      "MFA",
       "Passkeys",
-      "MFA bypass",
-      "Credential theft"
+      "Phishing",
+      "Credential-theft"
     ],
-    "note": "The LimoLane campaign relays LastPass master passwords and one-time codes through convincing security-alert lures, reinforcing the value of passkeys and session termination after suspected exposure.",
-    "score": 89
+    "note": "LastPass details the LimoLane campaign\u2019s real-time relay of master passwords and MFA codes and recommends phishing-resistant FIDO2 keys or passkeys.",
+    "score": 91
   },
   {
     "firstSeenAt": "2026-12-22T16:29:47.013016-07:00",
@@ -699,12 +718,12 @@
     "tags": [
       "IAM",
       "Federation",
-      "Account linking",
       "Authentication",
+      "Account-takeover",
       "Incident"
     ],
-    "note": "The flaw is especially relevant to federated IAM teams because exploitation can enable account takeover through identity brokering and account-linking workflow weaknesses without the victim's password or MFA device.",
-    "score": 91
+    "note": "The report covers CVE-2026-127227, an identity-brokering flaw that can let attackers impersonate other users, including administrators, without their passwords or MFA devices.",
+    "score": 97
   },
   {
     "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
@@ -811,24 +830,6 @@
     "score": 98
   },
   {
-    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
-    "publishedDate": "2026-12-18",
-    "id": "d188e5713effe4b4",
-    "date": "2026-12-18",
-    "source": "BleepingComputer",
-    "title": "1Password links November security breach to fake job interview",
-    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-    "tags": [
-      "OAuth",
-      "Secrets",
-      "CI/CD",
-      "Session-token-theft",
-      "NHI"
-    ],
-    "note": "The root-cause analysis traces compromise from malware on a developer\u2019s personal device to an established SSH connection, a stolen GitHub OAuth token, CI/CD secrets, GitHub App keys and production deployment.",
-    "score": 96
-  },
-  {
     "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
     "publishedDate": "2026-12-18",
     "id": "31bb50c13f8afa77",
@@ -915,6 +916,24 @@
     ],
     "note": "1Password\u2019s postmortem describes malware from a fake coding challenge stealing a developer\u2019s GitHub OAuth token, enabling workflow tampering, secret theft, and access to customer-related data.",
     "score": 95
+  },
+  {
+    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "d188e5713effe4b4",
+    "date": "2026-12-18",
+    "source": "BleepingComputer",
+    "title": "1Password links November security breach to fake job interview",
+    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "tags": [
+      "OAuth",
+      "Secrets",
+      "CI/CD",
+      "Credential-theft",
+      "Incident"
+    ],
+    "note": "1Password\u2019s post-incident findings show how a developer compromise led to theft of a GitHub OAuth token, CI/CD secrets, app private keys and customer account metadata.",
+    "score": 94
   },
   {
     "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
@@ -1328,6 +1347,24 @@
       "KEV"
     ],
     "note": "This advisory addresses a CISA-listed actively exploited flaw allowing unauthenticated attackers in specific configurations to register reserved identities and gain elevated access.",
+    "score": 97
+  },
+  {
+    "firstSeenAt": "2026-12-25T23:32:51.906909-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "e51c90955456cbe2",
+    "date": "2026-12-17",
+    "source": "AWS",
+    "title": "Issues with Loom for AWS - Authorization, resource group isolation and cross-site scripting issues",
+    "url": "https://aws.amazon.com/security/security-bulletins/2026-230-aws/",
+    "tags": [
+      "AI-agents",
+      "Authorization",
+      "OAuth",
+      "NHI",
+      "AWS"
+    ],
+    "note": "AWS documents multiple Loom for AWS flaws allowing privilege escalation, cross-group access, credential and token disclosure, approval bypass and OAuth account-linking session theft.",
     "score": 97
   },
   {
@@ -2511,6 +2548,23 @@
     "score": 90
   },
   {
+    "firstSeenAt": "2026-12-25T23:32:51.906909-07:00",
+    "publishedDate": "2026-12-11",
+    "id": "dbf244e6e6386707",
+    "date": "2026-12-11",
+    "source": "IETF OAuth Working Group",
+    "title": "The OAuth 2.1 Authorization Framework",
+    "url": "https://www.ietf.org/ietf-ftp/internet-drafts/draft-ietf-oauth-v2-1-18.html",
+    "tags": [
+      "OAuth",
+      "Standards",
+      "Authorization",
+      "Token-security"
+    ],
+    "note": "The latest OAuth 2.1 draft consolidates current OAuth security guidance and clarifies token, authorization-code replay and authentication-boundary considerations relevant to modern IAM designs.",
+    "score": 89
+  },
+  {
     "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
     "publishedDate": "2026-12-11",
     "id": "37a9b1b0387cab60",
@@ -3424,57 +3478,5 @@
     ],
     "note": "Microsoft sets a February 1, 2027 start date for retiring Microsoft-provided SMS and voice authentication, increasing the urgency of passkey and phishing-resistant MFA migration.",
     "score": 85
-  },
-  {
-    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "9144fd25c2b2c330",
-    "date": "2026-12-07",
-    "source": "Okta",
-    "title": "Okta Identity Engine Production release notes \u2014 Version 2026.48.0",
-    "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/versions/release-prod-2026-48-0.htm",
-    "tags": [
-      "Okta",
-      "Passkeys",
-      "FIDO2",
-      "IGA",
-      "MCP"
-    ],
-    "note": "Okta\u2019s December 7 production release adds custom AAGUID allowlisting for passkey authenticators, expands MCP server catalog coverage, and adds an on-premises SCIM connector for SAP user and entitlement lifecycle management. (help.okta.com",
-    "score": 82
-  },
-  {
-    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "28c47ae112a42ee0",
-    "date": "2026-12-07",
-    "source": "AWS",
-    "title": "AWS Security Agent \u2014 API Reference",
-    "url": "https://docs.aws.amazon.com/securityagent/latest/APIReference/Welcome.html",
-    "tags": [
-      "AWS",
-      "AI Agents",
-      "Authorization",
-      "NHI"
-    ],
-    "note": "AWS has published documentation for Security Agent, a frontier security agent that performs architecture review, code review, and on-demand penetration testing across connected environments\u2014an important development for governing agent identities and delegated access. (docs.aws.amazon.com",
-    "score": 78
-  },
-  {
-    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "d8f6480a701427f8",
-    "date": "2026-12-07",
-    "source": "AWS Security Blog",
-    "title": "Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",
-    "url": "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/",
-    "tags": [
-      "ITDR",
-      "AWS",
-      "AI-agent authorization",
-      "PAM"
-    ],
-    "note": "Describes an agentic SecOps beta that uses time-limited IAM delegation and requires analyst approval for disruptive actions such as disabling access keys or isolating instances.",
-    "score": 74
   }
 ]
