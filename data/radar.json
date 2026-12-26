@@ -1,5 +1,22 @@
 [
   {
+    "firstSeenAt": "2026-12-26T15:20:33.862094-07:00",
+    "publishedDate": "2026-12-25",
+    "id": "2aec72b092d5689e",
+    "date": "2026-12-25",
+    "source": "LastPass",
+    "title": "How do you spot and avoid the LimoLane phishing emails?",
+    "url": "https://community.lastpass.com/discussion/5327/how-do-you-spot-and-avoid-the-limolane-phishing-emails",
+    "tags": [
+      "MFA",
+      "Passkeys",
+      "Session/token abuse",
+      "Phishing"
+    ],
+    "note": "The affected provider documents an active real-time credential-relay campaign targeting master passwords and MFA codes, with phishing-resistant authentication as the key mitigation.",
+    "score": 88
+  },
+  {
     "firstSeenAt": "2026-12-25T23:32:51.906909-07:00",
     "publishedDate": "2026-12-23",
     "id": "128d61a4d77e406e",
@@ -105,6 +122,23 @@
     "score": 93
   },
   {
+    "firstSeenAt": "2026-12-26T15:20:33.862094-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "b31d5fc9305e9fdf",
+    "date": "2026-12-23",
+    "source": "AWS",
+    "title": "Agentic AI Lens - AWS Well-Architected Framework",
+    "url": "https://docs.aws.amazon.com/pdfs/wellarchitected/latest/agentic-ai-lens/agentic-ai-lens.pdf",
+    "tags": [
+      "AI-agent authorization",
+      "NHI",
+      "AWS",
+      "OAuth"
+    ],
+    "note": "A practical primary-source review of agent identity, signed OAuth, workload identity, privilege creep, shared tokens and auditability risks in agentic systems.",
+    "score": 89
+  },
+  {
     "firstSeenAt": "2026-12-24T23:52:58.756657-07:00",
     "publishedDate": "2026-12-23",
     "id": "c6d6540a36e87a42",
@@ -156,6 +190,23 @@
     "score": 87
   },
   {
+    "firstSeenAt": "2026-12-26T15:20:33.862094-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "8287cf1ba8366e4b",
+    "date": "2026-12-23",
+    "source": "Palo Alto Networks",
+    "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+    "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+    "tags": [
+      "PAM",
+      "ITDR",
+      "AI-agent authorization",
+      "Market"
+    ],
+    "note": "The proposed acquisition signals Palo Alto Networks' move to combine agentic offensive testing with Cortex and its broader CyberArk-derived identity-security strategy.",
+    "score": 78
+  },
+  {
     "firstSeenAt": "2026-12-25T11:56:54.830594-07:00",
     "publishedDate": "2026-12-23",
     "id": "33f13052456926b5",
@@ -203,12 +254,11 @@
       "Microsoft Entra",
       "NHI",
       "OAuth",
-      "Service accounts",
       "ITDR",
-      "AI-agent authorization"
+      "Secrets"
     ],
-    "note": "Primary research details how stolen Ivanti integration secrets enabled app-only Entra access, tenant reconnaissance, mailbox searches, persistence through added app credentials and Azure credential theft without MFA.",
-    "score": 100
+    "note": "A detailed primary investigation shows stolen Ivanti-held application secrets being used for Entra service-principal sign-ins, persistence, mailbox reconnaissance and Azure credential access.",
+    "score": 99
   },
   {
     "firstSeenAt": "2026-12-25T11:50:53.566233-07:00",
@@ -335,6 +385,23 @@
       "Authentication"
     ],
     "note": "The vulnerability allows an unauthenticated attacker to link an unverified third-party identity to a victim account when email matching is used.",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-26T15:20:33.862094-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "54cc44c83cfadb5e",
+    "date": "2026-12-22",
+    "source": "ScyllaDB",
+    "title": "A Letter from Dor Laor on the Scylla Cloud Security Incident",
+    "url": "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/",
+    "tags": [
+      "PAM",
+      "NHI",
+      "Secrets",
+      "Cloud IAM"
+    ],
+    "note": "The incident update and linked investigation trace control-plane access to stolen credentials, exposed secrets, service-account and access-key abuse, and unauthorized customer-cluster changes.",
     "score": 94
   },
   {
@@ -504,12 +571,12 @@
     "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
     "tags": [
       "Microsoft Entra",
-      "PAM",
       "MFA",
-      "GDAP",
-      "Incident"
+      "PAM",
+      "ITDR",
+      "GDAP"
     ],
-    "note": "Dicker Data\u2019s primary disclosure describes unauthorized access through compromised application credentials into Microsoft CSP management environments and downstream customer Microsoft tenants.",
+    "note": "Dicker Data confirms stolen credentials and Temporary Access Passes bypassed MFA, enabling delegated-admin abuse, new privileged accounts, password resets and downstream tenant exposure.",
     "score": 98
   },
   {
@@ -583,24 +650,6 @@
     ],
     "note": "IBM discloses critical authentication-bypass, token-validation and token-forgery vulnerabilities in its identity access products, including CVE-2026-19495 and CVE-2026-17205.",
     "score": 98
-  },
-  {
-    "firstSeenAt": "2026-12-24T23:52:58.756657-07:00",
-    "publishedDate": "2026-12-21",
-    "id": "fc15d7d45033f71f",
-    "date": "2026-12-21",
-    "source": "Okta Threat Intelligence",
-    "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
-    "url": "https://www.okta.com/en-nl/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/",
-    "tags": [
-      "ITDR",
-      "IAM",
-      "MFA",
-      "access control",
-      "AI-agent authorization"
-    ],
-    "note": "Okta\u2019s threat report ties observed compromises to unintended MFA bypass conditions and broken application access control while describing automated reconnaissance of identity providers and federation paths.",
-    "score": 95
   },
   {
     "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
@@ -768,12 +817,12 @@
     "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
     "tags": [
       "IAM",
-      "Authentication bypass",
-      "MFA bypass",
-      "Federation"
+      "Federation",
+      "Account takeover",
+      "MFA"
     ],
-    "note": "Reports active exploitation of a Keycloak authentication-bypass flaw capable of taking over ordinary and administrator accounts without passwords or MFA completion.",
-    "score": 95
+    "note": "The report describes an authentication and identity-brokering failure that can let an attacker authenticate as one user while being mapped to another, including administrators, without the victim's MFA.",
+    "score": 96
   },
   {
     "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
@@ -933,23 +982,6 @@
     "score": 95
   },
   {
-    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
-    "publishedDate": "2026-12-18",
-    "id": "fee59928ce3bfe13",
-    "date": "2026-12-18",
-    "source": "IETF OAuth Working Group",
-    "title": "OAuth Actor Profile for Delegation",
-    "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/",
-    "tags": [
-      "OAuth",
-      "AI-agent-authorization",
-      "NHI",
-      "Token-security"
-    ],
-    "note": "New working-group draft standardizes how OAuth tokens represent delegated actors and delegation chains, directly relevant to preventing confused-deputy and agent-authorization failures.",
-    "score": 95
-  },
-  {
     "firstSeenAt": "2026-12-24T12:11:01.533033-07:00",
     "publishedDate": "2026-12-18",
     "id": "99b16df66c044756",
@@ -1019,6 +1051,22 @@
     ],
     "note": "The updated draft binds the device_code to the client\u2019s DPoP key from the initial request, closing a token-theft path in which an attacker redeems a stolen device code with their own key. (datatracker.ietf.org",
     "score": 92
+  },
+  {
+    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "fee59928ce3bfe13",
+    "date": "2026-12-18",
+    "source": "IETF",
+    "title": "OAuth Actor Profile for Delegation",
+    "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/",
+    "tags": [
+      "OAuth",
+      "AI-agent authorization",
+      "NHI"
+    ],
+    "note": "New OAuth working-group draft standardizes actor identity, delegation-chain propagation, sender constraints and token processing across human, workload and AI-agent flows.",
+    "score": 91
   },
   {
     "firstSeenAt": "2026-12-20T23:11:03.790111-07:00",
@@ -1471,6 +1519,23 @@
     "score": 96
   },
   {
+    "firstSeenAt": "2026-12-24T23:52:58.756657-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "fc15d7d45033f71f",
+    "date": "2026-12-17",
+    "source": "Okta Threat Intelligence",
+    "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
+    "url": "https://www.okta.com/en-nl/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/",
+    "tags": [
+      "ITDR",
+      "MFA",
+      "PAM",
+      "AI-agent authorization"
+    ],
+    "note": "Okta's incident research identifies compromised highly privileged credentials, unintended MFA bypass conditions and broken access control as recurring enablers in an agent-assisted campaign.",
+    "score": 95
+  },
+  {
     "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
     "publishedDate": "2026-12-17",
     "id": "cbd04cbdec8b71bb",
@@ -1594,6 +1659,23 @@
     "score": 93
   },
   {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "b37218f7dddbfc57",
+    "date": "2026-12-17",
+    "source": "1Password",
+    "title": "November 2026 security incident: Root cause and remediation",
+    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+    "tags": [
+      "Secrets",
+      "NHI",
+      "PAM",
+      "CI/CD"
+    ],
+    "note": "1Password's root-cause disclosure connects a stolen GitHub OAuth token to source-code access, malicious production deployment and overly broad CI/release privileges.",
+    "score": 93
+  },
+  {
     "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
     "publishedDate": "2026-12-17",
     "id": "2942773a9b971e14",
@@ -1662,24 +1744,6 @@
     ],
     "note": "Woori Bank says attackers bypassed existing two-factor authentication on an externally connected partner-service application system and exposed 14,175 employee and applicant records. (asiae.co.kr",
     "score": 91
-  },
-  {
-    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
-    "publishedDate": "2026-12-17",
-    "id": "b37218f7dddbfc57",
-    "date": "2026-12-17",
-    "source": "1Password",
-    "title": "November 2026 security incident: Root cause and remediation",
-    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "OAuth",
-      "CI/CD",
-      "Supply chain"
-    ],
-    "note": "Affected-party disclosure tracing source-code and production compromise to a stolen GitHub CLI OAuth token, broad CI roles, release automation, and exposed recovery-related data.",
-    "score": 90
   },
   {
     "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
@@ -3408,75 +3472,5 @@
     ],
     "note": "The article details AWS IAM for Agents, deny-by-default tool-call controls, enterprise-managed authorization for MCP servers, and cross-cloud discovery of agent permissions and behavioral drift.",
     "score": 92
-  },
-  {
-    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "7a396b5d96fe5456",
-    "date": "2026-12-07",
-    "source": "Simon Koeck",
-    "title": "How I Found an RCE on www.google.com",
-    "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
-    "tags": [
-      "NHI",
-      "Cloud IAM",
-      "Secrets",
-      "Least privilege"
-    ],
-    "note": "This disclosure demonstrates how unauthenticated template injection exposed application credentials and a service account with 58 cloud permissions, making it a useful case study in workload identity blast radius and privilege minimization.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "7eafcaee2b59a168",
-    "date": "2026-12-07",
-    "source": "CrowdStrike",
-    "title": "CrowdStrike Integrates SGNL into the Falcon Platform",
-    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/",
-    "tags": [
-      "PAM",
-      "ITDR",
-      "JIT Access",
-      "Continuous Authorization",
-      "AI Agents"
-    ],
-    "note": "The SGNL integration extends continuous, context-aware authorization toward just-in-time privilege across endpoints, cloud, SaaS, GitHub workflows and planned agent identity controls.",
-    "score": 90
-  },
-  {
-    "firstSeenAt": "2026-12-14T07:49:15.626263-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "cbf707e2644e56e1",
-    "date": "2026-12-07",
-    "source": "Commonwealth of Massachusetts / Avant",
-    "title": "NOTICE OF DATA BREACH",
-    "url": "https://www.mass.gov/doc/2026-2174-avant-llc/download",
-    "tags": [
-      "Third-Party Risk",
-      "Compromised Credentials",
-      "Authorization",
-      "Incident"
-    ],
-    "note": "Avant\u2019s filing says an unauthorized party accessed stored data using a third-party vendor\u2019s credentials, making this a material case study in vendor identity lifecycle, credential scope and monitoring failures.",
-    "score": 90
-  },
-  {
-    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "1a6a1ce0f9429fcd",
-    "date": "2026-12-07",
-    "source": "Netwrix",
-    "title": "Netwrix 1Secure maps the identities and credentials behind AI agents",
-    "url": "https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
-    "tags": [
-      "IGA",
-      "NHI",
-      "Machine Identity",
-      "AI Agents",
-      "Entra ID"
-    ],
-    "note": "New beta capabilities discover agents across more than 30 platforms, map their tokens, API keys and service principals, and identify ownership, privilege and sensitive-data exposure gaps.",
-    "score": 88
   }
 ]
