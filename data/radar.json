@@ -32,21 +32,21 @@
     "score": 76
   },
   {
-    "firstSeenAt": "2026-12-26T23:24:45.236850-07:00",
+    "firstSeenAt": "2026-12-27T15:37:11.909395-07:00",
     "publishedDate": "2026-12-25",
-    "id": "ca3aea9a4518d8d9",
+    "id": "23cc95d99772f19b",
     "date": "2026-12-25",
-    "source": "Coupler.io",
-    "title": "Update on the December 21, 2026 Security Incident",
-    "url": "https://blog.coupler.io/security-incident-dec-2026/",
+    "source": "Fujifilm Business Innovation",
+    "title": "Notice and Apology Regarding the Potential Leakage of Information Due to Unauthorized Access / Update on the Restoration of Some Products and Services",
+    "url": "https://www.fujifilm.com/fb/en/news/14943",
     "tags": [
       "NHI",
-      "Secrets",
       "OAuth",
-      "Incident"
+      "Secrets",
+      "Federation"
     ],
-    "note": "Coupler.io attributes a breach to weaknesses in its data-transformation pipeline, exposing stored customer connection credentials and requiring revocation and replacement of connected-system secrets and tokens.",
-    "score": 92
+    "note": "Fujifilm reports unauthorized access to cloud-service authentication infrastructure that may have exposed customer email addresses, client secrets, authentication tokens, and federation information, with credential invalidation required.",
+    "score": 91
   },
   {
     "firstSeenAt": "2026-12-26T15:20:33.862094-07:00",
@@ -98,6 +98,23 @@
     ],
     "note": "An unauthenticated Unicode case-handling flaw can overwrite a Global Owner password and yield full Ops Manager administrative control when self-registration is enabled.",
     "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-26T23:24:45.236850-07:00",
+    "publishedDate": "2026-12-24",
+    "id": "ca3aea9a4518d8d9",
+    "date": "2026-12-24",
+    "source": "Coupler.io",
+    "title": "Update on the December 21, 2026 Security Incident",
+    "url": "https://blog.coupler.io/security-incident-dec-2026/",
+    "tags": [
+      "NHI",
+      "OAuth",
+      "Secrets",
+      "AI-agent authorization"
+    ],
+    "note": "Coupler.io\u2019s updated incident disclosure identifies an input-handling weakness that exposed stored customer connection credentials and required revocation of API tokens, service-account keys, OAuth access, and database passwords.",
+    "score": 93
   },
   {
     "firstSeenAt": "2026-12-27T06:53:05.158058-07:00",
@@ -184,6 +201,23 @@
     ],
     "note": "Okta details observed agentic offensive-framework activity and corresponding reductions to legacy authentication, app-secret, API-token, and session attack paths.",
     "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-27T15:37:11.909395-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "1c53622d76801a9f",
+    "date": "2026-12-23",
+    "source": "New York Department of Financial Services / Bloomberg Law",
+    "title": "MoneyGram to Pay New York $5 Million Over 2024 Data Breach",
+    "url": "https://news.bloomberglaw.com/banking-law/moneygram-to-pay-new-york-5-million-over-2024-data-breach",
+    "tags": [
+      "MFA",
+      "Help-desk security",
+      "PAM",
+      "Third-party risk"
+    ],
+    "note": "The regulatory settlement attributes the breach to an outsourced help desk resetting passwords and MFA for privileged accounts using only knowledge-based checks, making recovery a material identity-control failure.",
+    "score": 95
   },
   {
     "firstSeenAt": "2026-12-26T06:40:16.044885-07:00",
@@ -363,19 +397,19 @@
     "publishedDate": "2026-12-22",
     "id": "9a35b8d8d09e3bea",
     "date": "2026-12-22",
-    "source": "Microsoft Security",
+    "source": "Microsoft Security Blog",
     "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
     "tags": [
       "Microsoft Entra",
       "NHI",
-      "OAuth",
       "Secrets",
-      "ITDR",
-      "Incident"
+      "OAuth",
+      "AI-agent authorization",
+      "ITDR"
     ],
-    "note": "Attackers used stolen Ivanti-held client secrets for app-only Entra access, then performed Graph reconnaissance, mailbox searches, Azure discovery and credential retrieval without interactive MFA.",
-    "score": 99
+    "note": "Microsoft documents an agentic campaign using stolen Ivanti-held application secrets for app-only Entra access, mailbox searches, cloud credential theft, and persistence through newly added application credentials.",
+    "score": 100
   },
   {
     "firstSeenAt": "2026-12-25T11:50:53.566233-07:00",
@@ -484,6 +518,23 @@
       "Incident"
     ],
     "note": "Useful incident-response perspective on the Ivanti cloud compromise, including affected application credentials, Graph activity, service-principal behavior, and practical hunting indicators.",
+    "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-27T15:37:11.909395-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "470e98ff6153f1e1",
+    "date": "2026-12-22",
+    "source": "Milvus / GitHub",
+    "title": "[SECURITY] pymilvus 3.0.6 was compromised (now removed from PyPI): credential stealer in pymilvus/init.py, released via sre-ci-robot",
+    "url": "https://github.com/milvus-io/pymilvus/issues/4037",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "Supply-chain",
+      "Machine identity"
+    ],
+    "note": "The maintainer disclosure describes a compromised CI publishing identity that pushed a package designed to harvest cloud, Git, vault, SSH, and AI-tool credentials, highlighting machine-account and release-workflow controls.",
     "score": 96
   },
   {
@@ -917,11 +968,11 @@
     "tags": [
       "IAM",
       "Federation",
-      "MFA bypass",
-      "Authentication bypass"
+      "Account linking",
+      "MFA bypass"
     ],
-    "note": "A critical identity-brokering flaw reportedly enables takeover of ordinary and administrator accounts without the victim password or MFA completion.",
-    "score": 99
+    "note": "A critical Keycloak identity-brokering flaw can let attackers authenticate with their own external account and be logged in as another user, potentially including administrators, without the victim\u2019s password or MFA.",
+    "score": 97
   },
   {
     "firstSeenAt": "2026-12-26T15:20:33.862094-07:00",
@@ -1204,23 +1255,6 @@
     "score": 91
   },
   {
-    "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
-    "publishedDate": "2026-12-18",
-    "id": "d29496329c0c89a1",
-    "date": "2026-12-18",
-    "source": "LastPass",
-    "title": "Spotted, Traced, Shut Down: Inside LastPass's Response to the LimoLane Phishing Campaign",
-    "url": "https://blog.lastpass.com/posts/limolane-phishing-campaign",
-    "tags": [
-      "MFA",
-      "Passkeys",
-      "Session security",
-      "Phishing"
-    ],
-    "note": "Primary technical analysis of an active credential-relay campaign that harvests master passwords and one-time codes through cloned login pages and real-time MFA interception.",
-    "score": 91
-  },
-  {
     "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
     "publishedDate": "2026-12-18",
     "id": "ef63d99a90b052ce",
@@ -1236,6 +1270,23 @@
     ],
     "note": "A new OAuth draft defines metadata that lets authorization servers advertise that DPoP-bound tokens are mandatory, reducing ambiguity around sender-constrained token deployment.",
     "score": 90
+  },
+  {
+    "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "d29496329c0c89a1",
+    "date": "2026-12-18",
+    "source": "LastPass",
+    "title": "Spotted, Traced, Shut Down: Inside LastPass's Response to the LimoLane Phishing Campaign",
+    "url": "https://blog.lastpass.com/posts/limolane-phishing-campaign",
+    "tags": [
+      "Passkeys",
+      "MFA",
+      "Session/token abuse",
+      "Phishing"
+    ],
+    "note": "LastPass details an active adversary-in-the-middle campaign relaying master passwords and one-time codes in real time and recommends passkeys or security keys because they resist this credential-relay pattern.",
+    "score": 89
   },
   {
     "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
@@ -3414,57 +3465,5 @@
     ],
     "note": "Attackers abused HashiCorp bot accounts and GitHub Actions workflows to exfiltrate release keys, signing credentials, registry tokens, GitHub tokens, and cloud identity tokens.",
     "score": 98
-  },
-  {
-    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "0c723064f3e2e6a3",
-    "date": "2026-12-07",
-    "source": "HashiCorp",
-    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
-    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "Machine identity",
-      "Supply chain"
-    ],
-    "note": "HashiCorp\u2019s primary disclosure covers malicious activity involving CI bot identities, potential exposure of build and distribution credentials, HCP Terraform access and the controls being used to validate release integrity.",
-    "score": 98
-  },
-  {
-    "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "2cc54c591107b35f",
-    "date": "2026-12-07",
-    "source": "Dromara MaxKey / GitHub Security Advisory",
-    "title": "MaxKey: Passkey Binding Does Not Verify User Identity or Login State, Allowing Pre-authentication Administrator Account Takeover",
-    "url": "https://github.com/dromara/MaxKey/security/advisories/GHSA-q2xr-792r-2r22",
-    "tags": [
-      "IAM",
-      "Passkeys",
-      "Authentication",
-      "Account Takeover"
-    ],
-    "note": "The advisory describes an unauthenticated passkey-registration flaw that can bind an attacker-controlled passkey to another user, including the default administrator account.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "43c87d4be6aadd75",
-    "date": "2026-12-07",
-    "source": "Dromara MaxKey / GitHub Security Advisory",
-    "title": "MaxKey: Hard-coded Default Private Key Allows Impersonation of Any Existing Enabled User",
-    "url": "https://github.com/dromara/MaxKey/security/advisories/GHSA-98j5-7h45-7gj9",
-    "tags": [
-      "IAM",
-      "JWT",
-      "Authentication",
-      "Secrets",
-      "Account Takeover"
-    ],
-    "note": "Affected MaxKey images contain a reusable private key that lets unauthenticated attackers forge JWTs and impersonate enabled users, including administrators.",
-    "score": 96
   }
 ]
