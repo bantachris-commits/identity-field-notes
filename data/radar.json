@@ -1,5 +1,21 @@
 [
   {
+    "firstSeenAt": "2026-12-27T06:53:05.158058-07:00",
+    "publishedDate": "2026-12-26",
+    "id": "ada30f1d438aafba",
+    "date": "2026-12-26",
+    "source": "BleepingComputer",
+    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "tags": [
+      "AI-agent authorization",
+      "ITDR",
+      "Incident response"
+    ],
+    "note": "A live healthcare disruption illustrates the operational speed of AI-assisted attacks, although Orlando Health has not yet disclosed the initial access or identity-control failure.",
+    "score": 86
+  },
+  {
     "firstSeenAt": "2026-12-26T23:24:45.236850-07:00",
     "publishedDate": "2026-12-26",
     "id": "fbb294ac879ae2ad",
@@ -50,6 +66,57 @@
     "score": 88
   },
   {
+    "firstSeenAt": "2026-12-27T06:53:05.158058-07:00",
+    "publishedDate": "2026-12-25",
+    "id": "4a3ad37d1c0fc8ac",
+    "date": "2026-12-25",
+    "source": "BleepingComputer",
+    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "tags": [
+      "PAM",
+      "Privilege escalation",
+      "Machine identity",
+      "Secrets"
+    ],
+    "note": "A supply-chain backdoor lets low-privileged local processes execute attacker-controlled commands as root, making it relevant to workload hardening and privilege-boundary review.",
+    "score": 84
+  },
+  {
+    "firstSeenAt": "2026-12-27T06:53:05.158058-07:00",
+    "publishedDate": "2026-12-24",
+    "id": "880d98c082a89ff7",
+    "date": "2026-12-24",
+    "source": "BleepingComputer",
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "tags": [
+      "IAM",
+      "PAM",
+      "Authentication bypass",
+      "Privilege escalation"
+    ],
+    "note": "An unauthenticated Unicode case-handling flaw can overwrite a Global Owner password and yield full Ops Manager administrative control when self-registration is enabled.",
+    "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-27T06:53:05.158058-07:00",
+    "publishedDate": "2026-12-24",
+    "id": "a6c398fd22381bf2",
+    "date": "2026-12-24",
+    "source": "BleepingComputer",
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "tags": [
+      "PAM",
+      "ITDR",
+      "AI-assisted attacks",
+      "Privilege escalation"
+    ],
+    "note": "PaperCut reports active AI-assisted exploitation and specifically calls out rogue administrator accounts, unexpected privilege changes, and tampered logs as compromise indicators.",
+    "score": 88
+  },
+  {
     "firstSeenAt": "2026-12-25T23:32:51.906909-07:00",
     "publishedDate": "2026-12-23",
     "id": "128d61a4d77e406e",
@@ -78,11 +145,11 @@
     "tags": [
       "IAM",
       "Secrets",
-      "Token-theft",
-      "Incident-response"
+      "SSH keys",
+      "Session theft"
     ],
-    "note": "The W3C breach combined exploitation of a public-facing service with compromised SSH keys, account passwords, and an unauthorized access token for lateral movement across infrastructure. (bleepingcomputer.com",
-    "score": 96
+    "note": "The intrusion combined an internet-facing RCE with stolen SSH keys, passwords, and access tokens to move laterally across W3C systems.",
+    "score": 97
   },
   {
     "firstSeenAt": "2026-12-24T23:52:58.756657-07:00",
@@ -113,10 +180,9 @@
       "IAM",
       "ITDR",
       "OAuth",
-      "NHI",
       "AI-agent authorization"
     ],
-    "note": "Explains how agentic offensive frameworks are exploiting legacy authentication, readable client secrets, long-lived SSWS tokens and replayable OAuth tokens, and documents concrete Okta control changes and detections.",
+    "note": "Okta details observed agentic offensive-framework activity and corresponding reductions to legacy authentication, app-secret, API-token, and session attack paths.",
     "score": 96
   },
   {
@@ -276,6 +342,23 @@
     "score": 100
   },
   {
+    "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "084bd074643d6dae",
+    "date": "2026-12-22",
+    "source": "BleepingComputer",
+    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+    "tags": [
+      "Microsoft Entra",
+      "PAM",
+      "MFA bypass",
+      "Delegated administration"
+    ],
+    "note": "Stolen credentials and abused Entra Temporary Access Passes bypassed MFA, after which attackers used delegated administration to create accounts, grant privileges, and reset passwords.",
+    "score": 100
+  },
+  {
     "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
     "publishedDate": "2026-12-22",
     "id": "9a35b8d8d09e3bea",
@@ -420,24 +503,6 @@
     ],
     "note": "The vulnerability allows an unauthenticated attacker to link an unverified third-party identity to a victim account when email matching is used.",
     "score": 94
-  },
-  {
-    "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
-    "publishedDate": "2026-12-22",
-    "id": "084bd074643d6dae",
-    "date": "2026-12-22",
-    "source": "BleepingComputer",
-    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-    "tags": [
-      "PAM",
-      "Entra",
-      "MFA",
-      "GDAP",
-      "Incident"
-    ],
-    "note": "Independent reporting adds operational detail on the Dicker Data compromise and warns that rogue accounts or app registrations may have provided persistence in affected Microsoft tenants.",
-    "score": 92
   },
   {
     "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
@@ -740,21 +805,21 @@
     "score": 91
   },
   {
-    "firstSeenAt": "2026-12-24T11:57:29.307144-07:00",
+    "firstSeenAt": "2026-12-27T06:53:05.158058-07:00",
     "publishedDate": "2026-12-21",
-    "id": "1467247adfd34a93",
+    "id": "ec0392fda4355538",
     "date": "2026-12-21",
-    "source": "BleepingComputer",
-    "title": "LastPass warns of new phishing attacks targeting master passwords",
-    "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+    "source": "LastPass",
+    "title": "LimoLane phishing campaign targets LastPass master passwords and MFA codes",
+    "url": "https://blog.lastpass.com/posts/limolane-phishing-campaign-targets-lastpass-users",
     "tags": [
-      "MFA bypass",
-      "Phishing",
-      "Session theft",
-      "Passkeys"
+      "Authentication",
+      "MFA",
+      "Passkeys",
+      "Credential phishing"
     ],
-    "note": "Covers the LimoLane campaign\u2019s real-time relay of LastPass master passwords and MFA codes, with lures abusing account-recovery and authenticator-management workflows.",
-    "score": 88
+    "note": "The campaign relays master passwords and one-time codes in real time through convincing security-alert lures, reinforcing the need for phishing-resistant authentication.",
+    "score": 91
   },
   {
     "firstSeenAt": "2026-12-26T06:40:16.044885-07:00",
@@ -772,6 +837,23 @@
     ],
     "note": "Uses the DEUTZ SerDia supply-chain incident and credential-exposure data to show why password resets alone are insufficient when browser cookies, SSH keys, VPN credentials and cloud tokens may also be stolen.",
     "score": 87
+  },
+  {
+    "firstSeenAt": "2026-12-24T11:57:29.307144-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "1467247adfd34a93",
+    "date": "2026-12-21",
+    "source": "BleepingComputer",
+    "title": "LastPass warns of new phishing attacks targeting master passwords",
+    "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+    "tags": [
+      "Authentication",
+      "MFA",
+      "Passkeys",
+      "Credential phishing"
+    ],
+    "note": "Independent reporting adds technical detail on victim-specific links, browser fingerprinting, real-time credential relay, and the recommended move to FIDO2 or passkeys.",
+    "score": 86
   },
   {
     "firstSeenAt": "2026-12-22T16:29:47.013016-07:00",
@@ -835,11 +917,11 @@
     "tags": [
       "IAM",
       "Federation",
-      "Account takeover",
-      "MFA"
+      "MFA bypass",
+      "Authentication bypass"
     ],
-    "note": "The report describes an authentication and identity-brokering failure that can let an attacker authenticate as one user while being mapped to another, including administrators, without the victim's MFA.",
-    "score": 96
+    "note": "A critical identity-brokering flaw reportedly enables takeover of ordinary and administrator accounts without the victim password or MFA completion.",
+    "score": 99
   },
   {
     "firstSeenAt": "2026-12-26T15:20:33.862094-07:00",
@@ -1055,6 +1137,23 @@
   {
     "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
     "publishedDate": "2026-12-18",
+    "id": "fee59928ce3bfe13",
+    "date": "2026-12-18",
+    "source": "IETF OAuth Working Group",
+    "title": "OAuth Actor Profile for Delegation",
+    "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/",
+    "tags": [
+      "OAuth",
+      "AI-agent authorization",
+      "Machine identity",
+      "Delegation"
+    ],
+    "note": "This new Internet-Draft standardizes explicit delegated-actor representation and propagation across JWT grants, access tokens, transaction tokens, and multi-domain trust chains.",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
+    "publishedDate": "2026-12-18",
     "id": "3ae866dfddc080fb",
     "date": "2026-12-18",
     "source": "The Hacker News",
@@ -1086,22 +1185,6 @@
     ],
     "note": "The updated draft binds the device_code to the client\u2019s DPoP key from the initial request, closing a token-theft path in which an attacker redeems a stolen device code with their own key. (datatracker.ietf.org",
     "score": 92
-  },
-  {
-    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
-    "publishedDate": "2026-12-18",
-    "id": "fee59928ce3bfe13",
-    "date": "2026-12-18",
-    "source": "IETF",
-    "title": "OAuth Actor Profile for Delegation",
-    "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/",
-    "tags": [
-      "OAuth",
-      "AI-agent authorization",
-      "NHI"
-    ],
-    "note": "New OAuth working-group draft standardizes actor identity, delegation-chain propagation, sender constraints and token processing across human, workload and AI-agent flows.",
-    "score": 91
   },
   {
     "firstSeenAt": "2026-12-20T23:11:03.790111-07:00",
@@ -2354,6 +2437,23 @@
     "score": 82
   },
   {
+    "firstSeenAt": "2026-12-27T06:53:05.158058-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "eb22b961f1fafeb0",
+    "date": "2026-12-15",
+    "source": "Okta Support",
+    "title": "Security Advisory Summary: December 2026",
+    "url": "https://support.okta.com/help/s/article/security-advisory-summary-december-2026?language=en_US",
+    "tags": [
+      "IAM",
+      "MFA",
+      "AI-agent authorization",
+      "MCP"
+    ],
+    "note": "Okta reports medium-severity fixes for its on-premises MFA agent, Node SDK, and open-source MCP server, including indirect prompt injection through system-log fields.",
+    "score": 82
+  },
+  {
     "firstSeenAt": "2026-12-18T22:40:06.672323-07:00",
     "publishedDate": "2026-12-15",
     "id": "db56fde2c08fb2e3",
@@ -3366,110 +3466,5 @@
     ],
     "note": "Affected MaxKey images contain a reusable private key that lets unauthenticated attackers forge JWTs and impersonate enabled users, including administrators.",
     "score": 96
-  },
-  {
-    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "3d8f264f7a381721",
-    "date": "2026-12-07",
-    "source": "HashiCorp",
-    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
-    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844",
-    "tags": [
-      "Incident",
-      "Machine Identity",
-      "Cloud IAM",
-      "Secrets"
-    ],
-    "note": "HashiCorp\u2019s incident bulletin covers unauthorized access to CI systems and HCP Terraform, including potential exposure of build, signing, distribution and cloud-access credentials and the suspension of HCP Terraform.",
-    "score": 95
-  },
-  {
-    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "984b97d61b2cc56b",
-    "date": "2026-12-07",
-    "source": "HashiCorp",
-    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
-    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "Supply Chain",
-      "Cloud Identity"
-    ],
-    "note": "HashiCorp reports potentially malicious activity in CI systems, including possible exposure of build, signing, and distribution credentials; users should pause automated upgrades and review dependency provenance while the investigation continues. (discuss.hashicorp.com",
-    "score": 95
-  },
-  {
-    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "80850f42b87056b6",
-    "date": "2026-12-07",
-    "source": "BleepingComputer",
-    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-    "tags": [
-      "Incident",
-      "OAuth",
-      "Secrets",
-      "Cloud IAM"
-    ],
-    "note": "The report adds incident context to CVE-2026-139934, including exploitation against energy companies and exposure of identity-provider secrets, OpenID Connect provider secrets, subscription keys and management tokens.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "d3d95ed5dab4dd97",
-    "date": "2026-12-07",
-    "source": "SecurityWeek",
-    "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-    "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-    "tags": [
-      "OAuth",
-      "Tokens",
-      "Service Accounts",
-      "Secrets",
-      "Session Security"
-    ],
-    "note": "Mixpanel revoked pre-incident API secrets, OAuth-connected applications and service-account credentials after an attack involving a third-party software vulnerability.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "7b34a1b8f62f4239",
-    "date": "2026-12-07",
-    "source": "HashiCorp Discuss",
-    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
-    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844",
-    "tags": [
-      "NHI",
-      "Machine Identity",
-      "Secrets",
-      "OAuth",
-      "CI/CD"
-    ],
-    "note": "HashiCorp restored HCP Terraform after an incident involving CI systems and bot credentials, with extended audit retention and operational controls relevant to machine-account compromise and secret exposure investigations.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "a7f7d3ce218ca63d",
-    "date": "2026-12-07",
-    "source": "CrowdStrike",
-    "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
-    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
-    "tags": [
-      "IAM",
-      "SSO",
-      "Service accounts",
-      "Secrets",
-      "AI-agent authorization"
-    ],
-    "note": "Primary technical research on three compromises of Apereo CAS shows attackers harvesting TOTP seeds, Kerberos material, SAML/OAuth signing secrets, service-account credentials and LAPS passwords at machine speed.",
-    "score": 93
   }
 ]
