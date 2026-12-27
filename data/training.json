@@ -1,98 +1,98 @@
 [
   {
     "provider": "Microsoft Learn",
-    "title": "Perform basic identity and access tasks",
+    "title": "Introduction to Microsoft Entra",
     "level": "Beginner",
-    "focus": "Microsoft Entra fundamentals, users, groups, authentication, Conditional Access, identity governance and PIM",
-    "url": "https://learn.microsoft.com/en-us/training/paths/perform-basic-identity-access-tasks/",
+    "focus": "IAM fundamentals, identity types, authentication, Conditional Access, RBAC, identity protection, IGA and Verified ID",
+    "url": "https://learn.microsoft.com/en-us/training/paths/describe-capabilities-of-microsoft-identity-access/",
     "sponsored": false
   },
   {
     "provider": "Microsoft Learn",
-    "title": "Secure access to resources by using Microsoft Entra",
+    "title": "Secure Access to Resources by Using Microsoft Entra",
     "level": "Intermediate",
-    "focus": "Authentication, passwordless access, Conditional Access, PIM, least privilege and identity-aware AI applications",
+    "focus": "Secure authentication, MFA, passwordless options, Conditional Access, PIM, OAuth 2.0 and AI-agent API access",
     "url": "https://learn.microsoft.com/en-us/training/paths/secure-access-resources-entra/",
     "sponsored": false
   },
   {
     "provider": "Microsoft Learn",
-    "title": "Implement an authentication and access management solution",
+    "title": "Implement an Identity Management Solution Using Microsoft Entra ID",
     "level": "Intermediate",
-    "focus": "MFA, authentication methods, Conditional Access, Identity Protection, Azure RBAC and managed identities",
-    "url": "https://learn.microsoft.com/en-us/training/paths/implement-authentication-access-management-solution/",
+    "focus": "Tenant setup, users and groups, external identities, hybrid identity, lifecycle management and workload identities",
+    "url": "https://learn.microsoft.com/en-us/training/paths/implement-identity-management-solution/",
     "sponsored": false
   },
   {
     "provider": "Microsoft Learn",
-    "title": "Protect identity and access in Azure",
-    "level": "Intermediate",
-    "focus": "Identity protection, authentication, authorization, identity lifecycle, access reviews, entitlement management and PIM",
-    "url": "https://learn.microsoft.com/training/paths/manage-identity-access/",
+    "title": "Plan and Implement Privileged Access",
+    "level": "Advanced",
+    "focus": "PIM, privileged access strategy, just-in-time access, emergency access accounts, role assignments and audit history",
+    "url": "https://learn.microsoft.com/en-us/training/modules/plan-implement-privileged-access/",
     "sponsored": false
   },
   {
-    "provider": "Microsoft Learn",
-    "title": "Microsoft Applied Skills: Get started with identities and access using Microsoft Entra",
+    "provider": "Okta Developer",
+    "title": "Guides Overview: Authentication, User Management and API Authorization",
+    "level": "Beginner to Intermediate",
+    "focus": "OAuth 2.0, OpenID Connect, authentication flows, SSO, SCIM, user management and API authorization",
+    "url": "https://developer.okta.com/docs/guides/",
+    "sponsored": false
+  },
+  {
+    "provider": "Okta Developer",
+    "title": "Identity and Access Management Overview",
     "level": "Beginner",
-    "focus": "Hands-on validation of user management, group management, MFA, password protection, SSPR and Conditional Access",
-    "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-identities-and-access-using-microsoft-entra/",
+    "focus": "IAM architecture, identity management, authentication, authorization, workforce identity and customer identity",
+    "url": "https://developer.okta.com/docs/concepts/iam-overview/",
+    "sponsored": false
+  },
+  {
+    "provider": "Okta Developer",
+    "title": "Multifactor Authentication Concepts",
+    "level": "Beginner to Intermediate",
+    "focus": "MFA factors, authenticators, policies, assurance and phishing-resistant authentication concepts",
+    "url": "https://developer.okta.com/docs/concepts/mfa/",
+    "sponsored": false
+  },
+  {
+    "provider": "FIDO Alliance",
+    "title": "Passkey Central",
+    "level": "Beginner to Intermediate",
+    "focus": "Passkey planning, deployment strategy, user experience, enterprise and customer use cases, communications and operations",
+    "url": "https://fidoalliance.org/passkeys-2/",
+    "sponsored": false
+  },
+  {
+    "provider": "CyberArk University",
+    "title": "CyberArk Privileged Access Management Administration Training",
+    "level": "Intermediate to Advanced",
+    "focus": "PAM administration, privileged credential management, session management and operational controls",
+    "url": "https://training.cyberark.com/pages/43/home",
     "sponsored": false
   },
   {
     "provider": "CyberArk",
-    "title": "PAM Boot Camp",
-    "level": "Beginner to intermediate",
-    "focus": "PAM fundamentals, least privilege, just-in-time access, identity threat detection, access certification, provisioning and third-party privilege",
-    "url": "https://lp.cyberark.com/2023-pam-boot-camp-on-demand-en-registrationlp.html",
-    "sponsored": false
-  },
-  {
-    "provider": "Delinea Security Academy",
-    "title": "Delinea Certification Program",
-    "level": "Associate to consultant",
-    "focus": "PAM product administration, implementation, troubleshooting, configuration, integrations and security best practices",
-    "url": "https://delinea.com/training/certification-program",
-    "sponsored": false
-  },
-  {
-    "provider": "Okta Developer",
-    "title": "Sign users in through your web app",
-    "level": "Beginner to intermediate",
-    "focus": "Customer authentication, Okta Identity Engine, sign-in flows, sessions, authentication policies and user management",
-    "url": "https://developer.okta.com/docs/journeys/OCI-web-sign-in/main/",
-    "sponsored": false
-  },
-  {
-    "provider": "Okta Developer",
-    "title": "Manage user access with Terraform",
+    "title": "CyberArk Blueprint for PAM Success",
     "level": "Intermediate",
-    "focus": "Infrastructure-as-code for identity, passwordless authentication, MFA, Okta policies and authorization controls",
-    "url": "https://developer.okta.com/docs/guides/terraform-manage-user-access/main/",
+    "focus": "PAM program strategy, people, process, technology, least privilege and staged risk reduction",
+    "url": "https://www.cyberark.com/resources/services-support/introduction-to-cyberark-blueprint-for-pam-success",
     "sponsored": false
   },
   {
-    "provider": "OpenID Foundation",
-    "title": "How OpenID Connect Works",
-    "level": "Beginner to intermediate",
-    "focus": "OIDC, OAuth 2.0, identity tokens, access tokens, authorization servers, relying parties and federated authentication",
-    "url": "https://openid.net/developers/how-connect-works/",
-    "sponsored": false
-  },
-  {
-    "provider": "FIDO Alliance",
-    "title": "Enterprise Passkeys: What Works, What Doesn\u2019t, and How to Roll Them Out",
+    "provider": "OWASP",
+    "title": "Authorization Cheat Sheet",
     "level": "Intermediate",
-    "focus": "Enterprise passkey deployment, enrollment, recovery, legacy applications, audit requirements, rollout strategy and adoption",
-    "url": "https://fidoalliance.org/fido-webinar-enterprise-passkeys-what-works-what-doesnt-and-how-to-roll-them-out/",
+    "focus": "Least privilege, deny-by-default, RBAC, ABAC, ReBAC, authorization validation, logging and testing",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
     "sponsored": false
   },
   {
-    "provider": "FIDO Alliance",
-    "title": "UX Guidelines for Passkey Creation and Sign-ins",
-    "level": "Beginner to intermediate",
-    "focus": "Passkey user experience, enrollment, sign-in, recovery, device-bound and synced credentials, and adoption design",
-    "url": "https://fidoalliance.org/wp-content/uploads/2023/05/FIDO-Alliance-UX-Guidelines-for-Passkey-Creation-and-Sign-ins.pdf",
+    "provider": "OWASP",
+    "title": "Authorization Patterns Cheat Sheet",
+    "level": "Advanced",
+    "focus": "Policy enforcement points, policy decision points, AuthZEN, centralized authorization and resource-level enforcement",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Patterns_Cheat_Sheet.html",
     "sponsored": false
   }
 ]
