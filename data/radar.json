@@ -1,5 +1,38 @@
 [
   {
+    "firstSeenAt": "2026-12-26T23:24:45.236850-07:00",
+    "publishedDate": "2026-12-26",
+    "id": "fbb294ac879ae2ad",
+    "date": "2026-12-26",
+    "source": "Apache MINA SSHD / oss-security",
+    "title": "CVE-2026-147699: Apache MINA SSHD: Improper client-side authentication",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/26/12",
+    "tags": [
+      "IAM",
+      "Authentication",
+      "SSH"
+    ],
+    "note": "A client-side SSH authentication flaw can let a man-in-the-middle inject channel data before the initial key exchange; upgrade affected Apache MINA SSHD deployments to 2.21.0 or 3.0.0-M8.",
+    "score": 76
+  },
+  {
+    "firstSeenAt": "2026-12-26T23:24:45.236850-07:00",
+    "publishedDate": "2026-12-25",
+    "id": "ca3aea9a4518d8d9",
+    "date": "2026-12-25",
+    "source": "Coupler.io",
+    "title": "Update on the December 21, 2026 Security Incident",
+    "url": "https://blog.coupler.io/security-incident-dec-2026/",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "OAuth",
+      "Incident"
+    ],
+    "note": "Coupler.io attributes a breach to weaknesses in its data-transformation pipeline, exposing stored customer connection credentials and requiring revocation and replacement of connected-system secrets and tokens.",
+    "score": 92
+  },
+  {
     "firstSeenAt": "2026-12-26T15:20:33.862094-07:00",
     "publishedDate": "2026-12-25",
     "id": "2aec72b092d5689e",
@@ -254,10 +287,11 @@
       "Microsoft Entra",
       "NHI",
       "OAuth",
+      "Secrets",
       "ITDR",
-      "Secrets"
+      "Incident"
     ],
-    "note": "A detailed primary investigation shows stolen Ivanti-held application secrets being used for Entra service-principal sign-ins, persistence, mailbox reconnaissance and Azure credential access.",
+    "note": "Attackers used stolen Ivanti-held client secrets for app-only Entra access, then performed Graph reconnaissance, mailbox searches, Azure discovery and credential retrieval without interactive MFA.",
     "score": 99
   },
   {
@@ -385,23 +419,6 @@
       "Authentication"
     ],
     "note": "The vulnerability allows an unauthenticated attacker to link an unverified third-party identity to a victim account when email matching is used.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-12-26T15:20:33.862094-07:00",
-    "publishedDate": "2026-12-22",
-    "id": "54cc44c83cfadb5e",
-    "date": "2026-12-22",
-    "source": "ScyllaDB",
-    "title": "A Letter from Dor Laor on the Scylla Cloud Security Incident",
-    "url": "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/",
-    "tags": [
-      "PAM",
-      "NHI",
-      "Secrets",
-      "Cloud IAM"
-    ],
-    "note": "The incident update and linked investigation trace control-plane access to stolen credentials, exposed secrets, service-account and access-key abuse, and unauthorized customer-cluster changes.",
     "score": 94
   },
   {
@@ -598,24 +615,6 @@
     "score": 98
   },
   {
-    "firstSeenAt": "2026-12-23T07:14:21.668222-07:00",
-    "publishedDate": "2026-12-21",
-    "id": "cc53a11d35ca4bc8",
-    "date": "2026-12-21",
-    "source": "eSentire",
-    "title": "ClickDimensions Application Secrets Abused to Access Microsoft Cloud Environments",
-    "url": "https://www.esentire.com/security-advisories/clickdimensions-application-secrets-abused-to-access-microsoft-cloud-environments",
-    "tags": [
-      "Microsoft Entra",
-      "Secrets",
-      "OAuth",
-      "Service Accounts",
-      "Incident"
-    ],
-    "note": "The advisory documents stolen application secrets obtaining Dataverse, Azure Resource Manager and Graph tokens without interactive MFA, including persistence through newly added secrets.",
-    "score": 98
-  },
-  {
     "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
     "publishedDate": "2026-12-21",
     "id": "b41c2e4ea164c39e",
@@ -650,6 +649,24 @@
     ],
     "note": "IBM discloses critical authentication-bypass, token-validation and token-forgery vulnerabilities in its identity access products, including CVE-2026-19495 and CVE-2026-17205.",
     "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-23T07:14:21.668222-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "cc53a11d35ca4bc8",
+    "date": "2026-12-21",
+    "source": "eSentire",
+    "title": "ClickDimensions Application Secrets Abused to Access Microsoft Cloud Environments",
+    "url": "https://www.esentire.com/security-advisories/clickdimensions-application-secrets-abused-to-access-microsoft-cloud-environments",
+    "tags": [
+      "Microsoft Entra",
+      "NHI",
+      "Secrets",
+      "OAuth",
+      "Incident"
+    ],
+    "note": "eSentire observed ClickDimensions application secrets being used across multiple tenants to obtain Dataverse, Azure Resource Manager and Microsoft Graph tokens, including persistence through newly added application secrets.",
+    "score": 97
   },
   {
     "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
@@ -823,6 +840,24 @@
     ],
     "note": "The report describes an authentication and identity-brokering failure that can let an attacker authenticate as one user while being mapped to another, including administrators, without the victim's MFA.",
     "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-26T15:20:33.862094-07:00",
+    "publishedDate": "2026-12-19",
+    "id": "54cc44c83cfadb5e",
+    "date": "2026-12-19",
+    "source": "ScyllaDB",
+    "title": "A Letter from Dor Laor on the Scylla Cloud Security Incident",
+    "url": "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/",
+    "tags": [
+      "PAM",
+      "Secrets",
+      "IAM",
+      "Service Accounts",
+      "Incident"
+    ],
+    "note": "An internet-exposed build-monitor SSRF exposed a Jenkins administrator token, enabling credential decryption, cloud privilege escalation, IAM persistence, service-account key creation and access to customer clusters.",
+    "score": 98
   },
   {
     "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
@@ -3436,41 +3471,5 @@
     ],
     "note": "Primary technical research on three compromises of Apereo CAS shows attackers harvesting TOTP seeds, Kerberos material, SAML/OAuth signing secrets, service-account credentials and LAPS passwords at machine speed.",
     "score": 93
-  },
-  {
-    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "960f0393c5d1f585",
-    "date": "2026-12-07",
-    "source": "Aikido",
-    "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
-    "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
-    "tags": [
-      "Incident",
-      "Machine Identity",
-      "CI/CD",
-      "Secrets"
-    ],
-    "note": "Independent technical analysis details malicious GitHub workflows pushed by compromised HashiCorp bot accounts to harvest CI/CD secrets and cloud identity tokens across Terraform, Vault and provider repositories.",
-    "score": 93
-  },
-  {
-    "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "2ca4b9a068295c56",
-    "date": "2026-12-07",
-    "source": "AWS Builder Center",
-    "title": "Three AWS re:Invent launches that make agents safer to run in mission critical environments",
-    "url": "https://builder.aws.com/content/3N8w6xtqDJOAIsFvGa5q4I8pMZs",
-    "tags": [
-      "AWS",
-      "AI Agents",
-      "IAM",
-      "NHI",
-      "Authorization",
-      "ITDR"
-    ],
-    "note": "The article details AWS IAM for Agents, deny-by-default tool-call controls, enterprise-managed authorization for MCP servers, and cross-cloud discovery of agent permissions and behavioral drift.",
-    "score": 92
   }
 ]
