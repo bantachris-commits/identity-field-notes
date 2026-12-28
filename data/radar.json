@@ -1,5 +1,22 @@
 [
   {
+    "firstSeenAt": "2026-12-28T15:54:52.202017-07:00",
+    "publishedDate": "2026-12-28",
+    "id": "f6608a40dea35568",
+    "date": "2026-12-28",
+    "source": "BleepingComputer",
+    "title": "Microsoft to disable Exchange Online basic auth by default in January",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+    "tags": [
+      "IAM",
+      "Microsoft Entra",
+      "Authentication",
+      "OAuth"
+    ],
+    "note": "Microsoft will disable SMTP AUTH Basic Authentication by default for existing Exchange Online tenants in late January 2027, reinforcing the move away from password-based protocols that enable credential theft and password spraying.",
+    "score": 82
+  },
+  {
     "firstSeenAt": "2026-12-28T00:18:39.391110-07:00",
     "publishedDate": "2026-12-26",
     "id": "7e30ac4b564d4c6c",
@@ -214,9 +231,11 @@
       "IAM",
       "ITDR",
       "OAuth",
-      "AI-agent authorization"
+      "Token Abuse",
+      "AI Agents",
+      "NHI"
     ],
-    "note": "Okta details observed agentic offensive-framework activity and corresponding reductions to legacy authentication, app-secret, API-token, and session attack paths.",
+    "note": "Okta describes observed agentic attacks abusing valid secrets, OAuth tokens, legacy authentication endpoints and privileged client-secret access, and announces hardening changes including DPoP and reduced secret visibility.",
     "score": 96
   },
   {
@@ -418,14 +437,14 @@
     "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
     "tags": [
-      "Entra",
+      "Microsoft Entra",
       "NHI",
       "OAuth",
       "Service Accounts",
-      "AI",
+      "AI Agents",
       "Incident"
     ],
-    "note": "Microsoft details how exposed Ivanti-held client secrets enabled app-only Entra access, mailbox reconnaissance, credential injection into other applications and persistence without MFA.",
+    "note": "Microsoft details how stolen Ivanti-held client secrets enabled app-only Entra access without MFA, Graph reconnaissance, mailbox searches, credential persistence and retrieval of Azure storage and AKS credentials.",
     "score": 100
   },
   {
@@ -890,6 +909,24 @@
     "score": 91
   },
   {
+    "firstSeenAt": "2026-12-24T11:57:29.307144-07:00",
+    "publishedDate": "2026-12-21",
+    "id": "1467247adfd34a93",
+    "date": "2026-12-21",
+    "source": "BleepingComputer",
+    "title": "LastPass warns of new phishing attacks targeting master passwords",
+    "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+    "tags": [
+      "MFA",
+      "Passkeys",
+      "Session Abuse",
+      "Credential Phishing",
+      "Incident"
+    ],
+    "note": "The LimoLane campaign relays LastPass master passwords and one-time MFA codes to the legitimate service in real time, illustrating why passkeys and other phishing-resistant authenticators matter for high-value vaults.",
+    "score": 88
+  },
+  {
     "firstSeenAt": "2026-12-26T06:40:16.044885-07:00",
     "publishedDate": "2026-12-21",
     "id": "d98fb7b1696184fb",
@@ -905,23 +942,6 @@
     ],
     "note": "Uses the DEUTZ SerDia supply-chain incident and credential-exposure data to show why password resets alone are insufficient when browser cookies, SSH keys, VPN credentials and cloud tokens may also be stolen.",
     "score": 87
-  },
-  {
-    "firstSeenAt": "2026-12-24T11:57:29.307144-07:00",
-    "publishedDate": "2026-12-21",
-    "id": "1467247adfd34a93",
-    "date": "2026-12-21",
-    "source": "BleepingComputer",
-    "title": "LastPass warns of new phishing attacks targeting master passwords",
-    "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-    "tags": [
-      "Authentication",
-      "MFA",
-      "Passkeys",
-      "Credential phishing"
-    ],
-    "note": "Independent reporting adds technical detail on victim-specific links, browser fingerprinting, real-time credential relay, and the recommended move to FIDO2 or passkeys.",
-    "score": 86
   },
   {
     "firstSeenAt": "2026-12-22T16:29:47.013016-07:00",
@@ -1702,6 +1722,25 @@
       "AWS"
     ],
     "note": "AWS documents multiple Loom for AWS flaws allowing privilege escalation, cross-group access, credential and token disclosure, approval bypass and OAuth account-linking session theft.",
+    "score": 97
+  },
+  {
+    "firstSeenAt": "2026-12-28T15:54:52.202017-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "d86b94cc47f78ad9",
+    "date": "2026-12-17",
+    "source": "Okta Threat Intelligence",
+    "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
+    "url": "https://www.okta.com/en-in/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/",
+    "tags": [
+      "IAM",
+      "MFA Bypass",
+      "Privileged Access",
+      "AI Agents",
+      "ITDR",
+      "Incident"
+    ],
+    "note": "Okta reports compromises involving highly privileged stolen credentials, unintended MFA bypass conditions and broken access control while documenting an active agentic offensive-framework campaign.",
     "score": 97
   },
   {
@@ -3433,38 +3472,5 @@
     ],
     "note": "AWS added an out-of-band OTP requirement for selected organization transfers, reducing the risk that an IAM principal alone can move an account under unauthorized organizational control.",
     "score": 84
-  },
-  {
-    "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "5754d2103070ac0e",
-    "date": "2026-12-08",
-    "source": "Ping Identity",
-    "title": "Ping Identity Expands Identity for AI to Detect and Control Agents Acting on Behalf of Consumers",
-    "url": "https://press.pingidentity.com/2026-12-08-Ping-Identity-Expands-Identity-for-AI-to-Detect-and-Control-Agents-Acting-on-Behalf-of-Consumers",
-    "tags": [
-      "CIAM",
-      "AI-agent authorization",
-      "OAuth"
-    ],
-    "note": "The expansion adds point-of-action controls for consumer agents, including delegated authority, consent, confirmation, policy enforcement, and revocation.",
-    "score": 84
-  },
-  {
-    "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "b883889dfee0f7de",
-    "date": "2026-12-08",
-    "source": "SailPoint",
-    "title": "SailPoint Announces Fiscal Third Quarter 2027 Results",
-    "url": "https://investor.sailpoint.com/news-releases/news-release-details/sailpoint-announces-fiscal-third-quarter-2027-results",
-    "tags": [
-      "IGA",
-      "NHI",
-      "AI-agent authorization",
-      "market"
-    ],
-    "note": "Beyond financial results, the release reports AI-driven ARR above target and highlights autonomous agents, identity security posture management, runtime authorization, and kill-switch capabilities.",
-    "score": 75
   }
 ]
