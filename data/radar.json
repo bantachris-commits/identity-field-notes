@@ -1,5 +1,22 @@
 [
   {
+    "firstSeenAt": "2026-12-28T00:18:39.391110-07:00",
+    "publishedDate": "2026-12-26",
+    "id": "7e30ac4b564d4c6c",
+    "date": "2026-12-26",
+    "source": "GitHub",
+    "title": "Secret scanning adds Anthropic and Baseten detectors",
+    "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+    "tags": [
+      "NHI",
+      "OAuth",
+      "Secrets",
+      "AI"
+    ],
+    "note": "GitHub now detects Anthropic OAuth access, refresh and client-secret credentials, blocks them by default with push protection, and adds coverage for SCIM and API tokens.",
+    "score": 88
+  },
+  {
     "firstSeenAt": "2026-12-27T06:53:05.158058-07:00",
     "publishedDate": "2026-12-26",
     "id": "ada30f1d438aafba",
@@ -397,18 +414,18 @@
     "publishedDate": "2026-12-22",
     "id": "9a35b8d8d09e3bea",
     "date": "2026-12-22",
-    "source": "Microsoft Security Blog",
+    "source": "Microsoft Security",
     "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
     "tags": [
-      "Microsoft Entra",
+      "Entra",
       "NHI",
-      "Secrets",
       "OAuth",
-      "AI-agent authorization",
-      "ITDR"
+      "Service Accounts",
+      "AI",
+      "Incident"
     ],
-    "note": "Microsoft documents an agentic campaign using stolen Ivanti-held application secrets for app-only Entra access, mailbox searches, cloud credential theft, and persistence through newly added application credentials.",
+    "note": "Microsoft details how exposed Ivanti-held client secrets enabled app-only Entra access, mailbox reconnaissance, credential injection into other applications and persistence without MFA.",
     "score": 100
   },
   {
@@ -1203,6 +1220,23 @@
     "score": 94
   },
   {
+    "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "d29496329c0c89a1",
+    "date": "2026-12-18",
+    "source": "LastPass",
+    "title": "Spotted, Traced, Shut Down: Inside LastPass's Response to the LimoLane Phishing Campaign",
+    "url": "https://blog.lastpass.com/posts/limolane-phishing-campaign",
+    "tags": [
+      "MFA",
+      "Passkeys",
+      "Session Abuse",
+      "Incident"
+    ],
+    "note": "LastPass describes a live relay phishing campaign targeting master passwords and one-time codes through fake security notices, with passkeys and FIDO2 keys identified as the practical resistant control.",
+    "score": 94
+  },
+  {
     "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
     "publishedDate": "2026-12-18",
     "id": "3ae866dfddc080fb",
@@ -1272,23 +1306,6 @@
     "score": 90
   },
   {
-    "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
-    "publishedDate": "2026-12-18",
-    "id": "d29496329c0c89a1",
-    "date": "2026-12-18",
-    "source": "LastPass",
-    "title": "Spotted, Traced, Shut Down: Inside LastPass's Response to the LimoLane Phishing Campaign",
-    "url": "https://blog.lastpass.com/posts/limolane-phishing-campaign",
-    "tags": [
-      "Passkeys",
-      "MFA",
-      "Session/token abuse",
-      "Phishing"
-    ],
-    "note": "LastPass details an active adversary-in-the-middle campaign relaying master passwords and one-time codes in real time and recommends passkeys or security keys because they resist this credential-relay pattern.",
-    "score": 89
-  },
-  {
     "firstSeenAt": "2026-12-19T05:42:07.229247-07:00",
     "publishedDate": "2026-12-18",
     "id": "7df29f131ed70119",
@@ -1331,13 +1348,13 @@
     "title": "Measuring PingAuthorize Performance for MCP Decisions",
     "url": "https://developer.pingidentity.com/blog/measuring-pingauthorize-performance-for-mcp-decisions/",
     "tags": [
+      "AI Agents",
       "Authorization",
-      "AI-agent authorization",
       "MCP",
       "OAuth"
     ],
-    "note": "This benchmark examines the latency and policy-scaling cost of enforcing delegated-agent, audience, transaction-binding, and human-approval decisions for MCP tool calls.",
-    "score": 87
+    "note": "This reproducible benchmark examines the latency and resource cost of policy decisions for MCP tool calls, including audience binding, delegated-agent identity, transaction binding and human-approval gates.",
+    "score": 86
   },
   {
     "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
@@ -1479,6 +1496,22 @@
     "score": 78
   },
   {
+    "firstSeenAt": "2026-12-28T00:18:39.391110-07:00",
+    "publishedDate": "2026-12-18",
+    "id": "093efb00b8746fd8",
+    "date": "2026-12-18",
+    "source": "Ping Identity",
+    "title": "Introducing the Docs MCP server",
+    "url": "https://developer.pingidentity.com/blog/introducing-the-docs-mcp-server/",
+    "tags": [
+      "AI Agents",
+      "MCP",
+      "Authorization"
+    ],
+    "note": "Ping Identity released a hosted, read-only MCP server that gives AI agents cited search over current product documentation, a useful pattern for reducing hallucinated IAM implementation guidance.",
+    "score": 78
+  },
+  {
     "firstSeenAt": "2026-12-20T05:47:25.388361-07:00",
     "publishedDate": "2026-12-18",
     "id": "22db0beff313f3a8",
@@ -1494,6 +1527,25 @@
     ],
     "note": "Persona\u2019s voice-attestation capability adds explicit user-intent capture to identity verification flows, addressing deepfake, injection and delegated-agent transaction risks beyond basic identity proofing.",
     "score": 76
+  },
+  {
+    "firstSeenAt": "2026-12-24T23:52:58.756657-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "fc15d7d45033f71f",
+    "date": "2026-12-17",
+    "source": "Okta Threat Intelligence",
+    "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
+    "url": "https://www.okta.com/en-nl/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/",
+    "tags": [
+      "ITDR",
+      "MFA",
+      "OAuth",
+      "Session Abuse",
+      "AI",
+      "Incident"
+    ],
+    "note": "Okta documents agent-assisted intrusions involving privileged credentials, MFA bypass conditions, broken access control, stolen API and session tokens, OAuth-secret discovery and newly created persistence accounts.",
+    "score": 100
   },
   {
     "firstSeenAt": "2026-12-18T06:15:46.422533-07:00",
@@ -1599,6 +1651,24 @@
     "score": 98
   },
   {
+    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "b37218f7dddbfc57",
+    "date": "2026-12-17",
+    "source": "1Password",
+    "title": "November 2026 Security Incident: Root Cause",
+    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+    "tags": [
+      "PAM",
+      "OAuth",
+      "Secrets",
+      "CI/CD",
+      "Incident"
+    ],
+    "note": "1Password's primary disclosure traces the breach from a fake interview to an exposed GitHub CLI OAuth token, broad repository and CI secrets access, unreviewed release tagging and production deployment.",
+    "score": 98
+  },
+  {
     "firstSeenAt": "2026-12-21T17:58:07.032551-07:00",
     "publishedDate": "2026-12-17",
     "id": "f416f2a30c5e8635",
@@ -1686,23 +1756,6 @@
     ],
     "note": "The release fixes multiple identity-control issues, including account takeover, token exposure, client-session detachment, privilege escalation and authentication bypasses.",
     "score": 96
-  },
-  {
-    "firstSeenAt": "2026-12-24T23:52:58.756657-07:00",
-    "publishedDate": "2026-12-17",
-    "id": "fc15d7d45033f71f",
-    "date": "2026-12-17",
-    "source": "Okta Threat Intelligence",
-    "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
-    "url": "https://www.okta.com/en-nl/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/",
-    "tags": [
-      "ITDR",
-      "MFA",
-      "PAM",
-      "AI-agent authorization"
-    ],
-    "note": "Okta's incident research identifies compromised highly privileged credentials, unintended MFA bypass conditions and broken access control as recurring enablers in an agent-assisted campaign.",
-    "score": 95
   },
   {
     "firstSeenAt": "2026-12-19T14:37:56.997064-07:00",
@@ -1825,23 +1878,6 @@
       "Account takeover"
     ],
     "note": "Government CERT coverage of CVE-2026-127227, an identity-broker flow flaw that can let a valid external identity impersonate local users, including realm administrators, without the victim's password or MFA.",
-    "score": 93
-  },
-  {
-    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
-    "publishedDate": "2026-12-17",
-    "id": "b37218f7dddbfc57",
-    "date": "2026-12-17",
-    "source": "1Password",
-    "title": "November 2026 security incident: Root cause and remediation",
-    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
-    "tags": [
-      "Secrets",
-      "NHI",
-      "PAM",
-      "CI/CD"
-    ],
-    "note": "1Password's root-cause disclosure connects a stolen GitHub OAuth token to source-code access, malicious production deployment and overly broad CI/release privileges.",
     "score": 93
   },
   {
@@ -2225,6 +2261,24 @@
     ],
     "note": "The Lightning connector brings Active Directory and Entra identity attack paths, Tier 0 classification and over-privileged account findings into Tenable exposure workflows.",
     "score": 84
+  },
+  {
+    "firstSeenAt": "2026-12-28T00:18:39.391110-07:00",
+    "publishedDate": "2026-12-16",
+    "id": "d015b86120f38c17",
+    "date": "2026-12-16",
+    "source": "Palo Alto Networks / Idira",
+    "title": "5 Identity Security Trends for 2027: The Hunt For Standing Privilege",
+    "url": "https://www.paloaltonetworks.com/blog/identity-security/identity-security-trends-2027/",
+    "tags": [
+      "PAM",
+      "ITDR",
+      "NHI",
+      "AI Agents",
+      "JIT"
+    ],
+    "note": "The post frames standing privilege across administrators, service accounts and AI agents as the central 2027 control problem and connects JIT, machine-identity ownership and ITDR to faster automated attacks.",
+    "score": 82
   },
   {
     "firstSeenAt": "2026-12-22T07:31:25.419042-07:00",
@@ -3000,6 +3054,24 @@
     "score": 82
   },
   {
+    "firstSeenAt": "2026-12-28T00:18:39.391110-07:00",
+    "publishedDate": "2026-12-10",
+    "id": "cbd2a7130679c52e",
+    "date": "2026-12-10",
+    "source": "Palo Alto Networks / Idira",
+    "title": "Securing AI Agents with Identity Controls",
+    "url": "https://www.paloaltonetworks.com/resources/whitepapers/securing-ai-agents-with-identity-controls",
+    "tags": [
+      "AI Agents",
+      "NHI",
+      "MCP",
+      "PAM",
+      "Authorization"
+    ],
+    "note": "This architecture paper covers cryptographic agent identity, just-in-time credential isolation, MCP request mediation and real-time kill switches for bounded and reversible agent access.",
+    "score": 76
+  },
+  {
     "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
     "publishedDate": "2026-12-09",
     "id": "022dcbb719823460",
@@ -3394,76 +3466,5 @@
     ],
     "note": "Beyond financial results, the release reports AI-driven ARR above target and highlights autonomous agents, identity security posture management, runtime authorization, and kill-switch capabilities.",
     "score": 75
-  },
-  {
-    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "e274595e8722e88d",
-    "date": "2026-12-08",
-    "source": "SailPoint",
-    "title": "SailPoint Announces Fiscal Third Quarter 2027 Results",
-    "url": "https://investor.sailpoint.com/static-files/3788f914-efa7-4824-baf8-e326d9d83de7",
-    "tags": [
-      "SailPoint",
-      "IGA",
-      "AI",
-      "NHI"
-    ],
-    "note": "SailPoint reported $1.30 billion in ARR, 37% SaaS ARR growth, and AI-driven ARR above $120 million, offering a current market signal on identity governance investment and AI-oriented platform expansion. (investor.sailpoint.com",
-    "score": 72
-  },
-  {
-    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "8a3a27dc87777389",
-    "date": "2026-12-07",
-    "source": "IT Pro",
-    "title": "Microsoft 365 device-code phishing campaign hits hundreds of organizations",
-    "url": "https://www.itpro.com/cyber-resilience/phishing/microsoft-365-device-code-phishing-campaign-hits-hundreds-of-organizations",
-    "tags": [
-      "Entra",
-      "OAuth",
-      "MFA bypass",
-      "Token theft",
-      "ITDR"
-    ],
-    "note": "Explains how device-code phishing captured access and refresh tokens, registered rogue devices, obtained Entra primary refresh tokens, and enabled persistence beyond a password reset.",
-    "score": 98
-  },
-  {
-    "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "8eb68a055d984b1a",
-    "date": "2026-12-07",
-    "source": "HashiCorp",
-    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
-    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844/1",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "Service Accounts",
-      "Cloud IAM",
-      "Supply Chain"
-    ],
-    "note": "HashiCorp\u2019s bulletin, updated December 9, confirms unauthorized access to HCP Terraform and ongoing investigation of CI credentials used for build, signing and distribution workflows.",
-    "score": 98
-  },
-  {
-    "firstSeenAt": "2026-12-08T10:44:31.884630-07:00",
-    "publishedDate": "2026-12-07",
-    "id": "4f7e68e6c7ce423f",
-    "date": "2026-12-07",
-    "source": "BleepingComputer",
-    "title": "HashiCorp GitHub breach exposes keys used to publish software",
-    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-    "tags": [
-      "NHI",
-      "Machine Identity",
-      "Secrets",
-      "CI/CD",
-      "Cloud IAM"
-    ],
-    "note": "Attackers abused HashiCorp bot accounts and GitHub Actions workflows to exfiltrate release keys, signing credentials, registry tokens, GitHub tokens, and cloud identity tokens.",
-    "score": 98
   }
 ]
