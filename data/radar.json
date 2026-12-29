@@ -1,5 +1,22 @@
 [
   {
+    "firstSeenAt": "2026-12-29T13:23:49.542023-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "524da6f3b0aaf58d",
+    "date": "2026-12-29",
+    "source": "BleepingComputer",
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+    "tags": [
+      "IAM",
+      "NHI",
+      "ITDR",
+      "Secrets"
+    ],
+    "note": "Citrix says attackers accessed its Endpoint Management cloud service and exposed customer credentials, tokens, certificates, API keys and identity-integration material, requiring broad rotation and post-incident hunting.",
+    "score": 99
+  },
+  {
     "firstSeenAt": "2026-12-29T00:36:55.046232-07:00",
     "publishedDate": "2026-12-29",
     "id": "94b0dd7a8d64aabe",
@@ -34,6 +51,40 @@
     "score": 92
   },
   {
+    "firstSeenAt": "2026-12-29T13:23:49.542023-07:00",
+    "publishedDate": "2026-12-28",
+    "id": "4d67993bdc1e92e4",
+    "date": "2026-12-28",
+    "source": "BleepingComputer",
+    "title": "Blackboard confirms security breach behind global LMS outage",
+    "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "tags": [
+      "IAM",
+      "SSO",
+      "SAML",
+      "Federation"
+    ],
+    "note": "Blackboard attributed a major service disruption to an SSO configuration issue and advised customers to strengthen SAML signing and authentication settings after limited customer environments were compromised.",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-29T13:23:49.542023-07:00",
+    "publishedDate": "2026-12-28",
+    "id": "9f189192657b580a",
+    "date": "2026-12-28",
+    "source": "BleepingComputer",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "AI-agent authorization",
+      "Cloud"
+    ],
+    "note": "Mistral says attackers accessed active Vibe coding and work sandboxes where users may have stored source code, API keys, tokens, passwords and other secrets.",
+    "score": 92
+  },
+  {
     "firstSeenAt": "2026-12-28T15:54:52.202017-07:00",
     "publishedDate": "2026-12-28",
     "id": "f6608a40dea35568",
@@ -42,13 +93,48 @@
     "title": "Microsoft to disable Exchange Online basic auth by default in January",
     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
     "tags": [
-      "IAM",
       "Microsoft Entra",
       "Authentication",
-      "OAuth"
+      "OAuth",
+      "Legacy auth"
     ],
-    "note": "Microsoft will disable SMTP AUTH Basic Authentication by default for existing Exchange Online tenants in late January 2027, reinforcing the move away from password-based protocols that enable credential theft and password spraying.",
-    "score": 82
+    "note": "Microsoft\u2019s late-January 2027 SMTP AUTH change makes legacy credential-based authentication a near-term migration and service-account inventory priority for identity teams.",
+    "score": 86
+  },
+  {
+    "firstSeenAt": "2026-12-29T13:23:49.542023-07:00",
+    "publishedDate": "2026-12-27",
+    "id": "354c35d6bef6f2ee",
+    "date": "2026-12-27",
+    "source": "Huntress",
+    "title": "2026 - December - Rewst Vulnerability",
+    "url": "https://support.huntress.io/hc/en-us/articles/59000591191571-2026-December-Rewst-Vulnerability",
+    "tags": [
+      "Entra",
+      "NHI",
+      "Secrets",
+      "ITDR"
+    ],
+    "note": "Huntress treated secrets stored in Rewst Classic as exposed, disabled connected Microsoft 365 applications and urged rotation of passwords, API keys and integration credentials across connected systems.",
+    "score": 90
+  },
+  {
+    "firstSeenAt": "2026-12-29T13:23:49.542023-07:00",
+    "publishedDate": "2026-12-26",
+    "id": "a9d9959cd5650ef8",
+    "date": "2026-12-26",
+    "source": "Exaforce",
+    "title": "An AI Agent Sandbox Handed Over Its Node's Cloud Keys. Four Minutes After the Secret Dump, the Attacker Signed In to Entra ID",
+    "url": "https://www.exaforce.com/threat-intelligence/ai-agent-sandbox-imds-credential-theft-entra",
+    "tags": [
+      "AWS",
+      "Entra",
+      "NHI",
+      "Cloud",
+      "AI-agent authorization"
+    ],
+    "note": "Exaforce reconstructs an intrusion in which guessed platform credentials enabled sandbox code execution, IMDS role-credential theft, AWS secret access and Entra service-principal abuse affecting more than 1,000 mailboxes.",
+    "score": 100
   },
   {
     "firstSeenAt": "2026-12-28T00:18:39.391110-07:00",
@@ -466,17 +552,17 @@
     "publishedDate": "2026-12-22",
     "id": "9a35b8d8d09e3bea",
     "date": "2026-12-22",
-    "source": "Microsoft Security Research",
+    "source": "Microsoft Security",
     "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
     "tags": [
-      "Microsoft Entra",
-      "Service Principals",
-      "AI Agents",
+      "Entra",
+      "NHI",
       "OAuth",
-      "Incident"
+      "ITDR",
+      "AI-agent authorization"
     ],
-    "note": "Microsoft details an agentic campaign using stolen Ivanti integration secrets for app-only Entra access, Graph reconnaissance, mailbox searches, cloud-key theft and persistence through newly added application credentials.",
+    "note": "Microsoft documents an automated campaign abusing Ivanti-stored client secrets for app-only Entra access, mailbox searches, cloud credential retrieval and persistence through added application credentials.",
     "score": 100
   },
   {
@@ -3381,91 +3467,5 @@
     ],
     "note": "Reports malicious branches in HashiCorp repositories that executed credential-stealing workflows and may have exposed release-signing keys, CI tokens, SSO credentials, and cloud identity material.",
     "score": 96
-  },
-  {
-    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "a35fd193000cee0c",
-    "date": "2026-12-08",
-    "source": "HashiCorp",
-    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 8, 2026",
-    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-8-2026/78844",
-    "tags": [
-      "NHI",
-      "machine identity",
-      "secrets",
-      "supply chain"
-    ],
-    "note": "HashiCorp's primary disclosure covers unauthorized CI activity, possible access to build and signing credentials, credential rotation, and restrictions on new releases.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-12-17T06:41:27.834914-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "e183bb1859a4fb7c",
-    "date": "2026-12-08",
-    "source": "U.S. Securities and Exchange Commission",
-    "title": "Material Cybersecurity Incident Disclosure \u2014 International Bancshares Corporation",
-    "url": "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm",
-    "tags": [
-      "Incident",
-      "Identity security",
-      "Cloud IAM",
-      "Social engineering"
-    ],
-    "note": "The filing says an attacker impersonated company personnel to obtain access to an offsite cloud account and exfiltrate customer records, providing a concrete case study in human-mediated cloud access failure.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "81a94ea5c2be472d",
-    "date": "2026-12-08",
-    "source": "Ally Security",
-    "title": "International Bancshares cloud-records data theft",
-    "url": "https://www.ally.security/incidents/international-bancshares-cloud-records-data-theft-2026",
-    "tags": [
-      "IAM",
-      "Social Engineering",
-      "Cloud IAM",
-      "Credentials",
-      "Incident Response"
-    ],
-    "note": "The incident brief attributes access to an offsite cloud account to impersonation of company personnel in communications with an employee, making it a useful case study in social-engineering-resistant access controls.",
-    "score": 90
-  },
-  {
-    "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "fd2e93ce955a9adb",
-    "date": "2026-12-08",
-    "source": "Dark Reading",
-    "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-    "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-    "tags": [
-      "Compromised credentials",
-      "Secrets",
-      "Developer identity",
-      "Supply chain"
-    ],
-    "note": "Socket research details more than 3,500 malicious repositories used to distribute Mops Stealer targeting browser sessions, developer accounts, administrative accounts, wallets, and other credentials.",
-    "score": 89
-  },
-  {
-    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "ce88693177dd6818",
-    "date": "2026-12-08",
-    "source": "Okta",
-    "title": "Okta launches in-line detection of known malicious infrastructure",
-    "url": "https://www.okta.com/blog/threat-intelligence/okta-launches-in-line-detection-of-known-malicious-infrastructur/",
-    "tags": [
-      "ITDR",
-      "Credential Phishing",
-      "Session Security",
-      "IAM"
-    ],
-    "note": "Okta introduces default Identity Engine behavior that blocks authentication from high-confidence adversary infrastructure and terminates pre-existing sessions.",
-    "score": 89
   }
 ]
