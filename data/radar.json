@@ -1,5 +1,39 @@
 [
   {
+    "firstSeenAt": "2026-12-29T00:36:55.046232-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "94b0dd7a8d64aabe",
+    "date": "2026-12-29",
+    "source": "The Hacker News",
+    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "tags": [
+      "IAM",
+      "Secrets",
+      "Service Accounts",
+      "Incident"
+    ],
+    "note": "Citrix reported that an attacker accessed customer-configured Entra ID and Active Directory credentials, LDAP bind passwords, API tokens, certificates and keys stored in Endpoint Management.",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-29T00:36:55.046232-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "b6e5344697363d7b",
+    "date": "2026-12-29",
+    "source": "The Hacker News",
+    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens",
+    "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "tags": [
+      "OAuth",
+      "NHI",
+      "Secrets",
+      "Supply Chain"
+    ],
+    "note": "Ansible Galaxy was compromised with malicious collections that targeted GitHub OAuth tokens, cloud credentials, Kubernetes tokens and registry secrets, making this a useful review of automation-worker trust boundaries and token revocation.",
+    "score": 92
+  },
+  {
     "firstSeenAt": "2026-12-28T15:54:52.202017-07:00",
     "publishedDate": "2026-12-28",
     "id": "f6608a40dea35568",
@@ -220,25 +254,6 @@
     "score": 96
   },
   {
-    "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
-    "publishedDate": "2026-12-23",
-    "id": "a14e1fc9787ae87b",
-    "date": "2026-12-23",
-    "source": "Okta Threat Intelligence",
-    "title": "Shrinking your attack surface for the agentic era",
-    "url": "https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/",
-    "tags": [
-      "IAM",
-      "ITDR",
-      "OAuth",
-      "Token Abuse",
-      "AI Agents",
-      "NHI"
-    ],
-    "note": "Okta describes observed agentic attacks abusing valid secrets, OAuth tokens, legacy authentication endpoints and privileged client-secret access, and announces hardening changes including DPoP and reduced secret visibility.",
-    "score": 96
-  },
-  {
     "firstSeenAt": "2026-12-27T15:37:11.909395-07:00",
     "publishedDate": "2026-12-23",
     "id": "1c53622d76801a9f",
@@ -289,6 +304,24 @@
     ],
     "note": "The profile specifies fail-closed delegation-chain validation, proof-of-possession, replay protection, idempotency and audit correlation across agent runtimes and MCP services.",
     "score": 93
+  },
+  {
+    "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
+    "publishedDate": "2026-12-23",
+    "id": "a14e1fc9787ae87b",
+    "date": "2026-12-23",
+    "source": "Okta Threat Intelligence",
+    "title": "Shrinking your attack surface for the agentic era",
+    "url": "https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/",
+    "tags": [
+      "Okta",
+      "ITDR",
+      "OAuth",
+      "AI Agents",
+      "Secrets"
+    ],
+    "note": "Okta describes product-security changes driven by observed agentic offensive activity, including disabling legacy authentication paths, preventing post-creation client-secret retrieval and strengthening token controls.",
+    "score": 91
   },
   {
     "firstSeenAt": "2026-12-26T15:20:33.862094-07:00",
@@ -433,37 +466,18 @@
     "publishedDate": "2026-12-22",
     "id": "9a35b8d8d09e3bea",
     "date": "2026-12-22",
-    "source": "Microsoft Security",
+    "source": "Microsoft Security Research",
     "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
     "tags": [
       "Microsoft Entra",
-      "NHI",
-      "OAuth",
-      "Service Accounts",
+      "Service Principals",
       "AI Agents",
+      "OAuth",
       "Incident"
     ],
-    "note": "Microsoft details how stolen Ivanti-held client secrets enabled app-only Entra access without MFA, Graph reconnaissance, mailbox searches, credential persistence and retrieval of Azure storage and AKS credentials.",
+    "note": "Microsoft details an agentic campaign using stolen Ivanti integration secrets for app-only Entra access, Graph reconnaissance, mailbox searches, cloud-key theft and persistence through newly added application credentials.",
     "score": 100
-  },
-  {
-    "firstSeenAt": "2026-12-25T11:50:53.566233-07:00",
-    "publishedDate": "2026-12-22",
-    "id": "57d57e320a686d5c",
-    "date": "2026-12-22",
-    "source": "Dicker Data / ASX",
-    "title": "Cyber Security Incident Update \u2014 22 December 2026",
-    "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf",
-    "tags": [
-      "Microsoft Entra",
-      "PAM",
-      "MFA bypass",
-      "Delegated administration",
-      "Cross-tenant access"
-    ],
-    "note": "The distributor reports compromised application credentials were used to reach 57 Microsoft tenants across 48 partners through delegated administration, making this a significant CSP/GDAP blast-radius case.",
-    "score": 99
   },
   {
     "firstSeenAt": "2026-12-23T16:27:29.096615-07:00",
@@ -518,6 +532,40 @@
     ],
     "note": "Dicker Data\u2019s exchange filing confirms compromised application credentials were used through delegated CSP administration to reach 57 Microsoft tenants belonging to 48 partners and customers.",
     "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-29T00:36:55.046232-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "69d939044eed94aa",
+    "date": "2026-12-22",
+    "source": "NHS England Digital",
+    "title": "Customers Breached Following Ivanti IT Service Management (ITSM Cloud Breach",
+    "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4928",
+    "tags": [
+      "Incident",
+      "Secrets",
+      "Service Accounts",
+      "Cloud IAM"
+    ],
+    "note": "The alert confirms that customer systems were accessed with credentials stolen from Ivanti ITSM Cloud and recommends immediate rotation and investigation of affected accounts and downstream activity.",
+    "score": 98
+  },
+  {
+    "firstSeenAt": "2026-12-25T11:50:53.566233-07:00",
+    "publishedDate": "2026-12-22",
+    "id": "57d57e320a686d5c",
+    "date": "2026-12-22",
+    "source": "Dicker Data / ASX",
+    "title": "Cyber Security Incident Update - 22 December 2026 - Final",
+    "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf",
+    "tags": [
+      "Microsoft Entra",
+      "PAM",
+      "Delegated Access",
+      "Incident"
+    ],
+    "note": "Dicker Data disclosed that compromised application credentials and delegated CSP administration were used to access 57 Microsoft tenancies across 48 partners and end customers.",
+    "score": 97
   },
   {
     "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
@@ -3078,6 +3126,23 @@
     "score": 86
   },
   {
+    "firstSeenAt": "2026-12-29T00:36:55.046232-07:00",
+    "publishedDate": "2026-12-10",
+    "id": "66c08c0631ff5234",
+    "date": "2026-12-10",
+    "source": "HOL",
+    "title": "OAuth 2.1: What the Consolidated Draft Changes",
+    "url": "https://hol.org/blog/oauth-2-1",
+    "tags": [
+      "OAuth",
+      "Authorization",
+      "Token Security",
+      "AI Agents"
+    ],
+    "note": "Updated December 29, this practical review covers OAuth 2.1 draft requirements including PKCE, removal of implicit and password grants, exact redirect matching and stricter refresh-token handling relevant to agent authorization.",
+    "score": 84
+  },
+  {
     "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
     "publishedDate": "2026-12-10",
     "id": "9a00e5c608d29768",
@@ -3402,75 +3467,5 @@
     ],
     "note": "Okta introduces default Identity Engine behavior that blocks authentication from high-confidence adversary infrastructure and terminates pre-existing sessions.",
     "score": 89
-  },
-  {
-    "firstSeenAt": "2026-12-08T11:58:39.760010-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "78257cacf45b3184",
-    "date": "2026-12-08",
-    "source": "CrowdStrike",
-    "title": "CrowdStrike Advances Open Standards for AI Agent Security",
-    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
-    "tags": [
-      "AI-agent authorization",
-      "OAuth",
-      "OpenID",
-      "NHI"
-    ],
-    "note": "Reports interoperability testing across 32 vendors for MCP agent identification, authorization, and enterprise-managed authorization, highlighting where current standards still fall short.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-12-14T07:49:15.626263-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "e0539d18a00911bb",
-    "date": "2026-12-08",
-    "source": "Graphic Packaging International",
-    "title": "NOTICE OF DATA BREACH",
-    "url": "https://oag.ca.gov/system/files/GPI%20Sample%20Notice.pdf",
-    "tags": [
-      "Third-Party Risk",
-      "Compromised Credentials",
-      "Authorization",
-      "Incident"
-    ],
-    "note": "The notice describes unauthorized access through compromised credentials at a third-party archiving provider combined with a platform flaw that exposed information beyond the account\u2019s authorized view.",
-    "score": 88
-  },
-  {
-    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "6eb4dafe2dd6a606",
-    "date": "2026-12-08",
-    "source": "P0 Security",
-    "title": "P0 Security lets teams test AI agent access policies before enforcement",
-    "url": "https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/",
-    "tags": [
-      "AI Agents",
-      "Authorization",
-      "JIT Access",
-      "ITDR",
-      "NHI"
-    ],
-    "note": "P0 added policy-learning and testing capabilities built around task-specific temporary access, agent-to-agent delegation evidence, runtime enforcement and automatic grant revocation.",
-    "score": 86
-  },
-  {
-    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "51a2c1d6788b1f00",
-    "date": "2026-12-08",
-    "source": "AWS",
-    "title": "AWS Organizations adds one-time passcode verification for accepting organization invitations",
-    "url": "https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/",
-    "tags": [
-      "AWS",
-      "IAM",
-      "Cloud Governance",
-      "Account Takeover",
-      "Offboarding"
-    ],
-    "note": "AWS added an out-of-band OTP requirement for selected organization transfers, reducing the risk that an IAM principal alone can move an account under unauthorized organizational control.",
-    "score": 84
   }
 ]
