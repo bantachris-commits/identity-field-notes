@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-29-morning-brief",
+    "date": "2026-12-29",
+    "coverageDate": "2026-12-28",
+    "edition": "MORNING EDITION // 2026.12.29",
+    "title": "Exchange Online Tightens the Exit From Basic Auth",
+    "dek": "Highlights from 2026-12-28. Microsoft is moving Exchange Online SMTP AUTH toward modern authentication, with default disablement for existing tenants beginning in late January 2027.",
+    "tags": [
+      "IAM",
+      "Authentication",
+      "OAuth"
+    ],
+    "readTime": "2 min",
+    "featured": true,
+    "generatedBy": "OpenAI gpt-5.6-luna + web search",
+    "disclosure": "AI-generated morning recap of articles published on 2026-12-28, verified against linked sources. Edition dated 2026-12-29; coverage uses America/Denver. Verify material details at the source.",
+    "stories": [
+      {
+        "kicker": "Vendor Watch",
+        "title": "Microsoft to disable Exchange Online basic auth by default in January",
+        "summary": "Microsoft plans to disable SMTP AUTH Basic Authentication by default for existing Exchange Online tenants beginning in late January 2027. Administrators can request self-service exemptions for up to 50 mailboxes through March 31, 2027, while new tenants will use OAuth as the supported authentication method. ([bleepingcomputer.com](https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/?utm_source=openai))",
+        "why": "Treat this as an operational identity migration, not just an email setting change: inventory applications, appliances, scripts and service accounts that submit mail, then test OAuth or alternative submission paths. The exemption is temporary and bounded, so using it without a remediation plan simply defers the outage risk.",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+        "confidence": "Multiple sources",
+        "published_date": "2026-12-28",
+        "aiGenerated": true
+      }
+    ]
+  },
+  {
     "id": "2026-12-24-morning-brief",
     "date": "2026-12-24",
     "coverageDate": "2026-12-23",
@@ -14,7 +44,7 @@
       "Authorization"
     ],
     "readTime": "6 min",
-    "featured": true,
+    "featured": false,
     "generatedBy": "OpenAI gpt-5.6-luna + web search",
     "disclosure": "AI-generated morning recap of articles published on 2026-12-23, verified against linked sources. Edition dated 2026-12-24; coverage uses America/Denver. Verify material details at the source.",
     "stories": [
