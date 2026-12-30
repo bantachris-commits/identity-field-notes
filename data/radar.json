@@ -1,20 +1,39 @@
 [
   {
+    "firstSeenAt": "2026-12-30T00:08:09.126485-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "d7c09a614568e83e",
+    "date": "2026-12-29",
+    "source": "BleepingComputer",
+    "title": "Red Hat takes Ansible Galaxy offline following security breach",
+    "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "OAuth",
+      "Machine identity",
+      "Supply chain"
+    ],
+    "note": "The incident exposed Galaxy API tokens, GitHub tokens, an AWS access-key pair, a GitHub OAuth client secret, database credentials, and administrator password hashes, making it a strong machine-identity and secret-rotation case study.",
+    "score": 98
+  },
+  {
     "firstSeenAt": "2026-12-29T13:23:49.542023-07:00",
     "publishedDate": "2026-12-29",
     "id": "524da6f3b0aaf58d",
     "date": "2026-12-29",
     "source": "BleepingComputer",
-    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "title": "Citrix discloses breach, urges customers to rotate API keys, access tokens",
     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
     "tags": [
-      "IAM",
-      "NHI",
-      "ITDR",
-      "Secrets"
+      "PAM",
+      "Secrets",
+      "Entra ID",
+      "Credential exposure",
+      "Cloud security"
     ],
-    "note": "Citrix says attackers accessed its Endpoint Management cloud service and exposed customer credentials, tokens, certificates, API keys and identity-integration material, requiring broad rotation and post-incident hunting.",
-    "score": 99
+    "note": "Citrix says its Endpoint Management cloud breach exposed service credentials and customer secrets, including Active Directory, Entra ID, VPN, Wi-Fi, API-key, and certificate material.",
+    "score": 96
   },
   {
     "firstSeenAt": "2026-12-29T00:36:55.046232-07:00",
@@ -34,6 +53,23 @@
     "score": 94
   },
   {
+    "firstSeenAt": "2026-12-30T00:08:09.126485-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "26f6f61eeabcf99f",
+    "date": "2026-12-29",
+    "source": "BleepingComputer",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "tags": [
+      "NHI",
+      "AI-agent security",
+      "MCP",
+      "Secrets"
+    ],
+    "note": "Active exploitation of an unauthenticated UI-TARS MCP-server flaw demonstrates how agent runtimes can become credential and lateral-movement paths, with researchers recommending rotation of exposed SSH keys, cloud credentials, and tokens.",
+    "score": 93
+  },
+  {
     "firstSeenAt": "2026-12-29T00:36:55.046232-07:00",
     "publishedDate": "2026-12-29",
     "id": "b6e5344697363d7b",
@@ -51,6 +87,57 @@
     "score": 92
   },
   {
+    "firstSeenAt": "2026-12-30T00:08:09.126485-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "f80bb5a7f7815f9c",
+    "date": "2026-12-29",
+    "source": "U.S. Securities and Exchange Commission",
+    "title": "Alphabet Inc. Form 8-K: Material Cybersecurity Incident",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+    "tags": [
+      "IAM",
+      "Credential abuse",
+      "Cloud security",
+      "AI"
+    ],
+    "note": "Alphabet\u2019s filing says an attacker exploited a vulnerability involving an employee credential to access a standalone cloud testing environment and copy Gemini model code.",
+    "score": 91
+  },
+  {
+    "firstSeenAt": "2026-12-30T00:08:09.126485-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "1f8a48d3aba01282",
+    "date": "2026-12-29",
+    "source": "BleepingComputer",
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "tags": [
+      "IAM",
+      "Authentication bypass",
+      "PAM",
+      "ITDR"
+    ],
+    "note": "CISA added a SonicWall SMA1000 authentication-bypass vulnerability to the KEV catalog after confirming exploitation, making this a timely perimeter-identity and emergency-response item.",
+    "score": 89
+  },
+  {
+    "firstSeenAt": "2026-12-30T00:08:09.126485-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "a4b942d6e6bb95f2",
+    "date": "2026-12-29",
+    "source": "Entrust",
+    "title": "Entrust Acquires PlainID to Build the Enterprise Trust Layer for Agentic AI",
+    "url": "https://www.entrust.com/company/newsroom/entrust-acquires-plainid",
+    "tags": [
+      "IAM",
+      "IGA",
+      "NHI",
+      "AI-agent authorization"
+    ],
+    "note": "The acquisition materially shifts PlainID\u2019s runtime-authorization capabilities into Entrust\u2019s agentic identity and cryptographic-security strategy, making it relevant to authorization-control-plane and market-consolidation watchers.",
+    "score": 88
+  },
+  {
     "firstSeenAt": "2026-12-29T13:23:49.542023-07:00",
     "publishedDate": "2026-12-28",
     "id": "4d67993bdc1e92e4",
@@ -60,11 +147,29 @@
     "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
     "tags": [
       "IAM",
+      "Federation",
       "SSO",
-      "SAML",
-      "Federation"
+      "Authentication"
     ],
-    "note": "Blackboard attributed a major service disruption to an SSO configuration issue and advised customers to strengthen SAML signing and authentication settings after limited customer environments were compromised.",
+    "note": "Blackboard identified an SSO configuration issue as the source of unauthorized access and advised customers to sign both SAML responses and assertions while rotating compromised credentials.",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-30T00:08:09.126485-07:00",
+    "publishedDate": "2026-12-28",
+    "id": "c889e5234a1005c3",
+    "date": "2026-12-28",
+    "source": "AWS",
+    "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+    "tags": [
+      "IAM",
+      "NHI",
+      "OAuth",
+      "AI-agent authorization",
+      "AWS"
+    ],
+    "note": "A detailed production case study covering Okta-authenticated agents, on-behalf-of token exchange, per-user downstream credentials, Cedar policy enforcement, consent, and auditability across MCP tools.",
     "score": 94
   },
   {
@@ -78,10 +183,10 @@
     "tags": [
       "NHI",
       "Secrets",
-      "AI-agent authorization",
-      "Cloud"
+      "OAuth",
+      "AI-agent security"
     ],
-    "note": "Mistral says attackers accessed active Vibe coding and work sandboxes where users may have stored source code, API keys, tokens, passwords and other secrets.",
+    "note": "Mistral says attackers accessed a limited set of Vibe sandboxes that could contain source code, GitHub repositories, session content, API keys, authentication tokens, and other secrets.",
     "score": 92
   },
   {
@@ -3363,109 +3468,5 @@
     ],
     "note": "Okta added free inline blocking in Identity Engine for authentication requests originating from known adversary infrastructure, a notable shift toward identity-layer threat prevention.",
     "score": 82
-  },
-  {
-    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
-    "publishedDate": "2026-12-09",
-    "id": "3cfd150e573450c3",
-    "date": "2026-12-09",
-    "source": "X9",
-    "title": "X9 Issues Updated Standard for Biometric Information, Increasing Security and Usability",
-    "url": "https://x9.org/x9-issues-updated-standard-for-biometric-information-increasing-security-and-usability/",
-    "tags": [
-      "Standards",
-      "Biometrics",
-      "Passkeys",
-      "Authentication"
-    ],
-    "note": "The revised ANSI X9.84-2026 standard updates biometric security and implementation requirements for financial services, including distinctions relevant to device biometrics and identity verification.",
-    "score": 79
-  },
-  {
-    "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "98b19bb73c393ad2",
-    "date": "2026-12-08",
-    "source": "Cloud Security Alliance",
-    "title": "Short-Term Mitigations",
-    "url": "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/12/CSA_research_note_llm_assisted_apereo_cas_sso_compromise_20261208-csa-styled.pdf#page=9",
-    "tags": [
-      "ITDR",
-      "SSO",
-      "OAuth",
-      "incident",
-      "secrets"
-    ],
-    "note": "This research note analyzes three Apereo CAS compromises involving an identity-provider tier, stolen TOTP seeds and signing material, and LLM-assisted post-exploitation.",
-    "score": 99
-  },
-  {
-    "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "dfc49212c98e4535",
-    "date": "2026-12-08",
-    "source": "BleepingComputer",
-    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-    "tags": [
-      "IAM",
-      "SSO",
-      "MFA-bypass",
-      "OAuth",
-      "AI-assisted-attack"
-    ],
-    "note": "Three CAS compromises exposed LDAP data, TOTP seeds, Kerberos keytabs, SAML signing keys and OAuth/JWT signing material with potential federation and MFA-bypass impact.",
-    "score": 99
-  },
-  {
-    "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "1045c03d79c0d49e",
-    "date": "2026-12-08",
-    "source": "CrowdStrike",
-    "title": "December 2026 Patch Tuesday: Updates and Analysis",
-    "url": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
-    "tags": [
-      "Microsoft Entra",
-      "hybrid identity",
-      "privilege escalation",
-      "ITDR"
-    ],
-    "note": "The analysis covers CVE-2026-20961, an Entra Connect hard-match authorization flaw that could let an attacker with on-premises write access seize a privileged cloud identity.",
-    "score": 98
-  },
-  {
-    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "46280b52c639831f",
-    "date": "2026-12-08",
-    "source": "OpenID Foundation",
-    "title": "Securing AI agents: MCP interoperability results at Gartner",
-    "url": "https://openid.net/securing-ai-agents-mcp-interoperability-results-at-gartner/",
-    "tags": [
-      "AI-agent authorization",
-      "OAuth",
-      "OpenID",
-      "MCP"
-    ],
-    "note": "Reports interoperability testing across 32 implementations for CIMD, MCP OAuth, and Enterprise-Managed Authorization using ID-JAG.",
-    "score": 97
-  },
-  {
-    "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
-    "publishedDate": "2026-12-08",
-    "id": "98e24cad16545bea",
-    "date": "2026-12-08",
-    "source": "IT Pro",
-    "title": "Researchers issue alert amid HashiCorp breach claims",
-    "url": "https://www.itpro.com/cyber-resilience/data-breaches/hold-off-on-new-releases-of-affected-projects-researchers-issue-alert-after-hashicorp-breach-exposes-credentials",
-    "tags": [
-      "NHI",
-      "Secrets",
-      "Cloud IAM",
-      "Supply chain"
-    ],
-    "note": "Reports malicious branches in HashiCorp repositories that executed credential-stealing workflows and may have exposed release-signing keys, CI tokens, SSO credentials, and cloud identity material.",
-    "score": 96
   }
 ]
