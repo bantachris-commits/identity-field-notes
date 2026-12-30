@@ -1,5 +1,40 @@
 [
   {
+    "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
+    "publishedDate": "2026-12-30",
+    "id": "27f49003ddfe24d7",
+    "date": "2026-12-30",
+    "source": "BleepingComputer",
+    "title": "Apache Software Foundation discloses breach, resets credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "tags": [
+      "IAM",
+      "PAM",
+      "Secrets",
+      "Incident"
+    ],
+    "note": "Attackers reached ASF infrastructure through an exposed Apache Syncope IAM demo with administrator credentials, then accessed internal systems, backups and stored credentials.",
+    "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "4f40a75a6264155b",
+    "date": "2026-12-29",
+    "source": "TechRadar Pro",
+    "title": "Ivanti forced to take down ITSM cloud environments after Microsoft flags attackers using ARTEX hacks",
+    "url": "https://www.techradar.com/pro/security/ivanti-forced-to-take-down-itsm-cloud-environments-after-microsoft-flags-attackers-using-artex-hacks",
+    "tags": [
+      "Microsoft Entra",
+      "NHI",
+      "OAuth",
+      "Service Principals",
+      "Incident"
+    ],
+    "note": "Attackers used stolen customer-shared secrets to access Entra-connected applications without MFA and reportedly added persistence credentials to other applications and service principals.",
+    "score": 100
+  },
+  {
     "firstSeenAt": "2026-12-30T00:08:09.126485-07:00",
     "publishedDate": "2026-12-29",
     "id": "d7c09a614568e83e",
@@ -8,14 +43,14 @@
     "title": "Red Hat takes Ansible Galaxy offline following security breach",
     "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
     "tags": [
+      "OAuth",
       "NHI",
       "Secrets",
-      "OAuth",
-      "Machine identity",
-      "Supply chain"
+      "Supply Chain",
+      "Incident"
     ],
-    "note": "The incident exposed Galaxy API tokens, GitHub tokens, an AWS access-key pair, a GitHub OAuth client secret, database credentials, and administrator password hashes, making it a strong machine-identity and secret-rotation case study.",
-    "score": 98
+    "note": "The breach exposed Galaxy administrator credentials, AWS keys, database secrets, API tokens and GitHub OAuth tokens, making it a useful case study in registry and CI/CD identity blast radius.",
+    "score": 97
   },
   {
     "firstSeenAt": "2026-12-29T13:23:49.542023-07:00",
@@ -33,6 +68,23 @@
       "Cloud security"
     ],
     "note": "Citrix says its Endpoint Management cloud breach exposed service credentials and customer secrets, including Active Directory, Entra ID, VPN, Wi-Fi, API-key, and certificate material.",
+    "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "61da39fb5c3ff41e",
+    "date": "2026-12-29",
+    "source": "The Record from Recorded Future News",
+    "title": "Citrix says breach exposed customers\u2019 device management credentials",
+    "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+    "tags": [
+      "PAM",
+      "Secrets",
+      "Service Accounts",
+      "Incident"
+    ],
+    "note": "Citrix Endpoint Management data potentially included customer credentials, tokens, certificates, keys and directory settings, requiring broad downstream rotation and investigation.",
     "score": 96
   },
   {
@@ -61,13 +113,13 @@
     "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
     "tags": [
+      "AI-Agent Authorization",
       "NHI",
-      "AI-agent security",
       "MCP",
       "Secrets"
     ],
-    "note": "Active exploitation of an unauthenticated UI-TARS MCP-server flaw demonstrates how agent runtimes can become credential and lateral-movement paths, with researchers recommending rotation of exposed SSH keys, cloud credentials, and tokens.",
-    "score": 93
+    "note": "Actively exploited unauthenticated MCP-server RCE in UI-TARS shows how agent tooling can become a direct path to shell access, files, SSH keys and cloud credentials.",
+    "score": 94
   },
   {
     "firstSeenAt": "2026-12-29T00:36:55.046232-07:00",
@@ -138,6 +190,40 @@
     "score": 88
   },
   {
+    "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "3cefd144deb0f86e",
+    "date": "2026-12-29",
+    "source": "BleepingComputer",
+    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "tags": [
+      "Cloud IAM",
+      "Compromised Credentials",
+      "AI Security",
+      "Incident"
+    ],
+    "note": "Google said an employee credential was used to breach a standalone cloud testing environment, illustrating the risk of credential compromise around sensitive AI workloads.",
+    "score": 88
+  },
+  {
+    "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
+    "publishedDate": "2026-12-28",
+    "id": "cc1da4c7ef592f53",
+    "date": "2026-12-28",
+    "source": "NVD",
+    "title": "CVE-2026-160897: Authorizer MFA bypass via resend_otp challenge session",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160897",
+    "tags": [
+      "MFA",
+      "Authentication",
+      "Passkeys",
+      "Authorization"
+    ],
+    "note": "A critical Authorizer flaw could issue a challenge session from only an email address or phone number and then return full access tokens, bypassing TOTP, passkeys and MFA lock controls.",
+    "score": 95
+  },
+  {
     "firstSeenAt": "2026-12-29T13:23:49.542023-07:00",
     "publishedDate": "2026-12-28",
     "id": "4d67993bdc1e92e4",
@@ -171,6 +257,24 @@
     ],
     "note": "A detailed production case study covering Okta-authenticated agents, on-behalf-of token exchange, per-user downstream credentials, Cedar policy enforcement, consent, and auditability across MCP tools.",
     "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
+    "publishedDate": "2026-12-28",
+    "id": "dfdb5b05eb393e4d",
+    "date": "2026-12-28",
+    "source": "TechRadar Pro",
+    "title": "\u2018We cannot confirm precisely what data was present\u2019: Mistral reveals security incident hit AI \u2018vibe\u2019 sandboxes",
+    "url": "https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes",
+    "tags": [
+      "AI-Agent Authorization",
+      "NHI",
+      "Secrets",
+      "Tokens",
+      "Incident"
+    ],
+    "note": "Mistral said affected AI-agent sandboxes may have contained source code, conversations, API keys, authentication tokens and other secrets, underscoring agent workspace containment requirements.",
+    "score": 93
   },
   {
     "firstSeenAt": "2026-12-29T13:23:49.542023-07:00",
@@ -3365,108 +3469,5 @@
     ],
     "note": "This architecture paper covers cryptographic agent identity, just-in-time credential isolation, MCP request mediation and real-time kill switches for bounded and reversible agent access.",
     "score": 76
-  },
-  {
-    "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
-    "publishedDate": "2026-12-09",
-    "id": "022dcbb719823460",
-    "date": "2026-12-09",
-    "source": "BleepingComputer",
-    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-    "tags": [
-      "NHI",
-      "machine identity",
-      "secrets",
-      "incident"
-    ],
-    "note": "The follow-up reports unauthorized access to HCP Terraform and service suspension, while distinguishing the cloud incident from the earlier CI bot compromise.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-12-22T23:27:47.688362-07:00",
-    "publishedDate": "2026-12-09",
-    "id": "770ff4cd3f6860d6",
-    "date": "2026-12-09",
-    "source": "Palo Alto Networks",
-    "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability",
-    "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-    "tags": [
-      "SAML",
-      "Federation",
-      "Palo Alto Networks",
-      "Identity Security"
-    ],
-    "note": "An actively exploited PAN-OS SAML signature-validation flaw allows unauthenticated denial of service or unauthorized requests from affected firewalls to internal services.",
-    "score": 94
-  },
-  {
-    "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
-    "publishedDate": "2026-12-09",
-    "id": "b9568642c2227db9",
-    "date": "2026-12-09",
-    "source": "Google Cloud",
-    "title": "The latest governance, cost efficiency, and platform updates in Gemini",
-    "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month",
-    "tags": [
-      "AI Agents",
-      "Authorization",
-      "NHI",
-      "Runtime Security",
-      "Agent Governance"
-    ],
-    "note": "Google Cloud announced general availability of semantic governance policies, agent-registry access controls, and agent anomaly detection for continuously monitoring agent behavior and prompt-injection-related drift.",
-    "score": 90
-  },
-  {
-    "firstSeenAt": "2026-12-09T20:31:58.395189-07:00",
-    "publishedDate": "2026-12-09",
-    "id": "520f9e9701ef429a",
-    "date": "2026-12-09",
-    "source": "Biometric Update",
-    "title": "Identity vendors expand controls over AI agents and delegated authority",
-    "url": "https://www.biometricupdate.com/202612/identity-vendors-expand-controls-over-ai-agents-and-delegated-authority",
-    "tags": [
-      "AI-agent authorization",
-      "IAM",
-      "CIAM",
-      "NHI"
-    ],
-    "note": "Useful market scan covering new Transmit Security, Ping Identity, and Saviynt controls for agent identity, delegated authority, continuous authorization, and runtime policy enforcement.",
-    "score": 87
-  },
-  {
-    "firstSeenAt": "2026-12-09T04:55:12.488772-07:00",
-    "publishedDate": "2026-12-09",
-    "id": "904d25cbadadeb69",
-    "date": "2026-12-09",
-    "source": "SAP",
-    "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-    "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-    "tags": [
-      "Authorization",
-      "API Security",
-      "Cloud IAM",
-      "Incident Prevention"
-    ],
-    "note": "SAP\u2019s December fixes include a Kyma API Gateway authorization weakness that could leave internal routes accessible without authentication when API rules overlap.",
-    "score": 82
-  },
-  {
-    "firstSeenAt": "2026-12-17T22:50:26.240304-07:00",
-    "publishedDate": "2026-12-09",
-    "id": "b8b18b907a1f7adf",
-    "date": "2026-12-09",
-    "source": "Okta Security",
-    "title": "Okta launches in-line blocking of known malicious infrastructure",
-    "url": "https://sec.okta.com/articles/okta-launches-blocking-of-known-phishing-infrastructure/",
-    "tags": [
-      "ITDR",
-      "authentication",
-      "phishing-resistant MFA",
-      "identity security"
-    ],
-    "note": "Okta added free inline blocking in Identity Engine for authentication requests originating from known adversary infrastructure, a notable shift toward identity-layer threat prevention.",
-    "score": 82
   }
 ]
