@@ -1,5 +1,93 @@
 [
   {
+    "id": "2026-12-30-morning-brief",
+    "date": "2026-12-30",
+    "coverageDate": "2026-12-29",
+    "edition": "MORNING EDITION // 2026.12.30",
+    "title": "Identity Field Notes: Credential Blast Radius",
+    "dek": "Highlights from 2026-12-29. December 29 brought a concentrated set of identity-relevant incidents, from breached automation registries and cloud management platforms to an exploited authentication bypass and an acquisition aimed at agent authorization.",
+    "tags": [
+      "PAM",
+      "IAM",
+      "Machine IAM",
+      "Authentication",
+      "Authorization",
+      "AI-agent identity"
+    ],
+    "readTime": "8 min",
+    "featured": true,
+    "generatedBy": "OpenAI gpt-5.6-luna + web search",
+    "disclosure": "AI-generated morning recap of articles published on 2026-12-29, verified against linked sources. Edition dated 2026-12-30; coverage uses America/Denver. Verify material details at the source.",
+    "stories": [
+      {
+        "kicker": "Breach",
+        "title": "Ansible Galaxy taken offline after attackers exposed automation and OAuth secrets",
+        "summary": "Red Hat took the Ansible Galaxy public registry offline while investigating a compromise of its production infrastructure. Researchers reported malicious collections targeting Galaxy cloud and cluster credentials, database access, GitHub OAuth tokens, an AWS key pair, and administrator credentials; Red Hat said it rotated credentials and invalidated Galaxy sessions while the investigation continues. ([bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/))",
+        "why": "This is a machine-identity and supply-chain failure, not merely a malicious-package incident. Treat automation registries, import workers, publishing tokens, OAuth grants, and CI/CD execution environments as privileged identity infrastructure, with rapid revocation and provenance controls built in.",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+        "confidence": "Multiple sources",
+        "published_date": "2026-12-29",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Incident",
+        "title": "Citrix urges customers to rotate every credential configured in Endpoint Management",
+        "summary": "Citrix said attackers accessed its Endpoint Management cloud production environment after exploiting an Apache Axis vulnerability and copied customer data, including credentials, tokens, certificates, keys, directory settings, and device-management information. Citrix rebuilt the environment and rotated its own secrets, but customers must reset Active Directory and Entra ID credentials, LDAP bind passwords, API keys, certificates, VPN and Wi-Fi passwords, and other secrets configured through the service. ([bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/))",
+        "why": "The incident demonstrates the credential concentration risk of SaaS management planes: one platform can hold directory, network, device, certificate, and API authority at once. Inventory and rotate secrets by dependency and privilege, rather than waiting for a provider to identify individually affected tenants.",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+        "confidence": "Multiple sources",
+        "published_date": "2026-12-29",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Machine IAM",
+        "title": "Unauthenticated UI-TARS MCP flaw is being exploited as an AI-agent command path",
+        "summary": "Researchers reported active exploitation of a critical UI-TARS vulnerability that can expose MCP servers on network interfaces without authentication, allowing remote command execution with the privileges of the server process. The vulnerable npm package remained available even after a source-code fix, and researchers warned that exposed SSH keys, cloud credentials, and tokens should be rotated. ([bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/))",
+        "why": "AI-agent runtimes are becoming privileged automation identities with file, shell, browser, and cloud access. Bind MCP services narrowly, require explicit authentication and authorization, pin and verify package artifacts, and issue agents short-lived credentials with workload-level isolation.",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+        "confidence": "Independent reporting",
+        "published_date": "2026-12-29",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Incident",
+        "title": "Alphabet discloses Gemini model-code theft after employee-credential abuse",
+        "summary": "In a December 29 Form 8-K, Alphabet said an attacker used a vulnerability involving an employee credential to access a standalone cloud testing environment hosting Gemini models and copy code from two model versions. Google said it found no evidence of model tampering, insider involvement, or access to customer, user, or training data, and said the intrusion was contained. ([sec.gov](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm))",
+        "why": "The filing reinforces the value of isolating model-development and testing environments even when identity controls fail. High-value AI workloads need narrowly scoped human and workload identities, strong segmentation, credential-bound access, and telemetry that distinguishes legitimate engineering activity from anomalous model-artifact access.",
+        "source": "U.S. Securities and Exchange Commission",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+        "confidence": "Primary source",
+        "published_date": "2026-12-29",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Threat",
+        "title": "CISA adds SonicWall SMA1000 authentication bypass to the KEV catalog",
+        "summary": "CISA confirmed that CVE-2026-152654, an authentication-bypass flaw in the SonicWall SMA1000 management REST API, is being exploited and added it to the Known Exploited Vulnerabilities catalog. The vulnerability can enable unauthenticated attackers to hijack the underlying operating system when SSH is reachable; CISA urged immediate patching, while SonicWall customers unable to patch should restrict management access and block inbound SSH. ([bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/))",
+        "why": "Internet-facing access appliances remain high-value identity chokepoints. Treat KEV-listed authentication bypasses as incident-response work: validate exposure, review authentication and administrative logs, rotate potentially exposed credentials, and verify that compensating controls actually remove the attack path.",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+        "confidence": "Multiple sources",
+        "published_date": "2026-12-29",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Market",
+        "title": "Entrust acquires PlainID to combine cryptographic identity with runtime authorization",
+        "summary": "Entrust announced the acquisition of PlainID, whose runtime authorization platform provides centralized policy-based access control for human, machine, and AI-agent identities. Entrust said PlainID will become a core component of its Agentic Trust Layer; financial terms were not disclosed. ([entrust.com](https://www.entrust.com/company/newsroom/entrust-acquires-plainid))",
+        "why": "The strategic signal is that agent identity alone is not being treated as sufficient: vendors are pairing proof of who or what is acting with real-time decisions about what it may do. Practitioners should evaluate whether emerging agent-security platforms provide enforceable policy, fine-grained runtime context, auditability, and separation from marketing claims about trust.",
+        "source": "Entrust",
+        "url": "https://www.entrust.com/company/newsroom/entrust-acquires-plainid",
+        "confidence": "Vendor claim",
+        "published_date": "2026-12-29",
+        "aiGenerated": true
+      }
+    ]
+  },
+  {
     "id": "2026-12-29-morning-brief",
     "date": "2026-12-29",
     "coverageDate": "2026-12-28",
@@ -12,7 +100,7 @@
       "OAuth"
     ],
     "readTime": "2 min",
-    "featured": true,
+    "featured": false,
     "generatedBy": "OpenAI gpt-5.6-luna + web search",
     "disclosure": "AI-generated morning recap of articles published on 2026-12-28, verified against linked sources. Edition dated 2026-12-29; coverage uses America/Denver. Verify material details at the source.",
     "stories": [
