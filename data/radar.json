@@ -1,20 +1,55 @@
 [
   {
+    "firstSeenAt": "2026-12-31T00:11:36.432935-07:00",
+    "publishedDate": "2026-12-30",
+    "id": "5a0d4f04878480ca",
+    "date": "2026-12-30",
+    "source": "Microsoft Security Blog",
+    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+    "tags": [
+      "Entra",
+      "ITDR",
+      "OAuth",
+      "NHI",
+      "AI-agent authorization"
+    ],
+    "note": "Microsoft details Storm-3429 activity using compromised Ivanti ITSM integration credentials to enumerate Entra tenants, search mailboxes, and add application credentials for persistence, with concrete hunting guidance.",
+    "score": 99
+  },
+  {
     "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
     "publishedDate": "2026-12-30",
     "id": "27f49003ddfe24d7",
     "date": "2026-12-30",
-    "source": "BleepingComputer",
+    "source": "Apache Software Foundation via BleepingComputer",
     "title": "Apache Software Foundation discloses breach, resets credentials",
     "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
     "tags": [
       "IAM",
       "PAM",
-      "Secrets",
+      "Exposed secrets",
       "Incident"
     ],
-    "note": "Attackers reached ASF infrastructure through an exposed Apache Syncope IAM demo with administrator credentials, then accessed internal systems, backups and stored credentials.",
-    "score": 96
+    "note": "Attackers used administrator credentials exposed by a public Apache Syncope IAM demo to reach ASF internal systems, backups, and stored credentials.",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-31T00:11:36.432935-07:00",
+    "publishedDate": "2026-12-30",
+    "id": "760469d730020dca",
+    "date": "2026-12-30",
+    "source": "Zoho",
+    "title": "Security incident involving some customers\u2019 information: application data and logins unaffected",
+    "url": "https://www.zoho.com/blog/general/security-notice.html",
+    "tags": [
+      "IAM",
+      "Compromised credentials",
+      "Social engineering",
+      "Incident"
+    ],
+    "note": "Zoho reports that two employees\u2019 work accounts were compromised through social engineering and one was used to copy customer-record data, while application passwords, tokens, and customer data remained unaffected.",
+    "score": 85
   },
   {
     "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
@@ -57,18 +92,18 @@
     "publishedDate": "2026-12-29",
     "id": "524da6f3b0aaf58d",
     "date": "2026-12-29",
-    "source": "BleepingComputer",
-    "title": "Citrix discloses breach, urges customers to rotate API keys, access tokens",
+    "source": "Citrix via BleepingComputer",
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
     "tags": [
-      "PAM",
-      "Secrets",
-      "Entra ID",
-      "Credential exposure",
-      "Cloud security"
+      "NHI",
+      "Secrets management",
+      "API tokens",
+      "Entra",
+      "Incident"
     ],
-    "note": "Citrix says its Endpoint Management cloud breach exposed service credentials and customer secrets, including Active Directory, Entra ID, VPN, Wi-Fi, API-key, and certificate material.",
-    "score": 96
+    "note": "A Citrix Endpoint Management cloud breach exposed configured credentials, tokens, certificates, and keys, prompting customers to rotate API keys, access tokens, certificates, and provisioned AD/Entra credentials.",
+    "score": 97
   },
   {
     "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
@@ -85,6 +120,24 @@
       "Incident"
     ],
     "note": "Citrix Endpoint Management data potentially included customer credentials, tokens, certificates, keys and directory settings, requiring broad downstream rotation and investigation.",
+    "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-31T00:11:36.432935-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "d785d688c4122173",
+    "date": "2026-12-29",
+    "source": "Google Cloud Documentation",
+    "title": "Identity delegation architecture",
+    "url": "https://docs.cloud.google.com/iam/docs/identity-delegation-architecture",
+    "tags": [
+      "Google Cloud",
+      "AI-agent authorization",
+      "OAuth",
+      "Least privilege",
+      "ITDR"
+    ],
+    "note": "The architecture separates user, agent, and delegated identities and describes policy enforcement, token handling, dual attribution, and auditability across agent trust boundaries.",
     "score": 96
   },
   {
@@ -120,6 +173,24 @@
     ],
     "note": "Actively exploited unauthenticated MCP-server RCE in UI-TARS shows how agent tooling can become a direct path to shell access, files, SSH keys and cloud credentials.",
     "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-31T00:11:36.432935-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "b573a51c8143b374",
+    "date": "2026-12-29",
+    "source": "Google Cloud Documentation",
+    "title": "Authenticate to external services using an agent's own identity",
+    "url": "https://docs.cloud.google.com/iam/docs/auth-agent-own-identity-external?hl=en",
+    "tags": [
+      "Google Cloud",
+      "NHI",
+      "Machine identity",
+      "AI-agent authorization",
+      "OIDC"
+    ],
+    "note": "Google documents an agent-identity model using SPIFFE-backed identities and OIDC tokens so agents can authenticate externally without embedding cloud credentials in the workload.",
+    "score": 93
   },
   {
     "firstSeenAt": "2026-12-29T00:36:55.046232-07:00",
@@ -281,17 +352,17 @@
     "publishedDate": "2026-12-28",
     "id": "9f189192657b580a",
     "date": "2026-12-28",
-    "source": "BleepingComputer",
+    "source": "Mistral AI via BleepingComputer",
     "title": "Mistral AI discloses breach, asks users to rotate credentials",
     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
     "tags": [
       "NHI",
-      "Secrets",
-      "OAuth",
-      "AI-agent security"
+      "Secrets management",
+      "AI security",
+      "Incident"
     ],
-    "note": "Mistral says attackers accessed a limited set of Vibe sandboxes that could contain source code, GitHub repositories, session content, API keys, authentication tokens, and other secrets.",
-    "score": 92
+    "note": "Mistral says attackers accessed a limited set of Vibe sandboxes that may have contained source code, files, session history, and customer secrets, and advises users to revoke or rotate credentials.",
+    "score": 91
   },
   {
     "firstSeenAt": "2026-12-28T15:54:52.202017-07:00",
@@ -1065,12 +1136,13 @@
     "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US",
     "tags": [
       "IAM",
-      "Secrets",
-      "Microsoft Entra",
-      "Incident",
-      "NHI"
+      "Entra",
+      "OAuth",
+      "Service accounts",
+      "AI-agent authorization",
+      "Incident"
     ],
-    "note": "Ivanti\u2019s primary disclosure says attackers abused legitimate functionality, harvested integration credentials and used them against a limited number of customer environments.",
+    "note": "Ivanti\u2019s advisory says customer-shared integration credentials were compromised and used against customer environments, including identity, email, workflow, API, and agent integrations; the page was updated through December 29.",
     "score": 99
   },
   {
@@ -3403,71 +3475,5 @@
     ],
     "note": "The analysis examines active exploitation of CVE-2026-147577, including rogue Super_User creation and administrative access through an authentication bypass in FortiManager and FortiAnalyzer.",
     "score": 92
-  },
-  {
-    "firstSeenAt": "2026-12-10T16:25:59.918424-07:00",
-    "publishedDate": "2026-12-10",
-    "id": "685b9fe2904660a8",
-    "date": "2026-12-10",
-    "source": "SiliconANGLE",
-    "title": "Exclusive: Speakeasy introduces 'Okta for agents' to manage identities",
-    "url": "https://siliconangle.com/2026/12/10/exclusive-speakeasy-introduces-okta-for-agents/",
-    "tags": [
-      "AI-agent authorization",
-      "NHI",
-      "IAM"
-    ],
-    "note": "A newly launched agent-identity module links agents to accountable owners, issues short-lived credentials, and makes authorization decisions per tool call.",
-    "score": 86
-  },
-  {
-    "firstSeenAt": "2026-12-29T00:36:55.046232-07:00",
-    "publishedDate": "2026-12-10",
-    "id": "66c08c0631ff5234",
-    "date": "2026-12-10",
-    "source": "HOL",
-    "title": "OAuth 2.1: What the Consolidated Draft Changes",
-    "url": "https://hol.org/blog/oauth-2-1",
-    "tags": [
-      "OAuth",
-      "Authorization",
-      "Token Security",
-      "AI Agents"
-    ],
-    "note": "Updated December 29, this practical review covers OAuth 2.1 draft requirements including PKCE, removal of implicit and password grants, exact redirect matching and stricter refresh-token handling relevant to agent authorization.",
-    "score": 84
-  },
-  {
-    "firstSeenAt": "2026-12-11T08:40:26.424378-07:00",
-    "publishedDate": "2026-12-10",
-    "id": "9a00e5c608d29768",
-    "date": "2026-12-10",
-    "source": "FIDO Alliance",
-    "title": "From Seoul to Hong Kong: Passkeys, Trust, and What Comes Next",
-    "url": "https://fidoalliance.org/from-seoul-to-hong-kong-passkeys-trust-and-what-comes-next/",
-    "tags": [
-      "Passkeys",
-      "FIDO"
-    ],
-    "note": "A timely FIDO update on passkey adoption, regulatory recognition and the Alliance\u2019s new phone-number possession verification work, including implications for phishing-resistant authentication strategy.",
-    "score": 82
-  },
-  {
-    "firstSeenAt": "2026-12-28T00:18:39.391110-07:00",
-    "publishedDate": "2026-12-10",
-    "id": "cbd2a7130679c52e",
-    "date": "2026-12-10",
-    "source": "Palo Alto Networks / Idira",
-    "title": "Securing AI Agents with Identity Controls",
-    "url": "https://www.paloaltonetworks.com/resources/whitepapers/securing-ai-agents-with-identity-controls",
-    "tags": [
-      "AI Agents",
-      "NHI",
-      "MCP",
-      "PAM",
-      "Authorization"
-    ],
-    "note": "This architecture paper covers cryptographic agent identity, just-in-time credential isolation, MCP request mediation and real-time kill switches for bounded and reversible agent access.",
-    "score": 76
   }
 ]
