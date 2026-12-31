@@ -1,5 +1,22 @@
 [
   {
+    "firstSeenAt": "2026-12-31T13:08:48.829181-07:00",
+    "publishedDate": "2026-12-31",
+    "id": "f4e48ab6d466988a",
+    "date": "2026-12-31",
+    "source": "The Hacker News",
+    "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "tags": [
+      "IAM",
+      "Incident",
+      "Phishing",
+      "Account takeover"
+    ],
+    "note": "Zoho attributes customer-record theft to social-engineering compromise of two employee accounts, illustrating the continuing risk of workforce identity takeover and excessive internal access.",
+    "score": 88
+  },
+  {
     "firstSeenAt": "2026-12-31T00:11:36.432935-07:00",
     "publishedDate": "2026-12-30",
     "id": "5a0d4f04878480ca",
@@ -8,14 +25,14 @@
     "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
     "tags": [
-      "Entra",
+      "IAM",
       "ITDR",
-      "OAuth",
       "NHI",
+      "OAuth",
       "AI-agent authorization"
     ],
-    "note": "Microsoft details Storm-3429 activity using compromised Ivanti ITSM integration credentials to enumerate Entra tenants, search mailboxes, and add application credentials for persistence, with concrete hunting guidance.",
-    "score": 99
+    "note": "Microsoft details Storm-3429 abuse of Ivanti-stored Entra application credentials, including app-only sign-ins, Graph reconnaissance, mailbox searches, credential persistence and Azure secret access.",
+    "score": 100
   },
   {
     "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
@@ -32,6 +49,23 @@
       "Incident"
     ],
     "note": "Attackers used administrator credentials exposed by a public Apache Syncope IAM demo to reach ASF internal systems, backups, and stored credentials.",
+    "score": 94
+  },
+  {
+    "firstSeenAt": "2026-12-31T13:08:48.829181-07:00",
+    "publishedDate": "2026-12-30",
+    "id": "00f96adf4335455d",
+    "date": "2026-12-30",
+    "source": "The Hacker News",
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "tags": [
+      "IAM",
+      "PAM",
+      "Secrets",
+      "Incident"
+    ],
+    "note": "A public Apache Syncope identity-management demo exposed administrator access that enabled intrusion into ASF systems, backups and stored credentials.",
     "score": 94
   },
   {
@@ -88,24 +122,6 @@
     "score": 97
   },
   {
-    "firstSeenAt": "2026-12-29T13:23:49.542023-07:00",
-    "publishedDate": "2026-12-29",
-    "id": "524da6f3b0aaf58d",
-    "date": "2026-12-29",
-    "source": "Citrix via BleepingComputer",
-    "title": "Citrix discloses breach, urges customers to rotate credentials",
-    "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-    "tags": [
-      "NHI",
-      "Secrets management",
-      "API tokens",
-      "Entra",
-      "Incident"
-    ],
-    "note": "A Citrix Endpoint Management cloud breach exposed configured credentials, tokens, certificates, and keys, prompting customers to rotate API keys, access tokens, certificates, and provisioned AD/Entra credentials.",
-    "score": 97
-  },
-  {
     "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
     "publishedDate": "2026-12-29",
     "id": "61da39fb5c3ff41e",
@@ -139,6 +155,40 @@
     ],
     "note": "The architecture separates user, agent, and delegated identities and describes policy enforcement, token handling, dual attribution, and auditability across agent trust boundaries.",
     "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-29T00:36:55.046232-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "b6e5344697363d7b",
+    "date": "2026-12-29",
+    "source": "The Hacker News",
+    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens",
+    "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "tags": [
+      "OAuth",
+      "NHI",
+      "Secrets",
+      "Supply chain"
+    ],
+    "note": "The compromise of Ansible Galaxy included malicious collections designed to collect GitHub OAuth tokens and cloud or Kubernetes credentials from the registry environment.",
+    "score": 96
+  },
+  {
+    "firstSeenAt": "2026-12-29T13:23:49.542023-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "524da6f3b0aaf58d",
+    "date": "2026-12-29",
+    "source": "BleepingComputer",
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+    "tags": [
+      "IAM",
+      "Secrets",
+      "Cloud",
+      "Incident"
+    ],
+    "note": "Citrix says its Endpoint Management cloud breach exposed customer credentials, API keys and certificates, requiring rotation of Entra, Active Directory and device-policy secrets.",
+    "score": 95
   },
   {
     "firstSeenAt": "2026-12-29T00:36:55.046232-07:00",
@@ -193,21 +243,21 @@
     "score": 93
   },
   {
-    "firstSeenAt": "2026-12-29T00:36:55.046232-07:00",
+    "firstSeenAt": "2026-12-31T13:08:48.829181-07:00",
     "publishedDate": "2026-12-29",
-    "id": "b6e5344697363d7b",
+    "id": "770d299a9a2a7c88",
     "date": "2026-12-29",
-    "source": "The Hacker News",
-    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens",
-    "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "source": "Cloud Security Alliance",
+    "title": "Mistral Vibe Sandbox Intrusion: When the Coding Agent Holds Your Push Token",
+    "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-mistral-vibe-sandbox-intrusion-20261229-cs/",
     "tags": [
-      "OAuth",
       "NHI",
+      "AI-agent authorization",
       "Secrets",
-      "Supply Chain"
+      "OAuth"
     ],
-    "note": "Ansible Galaxy was compromised with malicious collections that targeted GitHub OAuth tokens, cloud credentials, Kubernetes tokens and registry secrets, making this a useful review of automation-worker trust boundaries and token revocation.",
-    "score": 92
+    "note": "The research note examines how a compromised coding-agent sandbox can expose GitHub tokens and other provider-issued credentials, with implications for agent isolation and token lifecycle controls.",
+    "score": 93
   },
   {
     "firstSeenAt": "2026-12-30T00:08:09.126485-07:00",
@@ -224,6 +274,23 @@
       "AI"
     ],
     "note": "Alphabet\u2019s filing says an attacker exploited a vulnerability involving an employee credential to access a standalone cloud testing environment and copy Gemini model code.",
+    "score": 91
+  },
+  {
+    "firstSeenAt": "2026-12-31T13:08:48.829181-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "11015636934d089e",
+    "date": "2026-12-29",
+    "source": "Google Security Blog",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/?ftag=YHF4eb9d17",
+    "tags": [
+      "IAM",
+      "Cloud",
+      "Secrets",
+      "AI"
+    ],
+    "note": "Google says an attacker exploited a vulnerability involving an employee credential to access a standalone Gemini testing environment and copy model code.",
     "score": 91
   },
   {
@@ -483,6 +550,23 @@
     "score": 91
   },
   {
+    "firstSeenAt": "2026-12-31T13:08:48.829181-07:00",
+    "publishedDate": "2026-12-25",
+    "id": "582944e1f8137854",
+    "date": "2026-12-25",
+    "source": "arXiv",
+    "title": "From Permission Grants to Agent Delegation: How Users Understand and Manage AI Agent Authorization",
+    "url": "https://arxiv.org/abs/2612.42034",
+    "tags": [
+      "AI-agent authorization",
+      "IAM",
+      "OAuth",
+      "Authorization"
+    ],
+    "note": "This study finds that current agent permission designs often bundle capabilities, obscure revocation and fail to distinguish setup permissions from approval of individual actions.",
+    "score": 90
+  },
+  {
     "firstSeenAt": "2026-12-26T15:20:33.862094-07:00",
     "publishedDate": "2026-12-25",
     "id": "2aec72b092d5689e",
@@ -526,12 +610,12 @@
     "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
     "tags": [
       "IAM",
-      "PAM",
-      "Authentication bypass",
-      "Privilege escalation"
+      "Authentication",
+      "Authorization",
+      "Vulnerability"
     ],
-    "note": "An unauthenticated Unicode case-handling flaw can overwrite a Global Owner password and yield full Ops Manager administrative control when self-registration is enabled.",
-    "score": 98
+    "note": "An unauthenticated Ops Manager flaw can reset another local user\u2019s password, including the Global Owner, when self-registration is enabled by default.",
+    "score": 94
   },
   {
     "firstSeenAt": "2026-12-26T23:24:45.236850-07:00",
@@ -2439,6 +2523,23 @@
     "score": 88
   },
   {
+    "firstSeenAt": "2026-12-16T14:20:57.271187-07:00",
+    "publishedDate": "2026-12-17",
+    "id": "cdca6edb8e58a9c3",
+    "date": "2026-12-17",
+    "source": "arXiv",
+    "title": "AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents",
+    "url": "https://arxiv.org/abs/2612.19981",
+    "tags": [
+      "AI-agent authorization",
+      "OAuth",
+      "NHI",
+      "Delegation"
+    ],
+    "note": "The paper proposes short-lived, fine-grained mandate tokens for agents using OAuth Rich Authorization Requests, JWTs and DPoP to bind delegated authority to verifiable user intent.",
+    "score": 87
+  },
+  {
     "firstSeenAt": "2026-12-20T14:53:10.218831-07:00",
     "publishedDate": "2026-12-16",
     "id": "dfdd22e584bcb5c4",
@@ -3184,24 +3285,6 @@
     "score": 68
   },
   {
-    "firstSeenAt": "2026-12-16T14:20:57.271187-07:00",
-    "publishedDate": "2026-12-12",
-    "id": "cdca6edb8e58a9c3",
-    "date": "2026-12-12",
-    "source": "arXiv",
-    "title": "AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents",
-    "url": "https://arxiv.org/abs/2612.19981",
-    "tags": [
-      "AI Agents",
-      "Authorization",
-      "OAuth",
-      "NHI",
-      "DPoP"
-    ],
-    "note": "The paper proposes short-lived, scope-bound agent tokens with human-approved mandates, Rich Authorization Requests, JWTs, DPoP, and formally analyzed delegation controls.",
-    "score": 91
-  },
-  {
     "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
     "publishedDate": "2026-12-12",
     "id": "7addf3f340350ef7",
@@ -3388,92 +3471,5 @@
     ],
     "note": "The primary disclosure says an exposed internal login-service credential was used to collect account data at scale, followed by credential replacement and service hardening.",
     "score": 88
-  },
-  {
-    "firstSeenAt": "2026-12-12T21:50:29.674220-07:00",
-    "publishedDate": "2026-12-11",
-    "id": "786cc413259c8f74",
-    "date": "2026-12-11",
-    "source": "Google Cloud",
-    "title": "Practical steps to harden your cloud against machine-speed account takeover",
-    "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover",
-    "tags": [
-      "ITDR",
-      "Cloud IAM",
-      "Account Takeover",
-      "AI Agents"
-    ],
-    "note": "Google Cloud distills incident-response lessons into controls for compromised cloud credentials, API keys, workload identities, self-hosted AI gateways, and rapid privilege escalation.",
-    "score": 87
-  },
-  {
-    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
-    "publishedDate": "2026-12-11",
-    "id": "5a3021841294ec72",
-    "date": "2026-12-11",
-    "source": "Google Cloud",
-    "title": "Practical steps to harden your cloud against machine-speed account takeover",
-    "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover?hl=en",
-    "tags": [
-      "ITDR",
-      "Cloud IAM",
-      "NHI",
-      "Secrets",
-      "Account takeover"
-    ],
-    "note": "Google Cloud\u2019s latest hardening guidance focuses on long-lived third-party credentials, overprivileged keys, development leaks, secret-store compromise and agentic attack paths.",
-    "score": 87
-  },
-  {
-    "firstSeenAt": "2026-12-17T06:41:27.834914-07:00",
-    "publishedDate": "2026-12-11",
-    "id": "68361b010a51d4ae",
-    "date": "2026-12-11",
-    "source": "IETF",
-    "title": "The OAuth 2.1 Authorization Framework",
-    "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/",
-    "tags": [
-      "OAuth",
-      "Authentication",
-      "Token security",
-      "Standards"
-    ],
-    "note": "The latest OAuth 2.1 working-group draft is a useful standards checkpoint for teams reviewing current authorization-code, PKCE, redirect and token-handling baselines.",
-    "score": 82
-  },
-  {
-    "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
-    "publishedDate": "2026-12-10",
-    "id": "55d125d93b23d25c",
-    "date": "2026-12-10",
-    "source": "GitHub Security",
-    "title": "Update on the May 2026 GitHub security incident",
-    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-    "tags": [
-      "OAuth",
-      "Token Security",
-      "NHI",
-      "Secrets",
-      "Supply Chain"
-    ],
-    "note": "GitHub\u2019s final review documents theft of a GitHub CLI OAuth token through a malicious VS Code extension, subsequent workflow abuse, bot-token compromise and access to roughly 4,300 private repositories.",
-    "score": 97
-  },
-  {
-    "firstSeenAt": "2026-12-14T07:49:15.626263-07:00",
-    "publishedDate": "2026-12-10",
-    "id": "4b0608fe1dc72707",
-    "date": "2026-12-10",
-    "source": "Kudelski Security Research Center",
-    "title": "Fortinet FortiManager and FortiAnalyzer - Unauthenticated Code Execution",
-    "url": "https://kudelskisecurity.com/research/fortinet-fortimanager-and-fortianalyzer---unauthenticated-code-execution",
-    "tags": [
-      "PAM",
-      "Authentication Bypass",
-      "ITDR",
-      "Incident"
-    ],
-    "note": "The analysis examines active exploitation of CVE-2026-147577, including rogue Super_User creation and administrative access through an authentication bypass in FortiManager and FortiAnalyzer.",
-    "score": 92
   }
 ]
