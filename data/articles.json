@@ -1,5 +1,59 @@
 [
   {
+    "id": "2026-12-31-morning-brief",
+    "date": "2026-12-31",
+    "coverageDate": "2026-12-30",
+    "edition": "MORNING EDITION // 2026.12.31",
+    "title": "Identity Recap: Application Credentials Become the Battleground",
+    "dek": "Highlights from 2026-12-30. Yesterday\u2019s identity news centered on compromised application identities, exposed IAM administration paths, and employee-account social engineering.",
+    "tags": [
+      "IAM",
+      "PAM",
+      "Machine IAM",
+      "Identity Threats",
+      "AI-Agent Identity"
+    ],
+    "readTime": "6 min",
+    "featured": true,
+    "generatedBy": "OpenAI gpt-5.6-luna + web search",
+    "disclosure": "AI-generated morning recap of articles published on 2026-12-30, verified against linked sources. Edition dated 2026-12-31; coverage uses America/Denver. Verify material details at the source.",
+    "stories": [
+      {
+        "kicker": "Threat",
+        "title": "Microsoft details Storm-3429 abuse of Ivanti ITSM application identities",
+        "summary": "Microsoft reported that Storm-3429 used credentials stored in Ivanti ITSM to sign in to customer Microsoft Entra tenants as trusted integrations. The activity included Graph reconnaissance, mailbox searches for credentials, and adding client secrets or certificates to other applications for persistence; Microsoft says it assesses the activity was automated with an agentic offensive framework.",
+        "why": "Treat third-party integrations as privileged workload identities, not ordinary service accounts. Containment requires auditing application sign-ins, Graph activity, consent, ownership, and newly added credentials across the tenant\u2014not merely rotating the original integration secret.",
+        "source": "Microsoft Security Blog",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+        "confidence": "Primary source",
+        "published_date": "2026-12-30",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Breach",
+        "title": "Apache breach traced to a public Syncope IAM demo",
+        "summary": "The Apache Software Foundation disclosed unauthorized access to parts of its internal infrastructure and backups after attackers reached a publicly accessible Apache Syncope demonstration instance containing administrator credentials for testing. ASF replaced potentially exposed credentials and took the demo offline; it said it has not found evidence that Apache project source code or releases were exposed.",
+        "why": "Demo environments with live administrative access are production-grade identity risks, especially when they can reach internal systems or backups. Remove default or test credentials, isolate demonstrations, and review connector permissions and bundle inventories after patching Syncope.",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+        "confidence": "Independent reporting",
+        "published_date": "2026-12-30",
+        "aiGenerated": true
+      },
+      {
+        "kicker": "Incident",
+        "title": "Zoho says social engineering compromised two employee accounts",
+        "summary": "Zoho said two U.S.-based employees were tricked into disclosing their Zoho credentials, allowing an attacker to copy internal customer-interaction records such as contact details, subscription information, and sales or support history. Zoho said customer application data, application passwords and tokens, payment-card data, and bank-account data were not affected, while its investigation continues.",
+        "why": "The incident shows why employee-account compromise can expose high-value identity-adjacent data even without access to customer application tenants. Strong phishing-resistant authentication, conditional access, session controls, and least-privilege separation between CRM records and customer workloads remain central controls.",
+        "source": "Zoho",
+        "url": "https://www.zoho.com/blog/general/security-notice.html",
+        "confidence": "Primary source",
+        "published_date": "2026-12-30",
+        "aiGenerated": true
+      }
+    ]
+  },
+  {
     "id": "2026-12-30-morning-brief",
     "date": "2026-12-30",
     "coverageDate": "2026-12-29",
@@ -15,7 +69,7 @@
       "AI-agent identity"
     ],
     "readTime": "8 min",
-    "featured": true,
+    "featured": false,
     "generatedBy": "OpenAI gpt-5.6-luna + web search",
     "disclosure": "AI-generated morning recap of articles published on 2026-12-29, verified against linked sources. Edition dated 2026-12-30; coverage uses America/Denver. Verify material details at the source.",
     "stories": [
