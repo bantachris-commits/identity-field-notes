@@ -1,5 +1,35 @@
 [
   {
+    "id": "2027-01-01-morning-brief",
+    "date": "2027-01-01",
+    "coverageDate": "2026-12-31",
+    "edition": "MORNING EDITION // 2027.01.01",
+    "title": "Identity Recap: Zoho Customer Records Exfiltrated",
+    "dek": "Highlights from 2026-12-31. Two employee account compromises gave an attacker access to Zoho customer records, underscoring the risk of social engineering, excessive access, and payment-fraud follow-on attacks.",
+    "tags": [
+      "IAM",
+      "ITDR",
+      "Compromised credentials"
+    ],
+    "readTime": "3 min",
+    "featured": true,
+    "generatedBy": "OpenAI gpt-5.6-luna + web search",
+    "disclosure": "AI-generated morning recap of articles published on 2026-12-31, verified against linked sources. Edition dated 2027-01-01; coverage uses America/Denver. Verify material details at the source.",
+    "stories": [
+      {
+        "kicker": "Breach",
+        "title": "Zoho Customer Data Exfiltrated After Two Employee Accounts Were Compromised",
+        "summary": "Zoho said two U.S.-based, customer-facing employees were tricked into disclosing their work credentials, after which an attacker accessed and copied internal customer records. Potentially exposed information includes contact details, company information, subscription and invoice data, contracts, payments, renewals, and sales or support interactions; Zoho said customer application data, application credentials, payment-card numbers, and bank-account numbers were not affected.",
+        "why": "The incident shows how a workforce identity compromise can become a customer-facing fraud-enablement event even when production application data remains segmented. Practitioners should review phishing-resistant authentication, conditional access, session revocation, role scoping, monitoring of bulk data access, and controls requiring independent verification for payment changes.",
+        "source": "SecurityWeek",
+        "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+        "confidence": "Multiple sources",
+        "published_date": "2026-12-31",
+        "aiGenerated": true
+      }
+    ]
+  },
+  {
     "id": "2026-12-31-morning-brief",
     "date": "2026-12-31",
     "coverageDate": "2026-12-30",
@@ -14,7 +44,7 @@
       "AI-Agent Identity"
     ],
     "readTime": "6 min",
-    "featured": true,
+    "featured": false,
     "generatedBy": "OpenAI gpt-5.6-luna + web search",
     "disclosure": "AI-generated morning recap of articles published on 2026-12-30, verified against linked sources. Edition dated 2026-12-31; coverage uses America/Denver. Verify material details at the source.",
     "stories": [
