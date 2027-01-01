@@ -1,5 +1,23 @@
 [
   {
+    "firstSeenAt": "2027-01-01T13:23:38.708077-07:00",
+    "publishedDate": "2026-12-31",
+    "id": "6ff687976b541346",
+    "date": "2026-12-31",
+    "source": "IETF",
+    "title": "Interoperability Profile for Cross-Runtime Agentic Delegation and Execution Provenance",
+    "url": "https://datatracker.ietf.org/doc/draft-ezell-wimse-delegation-interop-profile/03/",
+    "tags": [
+      "AI Agents",
+      "NHI",
+      "OAuth",
+      "Authorization",
+      "WIMSE"
+    ],
+    "note": "A new WIMSE-oriented draft proposes deterministic controls for delegated agent chains, scope attenuation, proof-of-possession, replay handling, revocation freshness, fail-closed enforcement, and audit correlation.",
+    "score": 96
+  },
+  {
     "firstSeenAt": "2027-01-01T00:32:31.935309-07:00",
     "publishedDate": "2026-12-31",
     "id": "e539d5c89f970747",
@@ -9,11 +27,12 @@
     "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
     "tags": [
       "IAM",
-      "ITDR",
-      "Compromised credentials"
+      "Identity Security",
+      "Incident Response",
+      "Compromised Credentials"
     ],
-    "note": "Two customer-facing employees surrendered work credentials to an attacker who used the accounts to access and copy customer records, making this a useful social-engineering and account-containment case study.",
-    "score": 91
+    "note": "Two employee work accounts were compromised through social engineering and used to access customer records, making this a useful case study in credential theft, account monitoring, and access segmentation.",
+    "score": 90
   },
   {
     "firstSeenAt": "2026-12-31T13:08:48.829181-07:00",
@@ -33,6 +52,41 @@
     "score": 88
   },
   {
+    "firstSeenAt": "2027-01-01T13:23:38.708077-07:00",
+    "publishedDate": "2026-12-31",
+    "id": "278b500f7ddd10f9",
+    "date": "2026-12-31",
+    "source": "BleepingComputer",
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "tags": [
+      "SSO",
+      "IAM",
+      "Phishing",
+      "Compromised Credentials"
+    ],
+    "note": "The breach is linked to the Inception campaign targeting SSO credentials, with leaked data including employee and customer records and password-reset emails.",
+    "score": 86
+  },
+  {
+    "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
+    "publishedDate": "2026-12-30",
+    "id": "27f49003ddfe24d7",
+    "date": "2026-12-30",
+    "source": "BleepingComputer",
+    "title": "Apache Software Foundation discloses breach, resets credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "tags": [
+      "IAM",
+      "PAM",
+      "Excessive Privilege",
+      "Exposed Secrets",
+      "Incident Response"
+    ],
+    "note": "Attackers reached ASF infrastructure through a publicly accessible Apache Syncope demo with administrator credentials and an exploitable connector, exposing the risks of default test access and privileged management interfaces.",
+    "score": 98
+  },
+  {
     "firstSeenAt": "2026-12-31T00:11:36.432935-07:00",
     "publishedDate": "2026-12-30",
     "id": "5a0d4f04878480ca",
@@ -49,23 +103,6 @@
     ],
     "note": "Microsoft details a Storm-3429 campaign abusing trusted Ivanti application integrations, service-principal credentials, Graph reconnaissance, mailbox searches and newly added application secrets.",
     "score": 97
-  },
-  {
-    "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
-    "publishedDate": "2026-12-30",
-    "id": "27f49003ddfe24d7",
-    "date": "2026-12-30",
-    "source": "Apache Software Foundation via BleepingComputer",
-    "title": "Apache Software Foundation discloses breach, resets credentials",
-    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-    "tags": [
-      "IAM",
-      "PAM",
-      "Exposed secrets",
-      "Incident"
-    ],
-    "note": "Attackers used administrator credentials exposed by a public Apache Syncope IAM demo to reach ASF internal systems, backups, and stored credentials.",
-    "score": 94
   },
   {
     "firstSeenAt": "2026-12-31T13:08:48.829181-07:00",
@@ -243,23 +280,6 @@
     "score": 94
   },
   {
-    "firstSeenAt": "2026-12-30T00:08:09.126485-07:00",
-    "publishedDate": "2026-12-29",
-    "id": "26f6f61eeabcf99f",
-    "date": "2026-12-29",
-    "source": "BleepingComputer",
-    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-    "tags": [
-      "AI-Agent Authorization",
-      "NHI",
-      "MCP",
-      "Secrets"
-    ],
-    "note": "Actively exploited unauthenticated MCP-server RCE in UI-TARS shows how agent tooling can become a direct path to shell access, files, SSH keys and cloud credentials.",
-    "score": 94
-  },
-  {
     "firstSeenAt": "2026-12-31T00:11:36.432935-07:00",
     "publishedDate": "2026-12-29",
     "id": "b573a51c8143b374",
@@ -293,6 +313,41 @@
     ],
     "note": "The research note examines how a compromised coding-agent sandbox can expose GitHub tokens and other provider-issued credentials, with implications for agent isolation and token lifecycle controls.",
     "score": 93
+  },
+  {
+    "firstSeenAt": "2027-01-01T13:23:38.708077-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "4079601c7c4ddd41",
+    "date": "2026-12-29",
+    "source": "Google",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "tags": [
+      "Cloud IAM",
+      "Compromised Credentials",
+      "AI Security",
+      "Incident Response"
+    ],
+    "note": "Google says an attacker exploited a vulnerability involving an employee credential to access a standalone cloud testing environment and exfiltrate code from two Gemini models.",
+    "score": 92
+  },
+  {
+    "firstSeenAt": "2026-12-30T00:08:09.126485-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "26f6f61eeabcf99f",
+    "date": "2026-12-29",
+    "source": "BleepingComputer",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "tags": [
+      "AI Agents",
+      "NHI",
+      "Authorization",
+      "MCP",
+      "ITDR"
+    ],
+    "note": "An actively exploited unauthenticated command-execution flaw in UI-TARS and an unresolved DNS-rebinding issue affecting local MCP servers show how agent runtime exposure can become an authorization and credential-compromise path.",
+    "score": 91
   },
   {
     "firstSeenAt": "2026-12-30T00:08:09.126485-07:00",
@@ -2978,24 +3033,6 @@
     "score": 98
   },
   {
-    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
-    "publishedDate": "2026-12-15",
-    "id": "b5ee0d0d921da30f",
-    "date": "2026-12-15",
-    "source": "BleepingComputer",
-    "title": "Cloud security: Credentials can be rotated, but trust can't",
-    "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-    "tags": [
-      "NHI",
-      "machine identity",
-      "AWS",
-      "OAuth/session/token abuse",
-      "secrets"
-    ],
-    "note": "The HCP Terraform incident is a useful case study in CI compromise, exposed automation credentials and the residual trust risk of cloud roles accepting workload-identity tokens.",
-    "score": 97
-  },
-  {
     "firstSeenAt": "2026-12-23T23:38:26.556937-07:00",
     "publishedDate": "2026-12-15",
     "id": "e0d4affb16b32082",
@@ -3114,6 +3151,24 @@
     ],
     "note": "The updated OAuth draft advances a compact, interoperable mechanism for expressing revocation or status for JWT, SD-JWT, CWT and mdoc-style tokens.",
     "score": 89
+  },
+  {
+    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
+    "publishedDate": "2026-12-15",
+    "id": "b5ee0d0d921da30f",
+    "date": "2026-12-15",
+    "source": "BleepingComputer",
+    "title": "Cloud security: Credentials can be rotated, but trust can't",
+    "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+    "tags": [
+      "Cloud IAM",
+      "Workload Identity",
+      "NHI",
+      "Federation",
+      "ITDR"
+    ],
+    "note": "The analysis uses the HCP Terraform incident to examine federated workload identity trust, cloud role assumptions, token issuance, and why rotating secrets may not revoke excessive third-party authority.",
+    "score": 88
   },
   {
     "firstSeenAt": "2026-12-17T06:41:27.834914-07:00",
@@ -3421,56 +3476,5 @@
     ],
     "note": "The new OAuth 2.1 draft consolidates modern security requirements including PKCE, removal of implicit and password grants, redirect-URI exact matching, and stronger refresh-token protections.",
     "score": 93
-  },
-  {
-    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
-    "publishedDate": "2026-12-11",
-    "id": "da14fd7895190653",
-    "date": "2026-12-11",
-    "source": "Microsoft Security",
-    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-    "tags": [
-      "ITDR",
-      "Secrets",
-      "Authorization Bypass",
-      "AI-Agent Security"
-    ],
-    "note": "Microsoft documents active exploitation, ARTEX-assisted attacks, authentication-bypass risk, machine-key exposure, and post-compromise secret harvesting.",
-    "score": 92
-  },
-  {
-    "firstSeenAt": "2026-12-18T15:22:43.306111-07:00",
-    "publishedDate": "2026-12-11",
-    "id": "bcab415cc2fb2968",
-    "date": "2026-12-11",
-    "source": "IETF OAuth Working Group",
-    "title": "The OAuth 2.1 Authorization Framework",
-    "url": "https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-18",
-    "tags": [
-      "OAuth",
-      "Token Security",
-      "Session Security",
-      "Authorization"
-    ],
-    "note": "The latest OAuth 2.1 draft consolidates modern security guidance, including removal of Implicit Grant, PKCE requirements and recommendations for sender-constrained access tokens such as DPoP.",
-    "score": 92
-  },
-  {
-    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
-    "publishedDate": "2026-12-11",
-    "id": "44c28c21a4785d3d",
-    "date": "2026-12-11",
-    "source": "F5 Labs",
-    "title": "CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions",
-    "url": "https://www.f5.com/labs/security-alerts/cve-2026-80326",
-    "tags": [
-      "IGA",
-      "Ping Identity",
-      "authorization",
-      "privilege escalation"
-    ],
-    "note": "This actively exploited PingIDM flaw lets lower-privileged users bypass field-level access controls through managed-object copying, creating a direct privilege-escalation risk in an identity-governance control plane.",
-    "score": 91
   }
 ]
