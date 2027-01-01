@@ -1,5 +1,21 @@
 [
   {
+    "firstSeenAt": "2027-01-01T00:32:31.935309-07:00",
+    "publishedDate": "2026-12-31",
+    "id": "e539d5c89f970747",
+    "date": "2026-12-31",
+    "source": "SecurityWeek",
+    "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+    "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+    "tags": [
+      "IAM",
+      "ITDR",
+      "Compromised credentials"
+    ],
+    "note": "Two customer-facing employees surrendered work credentials to an attacker who used the accounts to access and copy customer records, making this a useful social-engineering and account-containment case study.",
+    "score": 91
+  },
+  {
     "firstSeenAt": "2026-12-31T13:08:48.829181-07:00",
     "publishedDate": "2026-12-31",
     "id": "f4e48ab6d466988a",
@@ -25,14 +41,14 @@
     "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
     "tags": [
-      "IAM",
+      "Microsoft Entra",
       "ITDR",
-      "NHI",
-      "OAuth",
-      "AI-agent authorization"
+      "Service principals",
+      "AI-agent attacks",
+      "OAuth"
     ],
-    "note": "Microsoft details Storm-3429 abuse of Ivanti-stored Entra application credentials, including app-only sign-ins, Graph reconnaissance, mailbox searches, credential persistence and Azure secret access.",
-    "score": 100
+    "note": "Microsoft details a Storm-3429 campaign abusing trusted Ivanti application integrations, service-principal credentials, Graph reconnaissance, mailbox searches and newly added application secrets.",
+    "score": 97
   },
   {
     "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
@@ -67,6 +83,24 @@
     ],
     "note": "A public Apache Syncope identity-management demo exposed administrator access that enabled intrusion into ASF systems, backups and stored credentials.",
     "score": 94
+  },
+  {
+    "firstSeenAt": "2027-01-01T00:32:31.935309-07:00",
+    "publishedDate": "2026-12-30",
+    "id": "ac44a25a3f5027e5",
+    "date": "2026-12-30",
+    "source": "SecurityWeek",
+    "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+    "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+    "tags": [
+      "CISA",
+      "Authentication bypass",
+      "Authorization",
+      "Service accounts",
+      "Secrets"
+    ],
+    "note": "The roundup includes exploited authentication and authorization weaknesses, including the W3C compromise where attackers found credentials and keys and used them to reach servers, configuration management and source repositories.",
+    "score": 89
   },
   {
     "firstSeenAt": "2026-12-31T00:11:36.432935-07:00",
@@ -122,23 +156,6 @@
     "score": 97
   },
   {
-    "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
-    "publishedDate": "2026-12-29",
-    "id": "61da39fb5c3ff41e",
-    "date": "2026-12-29",
-    "source": "The Record from Recorded Future News",
-    "title": "Citrix says breach exposed customers\u2019 device management credentials",
-    "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
-    "tags": [
-      "PAM",
-      "Secrets",
-      "Service Accounts",
-      "Incident"
-    ],
-    "note": "Citrix Endpoint Management data potentially included customer credentials, tokens, certificates, keys and directory settings, requiring broad downstream rotation and investigation.",
-    "score": 96
-  },
-  {
     "firstSeenAt": "2026-12-31T00:11:36.432935-07:00",
     "publishedDate": "2026-12-29",
     "id": "d785d688c4122173",
@@ -189,6 +206,24 @@
     ],
     "note": "Citrix says its Endpoint Management cloud breach exposed customer credentials, API keys and certificates, requiring rotation of Entra, Active Directory and device-policy secrets.",
     "score": 95
+  },
+  {
+    "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "61da39fb5c3ff41e",
+    "date": "2026-12-29",
+    "source": "The Record from Recorded Future News",
+    "title": "Citrix says breach exposed customers\u2019 device management credentials",
+    "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "Tokens",
+      "Credentials",
+      "Cloud security"
+    ],
+    "note": "A Citrix Endpoint Management cloud breach exposed potentially stored customer credentials, API tokens, certificates and keys, prompting broad rotation and directory-credential resets.",
+    "score": 94
   },
   {
     "firstSeenAt": "2026-12-29T00:36:55.046232-07:00",
@@ -482,6 +517,24 @@
     ],
     "note": "Exaforce reconstructs an intrusion in which guessed platform credentials enabled sandbox code execution, IMDS role-credential theft, AWS secret access and Entra service-principal abuse affecting more than 1,000 mailboxes.",
     "score": 100
+  },
+  {
+    "firstSeenAt": "2027-01-01T00:32:31.935309-07:00",
+    "publishedDate": "2026-12-26",
+    "id": "bb71e29bf10bf752",
+    "date": "2026-12-26",
+    "source": "IETF",
+    "title": "AI Agent Cybersecurity Against Prompt Injection, MCP Tool Poisoning and Unauthorized Actions: Execution-Boundary Authorization, Threat Models and Mitigations",
+    "url": "https://www.ietf.org/ietf-ftp/internet-drafts/draft-das-ai-agent-mcp-threat-defense-00.html",
+    "tags": [
+      "AI-agent authorization",
+      "MCP",
+      "OAuth",
+      "Token security",
+      "Authorization"
+    ],
+    "note": "This Internet-Draft focuses on the gap between authenticating an MCP tool call and authorizing its real-world effect, including audience validation, token passthrough, credential ownership and execution-boundary enforcement.",
+    "score": 93
   },
   {
     "firstSeenAt": "2026-12-28T00:18:39.391110-07:00",
@@ -3419,57 +3472,5 @@
     ],
     "note": "This actively exploited PingIDM flaw lets lower-privileged users bypass field-level access controls through managed-object copying, creating a direct privilege-escalation risk in an identity-governance control plane.",
     "score": 91
-  },
-  {
-    "firstSeenAt": "2026-12-19T22:33:46.844105-07:00",
-    "publishedDate": "2026-12-11",
-    "id": "de34d777117083b5",
-    "date": "2026-12-11",
-    "source": "Canadian Centre for Cyber Security",
-    "title": "Joint guidance on the careful adoption of agentic artificial intelligence services",
-    "url": "https://www.cyber.gc.ca/en/news-events/joint-guidance-careful-adoption-agentic-artificial-intelligence-services",
-    "tags": [
-      "AI-agent authorization",
-      "IAM",
-      "Least privilege",
-      "Human approval",
-      "Government guidance"
-    ],
-    "note": "Five Eyes guidance frames agentic-AI risk around privilege, accountability, lifecycle controls, continuous monitoring and human approval for high-impact actions.",
-    "score": 90
-  },
-  {
-    "firstSeenAt": "2026-12-25T23:32:51.906909-07:00",
-    "publishedDate": "2026-12-11",
-    "id": "dbf244e6e6386707",
-    "date": "2026-12-11",
-    "source": "IETF OAuth Working Group",
-    "title": "The OAuth 2.1 Authorization Framework",
-    "url": "https://www.ietf.org/ietf-ftp/internet-drafts/draft-ietf-oauth-v2-1-18.html",
-    "tags": [
-      "OAuth",
-      "Standards",
-      "Authorization",
-      "Token-security"
-    ],
-    "note": "The latest OAuth 2.1 draft consolidates current OAuth security guidance and clarifies token, authorization-code replay and authentication-boundary considerations relevant to modern IAM designs.",
-    "score": 89
-  },
-  {
-    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
-    "publishedDate": "2026-12-11",
-    "id": "37a9b1b0387cab60",
-    "date": "2026-12-11",
-    "source": "Fenris Creations / EVE Online",
-    "title": "Important EVE Online Security Update \u2013 11 December 2026",
-    "url": "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026",
-    "tags": [
-      "Incident",
-      "Compromised Credentials",
-      "Secrets",
-      "Session Security"
-    ],
-    "note": "The primary disclosure says an exposed internal login-service credential was used to collect account data at scale, followed by credential replacement and service hardening.",
-    "score": 88
   }
 ]
