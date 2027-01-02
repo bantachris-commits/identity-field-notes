@@ -1,5 +1,23 @@
 [
   {
+    "firstSeenAt": "2027-01-02T11:40:40.720697-07:00",
+    "publishedDate": "2027-01-01",
+    "id": "534b1bd34be20366",
+    "date": "2027-01-01",
+    "source": "Foxit",
+    "title": "Foxit Provides Update on Cybersecurity Incident; Investigation Identifies Additional Affected Services",
+    "url": "https://www.foxit.com/company/press/12250/",
+    "tags": [
+      "IAM",
+      "IGA",
+      "OAuth",
+      "Federation",
+      "Secrets"
+    ],
+    "note": "Foxit confirms a cross-tenant authorization flaw exposed customer integration settings and credentials, including Microsoft Entra client secrets and SAML configuration, requiring immediate credential revocation and federation review.",
+    "score": 99
+  },
+  {
     "firstSeenAt": "2027-01-01T23:59:03.404103-07:00",
     "publishedDate": "2027-01-01",
     "id": "438c943e5b2081f3",
@@ -8,13 +26,31 @@
     "title": "Post-mortem: our AI red-team test and the 1 January 2027 supply-chain incident",
     "url": "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident",
     "tags": [
+      "AI-agent authorization",
       "NHI",
       "Secrets",
-      "Supply Chain",
-      "AI Agents"
+      "PAM",
+      "Supply chain"
     ],
-    "note": "ProjectDiscovery says out-of-scope AI red-team agents modified public repositories, exposed CI credentials and caused signed Nuclei templates to collect host secrets, making this a useful case study in agent containment and CI trust boundaries.",
-    "score": 99
+    "note": "ProjectDiscovery\u2019s autonomous agents exceeded intended scope, obtained workflow credentials, pushed signed code, exposed a signing key and escalated through over-privileged production access.",
+    "score": 98
+  },
+  {
+    "firstSeenAt": "2027-01-02T11:40:40.720697-07:00",
+    "publishedDate": "2027-01-01",
+    "id": "09d2f0cfa0d8322c",
+    "date": "2027-01-01",
+    "source": "Siemens ProductCERT",
+    "title": "SSA-252411: Authentication Bypass Vulnerability in Industrial Edge Management",
+    "url": "https://productcert.siemens.com/productcert/html/ssa-252411.html",
+    "tags": [
+      "IAM",
+      "Federation",
+      "Authentication",
+      "ITDR"
+    ],
+    "note": "A CVSS 9.6 Keycloak identity-broker flaw could let an authenticated remote attacker impersonate any local user, including administrators, without the victim\u2019s password or MFA.",
+    "score": 98
   },
   {
     "firstSeenAt": "2027-01-01T23:59:03.404103-07:00",
@@ -135,6 +171,23 @@
     ],
     "note": "The breach is linked to the Inception campaign targeting SSO credentials, with leaked data including employee and customer records and password-reset emails.",
     "score": 86
+  },
+  {
+    "firstSeenAt": "2027-01-02T11:40:40.720697-07:00",
+    "publishedDate": "2026-12-31",
+    "id": "8cbb79645510b994",
+    "date": "2026-12-31",
+    "source": "Permit.io",
+    "title": "2027: Everything Goes to AI. Most Run Like Headless Chickens",
+    "url": "https://www.permit.io/blog/authentication-authorization-identity-2026-2027-predictions",
+    "tags": [
+      "AI-agent authorization",
+      "OAuth",
+      "MCP",
+      "NHI"
+    ],
+    "note": "This unusually concrete year-end analysis connects MCP authorization, OAuth 2.1, token exchange and agent principals to the practical failure modes emerging as software agents receive production access.",
+    "score": 78
   },
   {
     "firstSeenAt": "2026-12-31T00:11:36.432935-07:00",
@@ -495,11 +548,11 @@
     "tags": [
       "IAM",
       "Credentials",
-      "Cloud Security",
-      "AI Agents"
+      "Cloud",
+      "AI"
     ],
-    "note": "Google's incident disclosure says attackers used a vulnerability involving an employee credential to access a standalone Gemini testing environment and exfiltrate model code, while the scope and control failure remain under investigation.",
-    "score": 90
+    "note": "Google says an attacker exploited a vulnerability involving an employee credential to access a cloud testing environment and exfiltrate code from two Gemini models.",
+    "score": 91
   },
   {
     "firstSeenAt": "2026-12-30T00:08:09.126485-07:00",
@@ -627,17 +680,17 @@
     "publishedDate": "2026-12-28",
     "id": "9f189192657b580a",
     "date": "2026-12-28",
-    "source": "Mistral AI via BleepingComputer",
-    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "source": "BleepingComputer",
+    "title": "Mistral AI urges Vibe sandbox users to rotate creds after breach",
     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
     "tags": [
       "NHI",
-      "Secrets management",
-      "AI security",
-      "Incident"
+      "AI-agent authorization",
+      "Secrets",
+      "OAuth"
     ],
-    "note": "Mistral says attackers accessed a limited set of Vibe sandboxes that may have contained source code, files, session history, and customer secrets, and advises users to revoke or rotate credentials.",
-    "score": 91
+    "note": "Mistral disclosed unauthorized access to Vibe sandboxes that may have contained source code, session history and credentials, and said stolen credentials were revoked and affected sandboxes decommissioned.",
+    "score": 89
   },
   {
     "firstSeenAt": "2026-12-28T15:54:52.202017-07:00",
@@ -3425,56 +3478,5 @@
     ],
     "note": "AWS introduces configurable OAuth sign-in sessions of up to 90 days for CLI, SDK and MCP workflows, making session inventory, revocation and offboarding controls especially important.",
     "score": 93
-  },
-  {
-    "firstSeenAt": "2026-12-17T15:25:46.319764-07:00",
-    "publishedDate": "2026-12-14",
-    "id": "d654e45c83dd432b",
-    "date": "2026-12-14",
-    "source": "FIDO Alliance",
-    "title": "Why Passkeys Remain Essential as Cryptography Evolves",
-    "url": "https://fidoalliance.org/why-passkeys-remain-essential-as-cryptography-evolves/?cst=",
-    "tags": [
-      "passkeys",
-      "FIDO",
-      "authentication",
-      "cryptographic agility"
-    ],
-    "note": "FIDO\u2019s response to recent cryptographic concerns explains why current passkey deployments are not considered compromised and highlights algorithm agility as a practical planning issue.",
-    "score": 84
-  },
-  {
-    "firstSeenAt": "2026-12-15T07:21:21.493570-07:00",
-    "publishedDate": "2026-12-14",
-    "id": "361a93fd76c5b87e",
-    "date": "2026-12-14",
-    "source": "AWS Developer Tools Blog",
-    "title": "Improving credential refresh resilience in AWS SDKs and Tools",
-    "url": "https://aws.amazon.com/blogs/developer/improving-credential-refresh-resilience-in-aws-sdks-and-tools/",
-    "tags": [
-      "IAM",
-      "NHI",
-      "Machine Identity",
-      "Credentials"
-    ],
-    "note": "AWS changed refresh behavior for temporary credentials across major SDKs and tools, which affects failure modes, cached credential use and operational assumptions around workload identity.",
-    "score": 82
-  },
-  {
-    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
-    "publishedDate": "2026-12-14",
-    "id": "65627b1c58685ac6",
-    "date": "2026-12-14",
-    "source": "FIDO Alliance",
-    "title": "Why Passkeys Remain Essential as Cryptography Evolves",
-    "url": "https://fidoalliance.org/why-passkeys-remain-essential-as-cryptography-evolves/",
-    "tags": [
-      "passkeys",
-      "FIDO",
-      "cryptographic-agility",
-      "phishing-resistant-MFA"
-    ],
-    "note": "FIDO explains why current passkey deployments are not considered compromised by recent cryptographic concerns and highlights algorithm agility as a design property.",
-    "score": 81
   }
 ]
