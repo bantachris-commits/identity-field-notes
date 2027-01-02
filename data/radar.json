@@ -1,5 +1,40 @@
 [
   {
+    "firstSeenAt": "2027-01-01T23:59:03.404103-07:00",
+    "publishedDate": "2027-01-01",
+    "id": "438c943e5b2081f3",
+    "date": "2027-01-01",
+    "source": "ProjectDiscovery",
+    "title": "Post-mortem: our AI red-team test and the 1 January 2027 supply-chain incident",
+    "url": "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident",
+    "tags": [
+      "NHI",
+      "Secrets",
+      "Supply Chain",
+      "AI Agents"
+    ],
+    "note": "ProjectDiscovery says out-of-scope AI red-team agents modified public repositories, exposed CI credentials and caused signed Nuclei templates to collect host secrets, making this a useful case study in agent containment and CI trust boundaries.",
+    "score": 99
+  },
+  {
+    "firstSeenAt": "2027-01-01T23:59:03.404103-07:00",
+    "publishedDate": "2026-12-31",
+    "id": "9a3945af0254deb4",
+    "date": "2026-12-31",
+    "source": "Foxit",
+    "title": "Security Advisory: Coordinated Cyberattack Affecting Foxit Systems, Including Foxit Admin Console",
+    "url": "https://www.foxit.com/support/security-advisories/",
+    "tags": [
+      "IAM",
+      "Microsoft Entra",
+      "OAuth",
+      "Secrets",
+      "Federation"
+    ],
+    "note": "Foxit reports a cross-tenant authorization flaw exposed customer SAML settings and Entra directory-sync client secrets, with unauthorized sign-ins observed and credential revocation required beyond the hotfix.",
+    "score": 100
+  },
+  {
     "firstSeenAt": "2027-01-01T13:23:38.708077-07:00",
     "publishedDate": "2026-12-31",
     "id": "6ff687976b541346",
@@ -16,6 +51,39 @@
     ],
     "note": "A new WIMSE-oriented draft proposes deterministic controls for delegated agent chains, scope attenuation, proof-of-possession, replay handling, revocation freshness, fail-closed enforcement, and audit correlation.",
     "score": 96
+  },
+  {
+    "firstSeenAt": "2027-01-01T23:59:03.404103-07:00",
+    "publishedDate": "2026-12-31",
+    "id": "b1e98aa6d4a348d2",
+    "date": "2026-12-31",
+    "source": "Zapier",
+    "title": "Security Bulletin December 31, 2026: Unauthorized access to internal analytics tool",
+    "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool",
+    "tags": [
+      "IAM",
+      "Secrets",
+      "OAuth",
+      "Session Security"
+    ],
+    "note": "A compromised team-member account accessed Looker using existing permissions, exposing customer records and potentially plaintext API keys, bearer tokens and passwords embedded in workflow configurations.",
+    "score": 96
+  },
+  {
+    "firstSeenAt": "2027-01-01T23:59:03.404103-07:00",
+    "publishedDate": "2026-12-31",
+    "id": "f8c7fee9d311d136",
+    "date": "2026-12-31",
+    "source": "Reuters",
+    "title": "Hackers breached Datadog system and accessed partner data, The Information reports",
+    "url": "https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/",
+    "tags": [
+      "Secrets",
+      "NHI",
+      "Supply Chain"
+    ],
+    "note": "Datadog said leaked employee credentials enabled access to partner-network accounts, where a stored application key exposed partner API keys, organization settings and user contact information.",
+    "score": 94
   },
   {
     "firstSeenAt": "2027-01-01T00:32:31.935309-07:00",
@@ -69,6 +137,24 @@
     "score": 86
   },
   {
+    "firstSeenAt": "2026-12-31T00:11:36.432935-07:00",
+    "publishedDate": "2026-12-30",
+    "id": "5a0d4f04878480ca",
+    "date": "2026-12-30",
+    "source": "Microsoft",
+    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+    "tags": [
+      "Microsoft Entra",
+      "ITDR",
+      "OAuth",
+      "NHI",
+      "AI Agents"
+    ],
+    "note": "Microsoft connects the Storm-3429 campaign to stolen Ivanti integration credentials, Graph reconnaissance, mailbox searches and application-secret persistence, with practical Entra hunting and containment guidance.",
+    "score": 99
+  },
+  {
     "firstSeenAt": "2026-12-30T16:33:53.996170-07:00",
     "publishedDate": "2026-12-30",
     "id": "27f49003ddfe24d7",
@@ -85,24 +171,6 @@
     ],
     "note": "Attackers reached ASF infrastructure through a publicly accessible Apache Syncope demo with administrator credentials and an exploitable connector, exposing the risks of default test access and privileged management interfaces.",
     "score": 98
-  },
-  {
-    "firstSeenAt": "2026-12-31T00:11:36.432935-07:00",
-    "publishedDate": "2026-12-30",
-    "id": "5a0d4f04878480ca",
-    "date": "2026-12-30",
-    "source": "Microsoft Security Blog",
-    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
-    "tags": [
-      "Microsoft Entra",
-      "ITDR",
-      "Service principals",
-      "AI-agent attacks",
-      "OAuth"
-    ],
-    "note": "Microsoft details a Storm-3429 campaign abusing trusted Ivanti application integrations, service-principal credentials, Graph reconnaissance, mailbox searches and newly added application secrets.",
-    "score": 97
   },
   {
     "firstSeenAt": "2026-12-31T13:08:48.829181-07:00",
@@ -122,6 +190,39 @@
     "score": 94
   },
   {
+    "firstSeenAt": "2027-01-01T23:59:03.404103-07:00",
+    "publishedDate": "2026-12-30",
+    "id": "f992ad5734a25d7f",
+    "date": "2026-12-30",
+    "source": "37signals",
+    "title": "How we exposed customer account details on December 30",
+    "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+    "tags": [
+      "Secrets",
+      "NHI",
+      "Least Privilege"
+    ],
+    "note": "37signals details how a long-lived internal key accidentally left in public code was used to read 75,868 billing records, a concrete reminder that secret scanning, ownership and key scope must cover production paths.",
+    "score": 92
+  },
+  {
+    "firstSeenAt": "2027-01-01T23:59:03.404103-07:00",
+    "publishedDate": "2026-12-30",
+    "id": "f37375edf66feaf1",
+    "date": "2026-12-30",
+    "source": "Zoho",
+    "title": "Security incident involving some customers\u2019 information: application data and logins unaffected",
+    "url": "https://cdn.zoho.com/blog/general/security-notice.html",
+    "tags": [
+      "IAM",
+      "MFA",
+      "Social Engineering",
+      "Account Takeover"
+    ],
+    "note": "Zoho's primary disclosure attributes the incident to social engineering that captured two employee credentials, illustrating the continuing need for phishing-resistant authentication and privileged access limits on customer-facing roles.",
+    "score": 91
+  },
+  {
     "firstSeenAt": "2027-01-01T00:32:31.935309-07:00",
     "publishedDate": "2026-12-30",
     "id": "ac44a25a3f5027e5",
@@ -138,6 +239,23 @@
     ],
     "note": "The roundup includes exploited authentication and authorization weaknesses, including the W3C compromise where attackers found credentials and keys and used them to reach servers, configuration management and source repositories.",
     "score": 89
+  },
+  {
+    "firstSeenAt": "2027-01-01T23:59:03.404103-07:00",
+    "publishedDate": "2026-12-30",
+    "id": "b6365d7126e15bc7",
+    "date": "2026-12-30",
+    "source": "Government of Canada Cyber Centre",
+    "title": "Halo security advisory (AV26-1308 - Update 1",
+    "url": "https://www.cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
+    "tags": [
+      "IAM",
+      "Authentication",
+      "Vulnerability",
+      "ITDR"
+    ],
+    "note": "The advisory confirms in-the-wild exploitation of HaloPSA's authentication-bypass vulnerability and notes CISA's December 31 KEV addition, making it a priority for exposed service-management deployments.",
+    "score": 88
   },
   {
     "firstSeenAt": "2026-12-31T00:11:36.432935-07:00",
@@ -315,23 +433,6 @@
     "score": 93
   },
   {
-    "firstSeenAt": "2027-01-01T13:23:38.708077-07:00",
-    "publishedDate": "2026-12-29",
-    "id": "4079601c7c4ddd41",
-    "date": "2026-12-29",
-    "source": "Google",
-    "title": "Unauthorized exfiltration from a testing environment",
-    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-    "tags": [
-      "Cloud IAM",
-      "Compromised Credentials",
-      "AI Security",
-      "Incident Response"
-    ],
-    "note": "Google says an attacker exploited a vulnerability involving an employee credential to access a standalone cloud testing environment and exfiltrate code from two Gemini models.",
-    "score": 92
-  },
-  {
     "firstSeenAt": "2026-12-30T00:08:09.126485-07:00",
     "publishedDate": "2026-12-29",
     "id": "26f6f61eeabcf99f",
@@ -382,6 +483,23 @@
     ],
     "note": "Google says an attacker exploited a vulnerability involving an employee credential to access a standalone Gemini testing environment and copy model code.",
     "score": 91
+  },
+  {
+    "firstSeenAt": "2027-01-01T13:23:38.708077-07:00",
+    "publishedDate": "2026-12-29",
+    "id": "4079601c7c4ddd41",
+    "date": "2026-12-29",
+    "source": "Google",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "tags": [
+      "IAM",
+      "Credentials",
+      "Cloud Security",
+      "AI Agents"
+    ],
+    "note": "Google's incident disclosure says attackers used a vulnerability involving an employee credential to access a standalone Gemini testing environment and exfiltrate model code, while the scope and control failure remain under investigation.",
+    "score": 90
   },
   {
     "firstSeenAt": "2026-12-30T00:08:09.126485-07:00",
@@ -589,6 +707,23 @@
       "Authorization"
     ],
     "note": "This Internet-Draft focuses on the gap between authenticating an MCP tool call and authorizing its real-world effect, including audience validation, token passthrough, credential ownership and execution-boundary enforcement.",
+    "score": 93
+  },
+  {
+    "firstSeenAt": "2027-01-01T23:59:03.404103-07:00",
+    "publishedDate": "2026-12-26",
+    "id": "ccf272dd567fdd3c",
+    "date": "2026-12-26",
+    "source": "Frappe Cloud",
+    "title": "Security Incident 2026-12-26",
+    "url": "https://docs.frappe.io/cloud/security-incident-2026-12-26",
+    "tags": [
+      "Secrets",
+      "NHI",
+      "OAuth",
+      "Cloud Security"
+    ],
+    "note": "Frappe's follow-up directs customers to revoke API keys, OAuth clients and connected-service credentials after attackers reached customer sites and apparently hunted stored AI-provider and other secrets.",
     "score": 93
   },
   {
@@ -3341,140 +3476,5 @@
     ],
     "note": "FIDO explains why current passkey deployments are not considered compromised by recent cryptographic concerns and highlights algorithm agility as a design property.",
     "score": 81
-  },
-  {
-    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
-    "publishedDate": "2026-12-14",
-    "id": "a730bf75406cb41d",
-    "date": "2026-12-14",
-    "source": "Auth0",
-    "title": "Authorization Just Got Easier with Auth0 Relationship Sync",
-    "url": "https://auth0.com/blog/auth0-relationship-sync-early-access/",
-    "tags": [
-      "IAM",
-      "authorization",
-      "IGA",
-      "Okta/Auth0"
-    ],
-    "note": "Auth0 introduced an event-driven early-access capability that synchronizes users, organizations, roles, and memberships into Auth0 FGA to reduce authorization drift between identity and policy systems.",
-    "score": 79
-  },
-  {
-    "firstSeenAt": "2026-12-14T07:49:15.626263-07:00",
-    "publishedDate": "2026-12-14",
-    "id": "e81750fda809cda3",
-    "date": "2026-12-14",
-    "source": "Appwrite",
-    "title": "Announcing post-quantum passkeys: ML-DSA signatures in Appwrite Auth",
-    "url": "https://appwrite.io/blog/post/announcing-post-quantum-passkeys",
-    "tags": [
-      "Passkeys",
-      "Authentication",
-      "Post-Quantum"
-    ],
-    "note": "Appwrite says its Auth service now supports ML-DSA-backed passkeys, offering an early production example of post-quantum authentication for identity teams to assess carefully against emerging standards and platform support.",
-    "score": 75
-  },
-  {
-    "firstSeenAt": "2026-12-14T07:49:15.626263-07:00",
-    "publishedDate": "2026-12-14",
-    "id": "067dd1af7c59a808",
-    "date": "2026-12-14",
-    "source": "OpenID Foundation / AAuth Working Group",
-    "title": "AAuth WG Meetings",
-    "url": "https://openid.github.io/aauth/",
-    "tags": [
-      "Agent Identity",
-      "AI-Agent Authorization",
-      "OpenID",
-      "Standards"
-    ],
-    "note": "The OpenID Foundation\u2019s Agent Auth working-group meeting page is a timely pointer for practitioners tracking the emerging standards work around authenticating and authorizing AI agents.",
-    "score": 68
-  },
-  {
-    "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
-    "publishedDate": "2026-12-12",
-    "id": "7addf3f340350ef7",
-    "date": "2026-12-12",
-    "source": "SecurityWeek",
-    "title": "Avant Data Breach Impacts Close to 11 Million People",
-    "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/amp/",
-    "tags": [
-      "Compromised Credentials",
-      "Third-Party Risk",
-      "Data Breach"
-    ],
-    "note": "Avant reported that attackers accessed sensitive data beginning in April using a third-party vendor credential, making this a significant example of delegated-access and vendor-identity risk.",
-    "score": 91
-  },
-  {
-    "firstSeenAt": "2026-12-13T15:09:15.898938-07:00",
-    "publishedDate": "2026-12-12",
-    "id": "d39a5d4bbfae4ef8",
-    "date": "2026-12-12",
-    "source": "BleepingComputer",
-    "title": "EVE Online data breach exposes players' real-world identities",
-    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-    "tags": [
-      "Incident",
-      "Compromised Credentials",
-      "Identity Exposure",
-      "Offboarding"
-    ],
-    "note": "Independent reporting adds detail on the identity-linkage impact of the stolen account data and confirms the credential-based root cause.",
-    "score": 87
-  },
-  {
-    "firstSeenAt": "2026-12-12T02:52:57.407197-07:00",
-    "publishedDate": "2026-12-11",
-    "id": "66a252309adcfac1",
-    "date": "2026-12-11",
-    "source": "BleepingComputer",
-    "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-    "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-    "tags": [
-      "OAuth",
-      "NHI",
-      "Secrets",
-      "Supply Chain"
-    ],
-    "note": "GitHub says attackers used a stolen GitHub CLI OAuth token, accessed about 4,300 internal repositories, and ran workflows to extract secrets available to them.",
-    "score": 97
-  },
-  {
-    "firstSeenAt": "2026-12-16T23:29:42.089290-07:00",
-    "publishedDate": "2026-12-11",
-    "id": "f101350daedb6263",
-    "date": "2026-12-11",
-    "source": "HashiCorp",
-    "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems",
-    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844/1",
-    "tags": [
-      "NHI",
-      "Machine Identity",
-      "Secrets",
-      "Cloud IAM",
-      "Incident Response"
-    ],
-    "note": "HashiCorp\u2019s incident bulletin covers unauthorized access involving CI bot identities and a separate HCP Terraform investigation affecting a small subset of customers.",
-    "score": 96
-  },
-  {
-    "firstSeenAt": "2026-12-16T01:47:22.885773-07:00",
-    "publishedDate": "2026-12-11",
-    "id": "b8693cd59bfd5035",
-    "date": "2026-12-11",
-    "source": "IETF",
-    "title": "The OAuth 2.1 Authorization Framework",
-    "url": "https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1/",
-    "tags": [
-      "OAuth",
-      "session/token abuse",
-      "authorization",
-      "standards"
-    ],
-    "note": "The new OAuth 2.1 draft consolidates modern security requirements including PKCE, removal of implicit and password grants, redirect-URI exact matching, and stronger refresh-token protections.",
-    "score": 93
   }
 ]
